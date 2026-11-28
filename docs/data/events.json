@@ -1,87 +1,7 @@
 {
-"generated": "2026-11-27T18:35:08+00:00",
-"count": 1846,
+"generated": "2026-11-28T17:16:09+00:00",
+"count": 1825,
 "events": [
-{
-"id": "s001afbf685",
-"date": "2026-11-26",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "saeb1280473",
-"date": "2026-11-26",
-"time": "08:00",
-"title": "Thanksgiving Day Dinner 2026 (Street Event) \u00b7 BOWERY between RIVINGTON STREET and PRINCE STREET \u2014 Curb Lane Only closure",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s469e41a701",
-"date": "2026-11-26",
-"time": "08:00",
-"title": "Thanksgiving Parade Agency Bleacher BOH (Special Event) \u00b7 Central Park: Merchants' Gate",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s28b5c66a5c",
-"date": "2026-11-26",
-"time": "08:30",
-"title": "Accessible Viewing Area Macys Thanksgiving Day Parade (Film/TV) \u00b7 WEST 58 STREET between 6 AVENUE and 5 AVENUE \u2014 Curb La",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s7078fa87c5",
-"date": "2026-11-26",
-"time": "08:30",
-"title": "100th Annual Macys Thanksgiving Day Parade \u00b7 CENTRAL PARK WEST between WEST 76 STREET and WEST 81 STR \u2014 Full Street Clos",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "scdfafc3040",
-"date": "2026-11-26",
-"time": "13:00",
-"title": "Thanksgiving at Pathways (Street Event) \u00b7 WEST 80 STREET between BROADWAY and WEST END AVENUE \u2014 Curb Lane Only closure",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s14223a350c",
-"date": "2026-11-26",
-"time": "19:30",
-"title": "Rouvali Conducts Schubert\u2019s Great Symphony",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-"src": "nyphil"
-},
-{
-"id": "s2232704b52",
-"date": "2026-11-26",
-"time": "",
-"title": "Unseen. Until Now.",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-"src": "zwirner"
-},
 {
 "id": "sb47e0473cd",
 "date": "2026-11-27",
@@ -123,96 +43,6 @@
 "src": "nycpermits"
 },
 {
-"id": "sdfb308a7c7",
-"date": "2026-11-27",
-"time": "13:00",
-"title": "Post Turkey Day Walking Tour",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/post-turkey-day-walking-tour-6/",
-"src": "greenwood"
-},
-{
-"id": "s60836762e2",
-"date": "2026-11-27",
-"time": "17:30",
-"title": "Birdland Big Band",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/birdland-big-band-birdland-jazz-club-tickets/14196754",
-"src": "birdland"
-},
-{
-"id": "sf319f83cfb",
-"date": "2026-11-27",
-"time": "18:00",
-"title": "Michael Weiss Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34338-michael-weiss-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s0cbb23b9c8",
-"date": "2026-11-27",
-"time": "18:00",
-"title": "David Rourke Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34434-david-rourke-quartet/",
-"src": "smalls"
-},
-{
-"id": "s203460ba5e",
-"date": "2026-11-27",
-"time": "18:30",
-"title": "Peter Bernstein Quartet featuring Sullivan Fortner",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13396/?date=2026-11-27",
-"src": "smoke"
-},
-{
-"id": "s4e404e4271",
-"date": "2026-11-27",
-"time": "19:00",
-"title": "Geoffrey Keezer Trio",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/geoffrey-keezer-trio-birdland-theater-tickets/15005553",
-"src": "birdland"
-},
-{
-"id": "s60540d0dd6",
-"date": "2026-11-27",
-"time": "19:00",
-"title": "American Prot\u00e9g\u00e9 Winners Recital",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/27/american-protege-winners-recital-0700pm",
-"src": "carnegie"
-},
-{
-"id": "sfcf8d8ab87",
-"date": "2026-11-27",
-"time": "19:00",
-"title": "Herlin Riley and Friends",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21746/21747",
-"src": "dizzys"
-},
-{
-"id": "s992e4bf14e",
-"date": "2026-11-27",
-"time": "19:00",
-"title": "Nick Biello Quintet",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/nick-biello-quintet-3/",
-"src": "zincbar"
-},
-{
 "id": "s3ef07b3014",
 "date": "2026-11-27",
 "time": "19:30",
@@ -223,26 +53,6 @@
 "src": "nyphil"
 },
 {
-"id": "se6edcfcca1",
-"date": "2026-11-27",
-"time": "20:00",
-"title": "Chief Adjuah",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chief-adjuah-blue-note-jazz-club-tickets/15032683",
-"src": "bluenote"
-},
-{
-"id": "s6dbd5a2a40",
-"date": "2026-11-27",
-"time": "20:00",
-"title": "Tamara Radjenovi\u0107, Soprano and Murat Karahan, Tenor",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/27/tamara-radjenovic-soprano-and-murat-karahan-tenor-0800pm",
-"src": "carnegie"
-},
-{
 "id": "s176304b58b",
 "date": "2026-11-27",
 "time": "20:00",
@@ -251,66 +61,6 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
-},
-{
-"id": "s7d8a66ded2",
-"date": "2026-11-27",
-"time": "20:00",
-"title": "Jason Moran & the Bandwagon",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/friday-800-pm---jason-moran--the-bandwagon-4",
-"src": "vanguard"
-},
-{
-"id": "s2586e5850c",
-"date": "2026-11-27",
-"time": "20:30",
-"title": "ANDERSON BROTHERS: THE AMERICAN SONGBOOK",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/anderson-brothers-the-american-songbook-birdland-jazz-club-tickets/15006383",
-"src": "birdland"
-},
-{
-"id": "s912b6ad752",
-"date": "2026-11-27",
-"time": "21:00",
-"title": "Billy Drummond Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34340-billy-drummond-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s037b2351bc",
-"date": "2026-11-27",
-"time": "21:00",
-"title": "Brandon Lee Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34436-brandon-lee-quintet/",
-"src": "smalls"
-},
-{
-"id": "s48b5edae2a",
-"date": "2026-11-27",
-"time": "23:55",
-"title": "Round Midnight Solo Piano With Andrea Domenici",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34507-round-midnight-solo-piano-with-andrea-domenici/",
-"src": "mezzrow"
-},
-{
-"id": "s17ad63deb2",
-"date": "2026-11-27",
-"time": "23:55",
-"title": "Ken Fowser Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34438-ken-fowser-quintet/",
-"src": "smalls"
 },
 {
 "id": "s05cf874eb3",
@@ -451,6 +201,16 @@
 "cat": "jazz",
 "url": "https://tickets.smokejazz.com/shows/13396/?date=2026-11-28",
 "src": "smoke"
+},
+{
+"id": "sf0a1a35e60",
+"date": "2026-11-28",
+"time": "19:00",
+"title": "Geoffrey Keezer Trio",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/geoffrey-keezer-trio-birdland-theater-tickets/15005593",
+"src": "birdland"
 },
 {
 "id": "s457e3eccaf",
@@ -2333,20 +2093,20 @@
 "src": "greenwood"
 },
 {
-"id": "s7d0d772b86",
+"id": "s1d0262f373",
 "date": "2026-12-06",
 "time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"title": "LES Holiday Parade 2026 \u00b7 GRAND STREET between ALLEN STREET and ORCHARD STREET, GRAND \u2014 Full Street Closure closure",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
 },
 {
-"id": "s1d0262f373",
+"id": "s7d0d772b86",
 "date": "2026-12-06",
 "time": "11:00",
-"title": "LES Holiday Parade 2026 \u00b7 GRAND STREET between ALLEN STREET and ORCHARD STREET, GRAND \u2014 Full Street Closure closure",
+"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2713,16 +2473,6 @@
 "src": "mezzrow"
 },
 {
-"id": "sf7d3d18f05",
-"date": "2026-12-07",
-"time": "21:00",
-"title": "Joe Farnsworth Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34600-joe-farnsworth-quartet/",
-"src": "smalls"
-},
-{
 "id": "se16ccca6d6",
 "date": "2026-12-07",
 "time": "21:00",
@@ -2730,6 +2480,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34600-ben-solomon-quartet/",
+"src": "smalls"
+},
+{
+"id": "sf7d3d18f05",
+"date": "2026-12-07",
+"time": "21:00",
+"title": "Joe Farnsworth Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34600-joe-farnsworth-quartet/",
 "src": "smalls"
 },
 {
@@ -4533,16 +4293,6 @@
 "src": "carnegie"
 },
 {
-"id": "sb3b368b4eb",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21940/21941",
-"src": "dizzys"
-},
-{
 "id": "sd2dee2464d",
 "date": "2026-12-15",
 "time": "19:00",
@@ -4550,6 +4300,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20667/20668",
+"src": "dizzys"
+},
+{
+"id": "sb3b368b4eb",
+"date": "2026-12-15",
+"time": "19:00",
+"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/21940/21941",
 "src": "dizzys"
 },
 {
@@ -4733,16 +4493,6 @@
 "src": "carnegie"
 },
 {
-"id": "s906c77e16d",
-"date": "2026-12-16",
-"time": "19:00",
-"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20667/20672",
-"src": "dizzys"
-},
-{
 "id": "sddee0f0d10",
 "date": "2026-12-16",
 "time": "19:00",
@@ -4750,6 +4500,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/21940/21943",
+"src": "dizzys"
+},
+{
+"id": "s906c77e16d",
+"date": "2026-12-16",
+"time": "19:00",
+"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20667/20672",
 "src": "dizzys"
 },
 {
@@ -6523,6 +6283,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s9dae7dd338",
+"date": "2026-12-26",
+"time": "11:00",
+"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s656b1b2734",
 "date": "2026-12-26",
 "time": "13:00",
@@ -6541,6 +6311,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030313",
 "src": "bluenote"
+},
+{
+"id": "s0344767583",
+"date": "2026-12-26",
+"time": "14:00",
+"title": "Roasted Chestnuts Sampling at the Chobani Cafe (Street Event) \u00b7 WEST BROADWAY between PRINCE STREET and SPRING STREET \u2014 ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "sa9090ad456",
@@ -6651,6 +6431,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34722-saul-rubin-zebtet/",
 "src": "smalls"
+},
+{
+"id": "s6ced2f3b5c",
+"date": "2026-12-27",
+"time": "00:01",
+"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "se61314e164",
@@ -9393,13 +9183,13 @@
 "src": "carnegie"
 },
 {
-"id": "scc43adabee",
+"id": "sa0f3632173",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "Harlem Gospel Choir",
+"title": "The World Famous Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
+"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
 "src": "bluenote"
 },
 {
@@ -9833,16 +9623,6 @@
 "src": "smoke"
 },
 {
-"id": "s3f71c92875",
-"date": "2027-01-29",
-"time": "19:00",
-"title": "Elio Villafranca: Florentina",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20703/20704",
-"src": "dizzys"
-},
-{
 "id": "s9e924e46a6",
 "date": "2027-01-29",
 "time": "19:00",
@@ -9850,6 +9630,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/22088/22091",
+"src": "dizzys"
+},
+{
+"id": "s3f71c92875",
+"date": "2027-01-29",
+"time": "19:00",
+"title": "Elio Villafranca: Florentina",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20703/20704",
 "src": "dizzys"
 },
 {
