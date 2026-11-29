@@ -1,247 +1,7 @@
 {
-"generated": "2026-11-28T17:16:09+00:00",
-"count": 1825,
+"generated": "2026-11-29T17:19:07+00:00",
+"count": 1795,
 "events": [
-{
-"id": "sb47e0473cd",
-"date": "2026-11-27",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s76a907f71b",
-"date": "2026-11-27",
-"time": "08:00",
-"title": "Thanksgiving Parade Agency Bleacher BOH (Special Event) \u00b7 Central Park: Merchants' Gate",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sbc6de23d4d",
-"date": "2026-11-27",
-"time": "11:00",
-"title": "Coffee Truck at The JBL Store: 19 E. Houston St. (Street Event) \u00b7 EAST HOUSTON STREET between BROADWAY and CROSBY STREET",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s424162af20",
-"date": "2026-11-27",
-"time": "12:00",
-"title": "Canada Goose Beverage Cart - 5th Ave (Street Event) \u00b7 EAST 54 STREET between 5 AVENUE and MADISON AVENUE \u2014 Partial Sidew",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s3ef07b3014",
-"date": "2026-11-27",
-"time": "19:30",
-"title": "Rouvali Conducts Schubert\u2019s Great Symphony",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-"src": "nyphil"
-},
-{
-"id": "s176304b58b",
-"date": "2026-11-27",
-"time": "20:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "s05cf874eb3",
-"date": "2026-11-27",
-"time": "",
-"title": "Unseen. Until Now.",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-"src": "zwirner"
-},
-{
-"id": "sa121d479b5",
-"date": "2026-11-28",
-"time": "08:00",
-"title": "Thanksgiving Parade Agency Bleacher BOH (Special Event) \u00b7 Central Park: Merchants' Gate",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s816e4fc982",
-"date": "2026-11-28",
-"time": "08:20",
-"title": "100th Annual Macys Thanksgiving Day Parade (Street Event) \u00b7 WEST 34 STREET between BROADWAY and 7 AVENUE, WEST 72 S \u2014 Fu",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s97c4ff1bcc",
-"date": "2026-11-28",
-"time": "08:30",
-"title": "NBC Broadcast of 100th Macys Thanksgiving Day Parade (Street Event) \u00b7 WEST 34 STREET between BROADWAY and 7 AVENUE, WEST",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s67ec92b0fb",
-"date": "2026-11-28",
-"time": "12:00",
-"title": "Last Saturdays: Open Classroom",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/last-saturdays-open-classroom-6/",
-"src": "greenwood"
-},
-{
-"id": "s3e31287726",
-"date": "2026-11-28",
-"time": "13:00",
-"title": "BMTG 8th Intercontinental Music Competition Winners Concert",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/28/bmtg-8th-intercontinental-music-competition-winners-concert-0100pm",
-"src": "carnegie"
-},
-{
-"id": "s3c0dccc3df",
-"date": "2026-11-28",
-"time": "13:00",
-"title": "Discover Green-Wood Trolley Tour",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/discover-green-wood-trolley-tour-30/",
-"src": "greenwood"
-},
-{
-"id": "s6fe0fd125b",
-"date": "2026-11-28",
-"time": "13:30",
-"title": "\"Forever Ray\" Honoring The Music Of Ray Charles featuring Kenny Brawner as the voice of Ray and Former Ray Charles Raele",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/forever-ray-honoring-the-music-blue-note-jazz-club-tickets/14266594",
-"src": "bluenote"
-},
-{
-"id": "sfcf81c6450",
-"date": "2026-11-28",
-"time": "14:00",
-"title": "SMALLS AFTERNOON JAM SESSION HOSTED BY Marc Devine",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34483-smalls-afternoon-jam-session-hosted-by-marc-devine/",
-"src": "smalls"
-},
-{
-"id": "s3fc7cd9c9d",
-"date": "2026-11-28",
-"time": "17:00",
-"title": "Green-Wood After Hours",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/green-wood-after-hours-61/",
-"src": "greenwood"
-},
-{
-"id": "s3a1b667ed4",
-"date": "2026-11-28",
-"time": "17:30",
-"title": "Ehud Asherie Trio",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/ehud-asherie-trio-birdland-jazz-club-tickets/15007293",
-"src": "birdland"
-},
-{
-"id": "sa2df74e99b",
-"date": "2026-11-28",
-"time": "18:00",
-"title": "Michael Weiss Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34339-michael-weiss-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s291b61e35d",
-"date": "2026-11-28",
-"time": "18:00",
-"title": "David Rourke Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34435-david-rourke-quartet/",
-"src": "smalls"
-},
-{
-"id": "sf66dd3ced7",
-"date": "2026-11-28",
-"time": "18:30",
-"title": "Peter Bernstein Quartet featuring Sullivan Fortner",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13396/?date=2026-11-28",
-"src": "smoke"
-},
-{
-"id": "sf0a1a35e60",
-"date": "2026-11-28",
-"time": "19:00",
-"title": "Geoffrey Keezer Trio",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/geoffrey-keezer-trio-birdland-theater-tickets/15005593",
-"src": "birdland"
-},
-{
-"id": "s457e3eccaf",
-"date": "2026-11-28",
-"time": "19:00",
-"title": "DCINY: Sounds of the Season",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/28/dciny-sounds-of-the-season-0700pm",
-"src": "carnegie"
-},
-{
-"id": "sb31c6b57cf",
-"date": "2026-11-28",
-"time": "19:00",
-"title": "Herlin Riley and Friends",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21746/21749",
-"src": "dizzys"
-},
-{
-"id": "s350ce35e47",
-"date": "2026-11-28",
-"time": "19:30",
-"title": "Zolt\u00e1n M\u00e1ga, Violin",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/28/zoltan-maga-violin-0730pm",
-"src": "carnegie"
-},
 {
 "id": "s2d599136bc",
 "date": "2026-11-28",
@@ -253,16 +13,6 @@
 "src": "nyphil"
 },
 {
-"id": "sba22f0264f",
-"date": "2026-11-28",
-"time": "20:00",
-"title": "Chief Adjuah",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chief-adjuah-blue-note-jazz-club-tickets/15032713",
-"src": "bluenote"
-},
-{
 "id": "s7f3054a966",
 "date": "2026-11-28",
 "time": "20:00",
@@ -271,66 +21,6 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
-},
-{
-"id": "s41867fac71",
-"date": "2026-11-28",
-"time": "20:00",
-"title": "Jason Moran & the Bandwagon",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/saturday-800-pm---jason-moran--the-bandwagon-4",
-"src": "vanguard"
-},
-{
-"id": "s54c4646039",
-"date": "2026-11-28",
-"time": "20:30",
-"title": "ANDERSON BROTHERS: THE AMERICAN SONGBOOK",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/anderson-brothers-the-american-songbook-birdland-jazz-club-tickets/15006393",
-"src": "birdland"
-},
-{
-"id": "s656aa25f0b",
-"date": "2026-11-28",
-"time": "21:00",
-"title": "Billy Drummond Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34341-billy-drummond-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s4ebea3b341",
-"date": "2026-11-28",
-"time": "21:00",
-"title": "Brandon Lee Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34437-brandon-lee-quintet/",
-"src": "smalls"
-},
-{
-"id": "s2ab4dc91b1",
-"date": "2026-11-28",
-"time": "23:55",
-"title": "Round Midnight Solo Piano With Andrea Domenici",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34508-round-midnight-solo-piano-with-andrea-domenici/",
-"src": "mezzrow"
-},
-{
-"id": "scd52f7bbd4",
-"date": "2026-11-28",
-"time": "23:55",
-"title": "Chris Beck Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34439-chris-beck-quartet/",
-"src": "smalls"
 },
 {
 "id": "s4aa5685608",
@@ -351,16 +41,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "sa235431a31",
-"date": "2026-11-29",
-"time": "10:00",
-"title": "Grave Beginnings: Walking Green-Wood",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/grave-beginnings-walking-green-wood-2/2026-11-29/",
-"src": "greenwood"
 },
 {
 "id": "s3892bc0d81",
@@ -453,6 +133,16 @@
 "src": "smoke"
 },
 {
+"id": "sf48e6bf4bc",
+"date": "2026-11-29",
+"time": "19:00",
+"title": "Geoffrey Keezer Trio",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/geoffrey-keezer-trio-birdland-theater-tickets/15005583",
+"src": "birdland"
+},
+{
 "id": "scb5af63875",
 "date": "2026-11-29",
 "time": "19:00",
@@ -483,6 +173,16 @@
 "src": "nyphil"
 },
 {
+"id": "s69b3ae2450",
+"date": "2026-11-29",
+"time": "19:30",
+"title": "Valtinho Anast\u00c3\u00a1cio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/valtinho-anastacio-81/",
+"src": "zincbar"
+},
+{
 "id": "sbf0071e516",
 "date": "2026-11-29",
 "time": "19:30",
@@ -503,13 +203,13 @@
 "src": "bluenote"
 },
 {
-"id": "sdffd4ab113",
+"id": "sceb308c0b4",
 "date": "2026-11-29",
 "time": "20:00",
-"title": "The War And Treaty",
+"title": "The War and Treaty",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-war-and-treaty-blue-note-jazz-club-tickets/14378334",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAAJ_U",
 "src": "bluenote"
 },
 {
@@ -4493,16 +4193,6 @@
 "src": "carnegie"
 },
 {
-"id": "sddee0f0d10",
-"date": "2026-12-16",
-"time": "19:00",
-"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21940/21943",
-"src": "dizzys"
-},
-{
 "id": "s906c77e16d",
 "date": "2026-12-16",
 "time": "19:00",
@@ -4510,6 +4200,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20667/20672",
+"src": "dizzys"
+},
+{
+"id": "sddee0f0d10",
+"date": "2026-12-16",
+"time": "19:00",
+"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/21940/21943",
 "src": "dizzys"
 },
 {
@@ -9183,13 +8883,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
