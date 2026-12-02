@@ -1,237 +1,7 @@
 {
-"generated": "2026-11-30T21:48:43+00:00",
-"count": 1821,
+"generated": "2026-12-02T06:21:30+00:00",
+"count": 1815,
 "events": [
-{
-"id": "sb2f212da4a",
-"date": "2026-11-29",
-"time": "17:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "s67c0e66285",
-"date": "2026-11-29",
-"time": "19:30",
-"title": "Rouvali Conducts Schubert\u2019s Great Symphony",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-"src": "nyphil"
-},
-{
-"id": "sdb8482f047",
-"date": "2026-11-29",
-"time": "",
-"title": "Unseen. Until Now.",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-"src": "zwirner"
-},
-{
-"id": "sb5c1bc5c00",
-"date": "2026-11-30",
-"time": "06:30",
-"title": "Project Street Beat - Keith Haring Foundation Mobile Health Center Community Event (Street Event) \u00b7 SAINT NICHOLAS AVENU",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "saba180c3d3",
-"date": "2026-11-30",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 DELANCEY STREET between CHRYSTIE STREET and FORSYTH STREET \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s84906b5d3d",
-"date": "2026-11-30",
-"time": "08:00",
-"title": "Thanksgiving Parade Agency Bleacher BOH (Special Event) \u00b7 Central Park: Merchants' Gate",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s935eb280ab",
-"date": "2026-11-30",
-"time": "17:30",
-"title": "Vince Giordano and The Nighthawks",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/14225234",
-"src": "birdland"
-},
-{
-"id": "s6c18e6b29e",
-"date": "2026-11-30",
-"time": "18:00",
-"title": "Burnett Thompson Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34342-burnett-thompson-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s7ea4dec264",
-"date": "2026-11-30",
-"time": "18:00",
-"title": "Joe Farnsworth Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34444-joe-farnsworth-quartet/",
-"src": "smalls"
-},
-{
-"id": "s3e405023d5",
-"date": "2026-11-30",
-"time": "19:00",
-"title": "David Finck Quntet",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/david-finck-quntet-birdland-jazz-club-tickets/14282084",
-"src": "birdland"
-},
-{
-"id": "sb7d1575363",
-"date": "2026-11-30",
-"time": "19:00",
-"title": "Future of Jazz Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21753/21754",
-"src": "dizzys"
-},
-{
-"id": "s877b9881c2",
-"date": "2026-11-30",
-"time": "19:00",
-"title": "Adam Levy Quartet",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/adam-levy-quartet/",
-"src": "zincbar"
-},
-{
-"id": "s9a70949442",
-"date": "2026-11-30",
-"time": "19:30",
-"title": "Amazonas 2026",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/30/amazonas-2026-0730pm",
-"src": "carnegie"
-},
-{
-"id": "sc01cd0ebb5",
-"date": "2026-11-30",
-"time": "19:30",
-"title": "Rouvali Conducts Schubert\u2019s Great Symphony",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-"src": "nyphil"
-},
-{
-"id": "s8463d18ff1",
-"date": "2026-11-30",
-"time": "20:00",
-"title": "Zohar and Adam",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAvS-0",
-"src": "bluenote"
-},
-{
-"id": "s7864cc9397",
-"date": "2026-11-30",
-"time": "20:00",
-"title": "16th Annual Christmas in New York",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/11/30/16th-annual-christmas-in-new-york-0800pm",
-"src": "carnegie"
-},
-{
-"id": "s81f3ccf18d",
-"date": "2026-11-30",
-"time": "20:00",
-"title": "Vanguard Jazz Orchestra",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-253",
-"src": "vanguard"
-},
-{
-"id": "s15cbe500f9",
-"date": "2026-11-30",
-"time": "21:00",
-"title": "Steve Ash Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34343-steve-ash-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sbde989ed1a",
-"date": "2026-11-30",
-"time": "21:00",
-"title": "Dan Weiss Trio",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34445-dan-weiss-trio/",
-"src": "smalls"
-},
-{
-"id": "sf3dd766909",
-"date": "2026-11-30",
-"time": "21:30",
-"title": "Jim Caruso's Cast Party with Billy Stritch",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/15007233",
-"src": "birdland"
-},
-{
-"id": "s251814329d",
-"date": "2026-11-30",
-"time": "23:30",
-"title": "VINYL AFTER HOURS",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34462-vinyl-after-hours/",
-"src": "mezzrow"
-},
-{
-"id": "saf4f202364",
-"date": "2026-11-30",
-"time": "23:55",
-"title": "Jam Session Hosted By Adam Ray",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34443-jam-session-hosted-by-adam-ray/",
-"src": "smalls"
-},
-{
-"id": "sd13d456c80",
-"date": "2026-11-30",
-"time": "",
-"title": "Unseen. Until Now.",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-"src": "zwirner"
-},
 {
 "id": "s3dd7ace4de",
 "date": "2026-12-01",
@@ -283,6 +53,16 @@
 "src": "nycpermits"
 },
 {
+"id": "sb4678c3288",
+"date": "2026-12-01",
+"time": "17:30",
+"title": "Vince Giordano and the Nighthawks",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006463",
+"src": "birdland"
+},
+{
 "id": "scde32f653c",
 "date": "2026-12-01",
 "time": "18:00",
@@ -323,16 +103,6 @@
 "src": "birdland"
 },
 {
-"id": "s8643b781fc",
-"date": "2026-12-01",
-"time": "19:00",
-"title": "DCINY: Jubilaeum Holiday Gala",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/01/dciny-jubilaeum-holiday-gala-0700pm",
-"src": "carnegie"
-},
-{
 "id": "s0f82e6291f",
 "date": "2026-12-01",
 "time": "19:00",
@@ -351,76 +121,6 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/hjordys-5/",
 "src": "zincbar"
-},
-{
-"id": "sde23f4641a",
-"date": "2026-12-01",
-"time": "19:30",
-"title": "Leo B. Ruiz Memorial Recital",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/01/leo-b-ruiz-memorial-recital-0730pm",
-"src": "carnegie"
-},
-{
-"id": "s7bbf8a5497",
-"date": "2026-12-01",
-"time": "19:30",
-"title": "Rouvali Conducts Schubert\u2019s Great Symphony",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/rouvali-conducts-schubert",
-"src": "nyphil"
-},
-{
-"id": "s80db953760",
-"date": "2026-12-01",
-"time": "21:00",
-"title": "Reid Taylor Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34512-reid-taylor-trio/",
-"src": "mezzrow"
-},
-{
-"id": "se77046879d",
-"date": "2026-12-01",
-"time": "21:00",
-"title": "Diallo House Sextet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34531-diallo-house-sextet/",
-"src": "smalls"
-},
-{
-"id": "sdf6ebbd921",
-"date": "2026-12-01",
-"time": "22:00",
-"title": "Macys Parade Marquee Installation and Takedown (Film/TV) \u00b7 WEST 34 STREET between 7 AVENUE and BROADWAY \u2014 Curb Lane Only",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s6060eb9f2b",
-"date": "2026-12-01",
-"time": "23:30",
-"title": "VINYL AFTER HOURS",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34463-vinyl-after-hours/",
-"src": "mezzrow"
-},
-{
-"id": "s2a2111257e",
-"date": "2026-12-01",
-"time": "23:55",
-"title": "Jam Session Hosted By Kyle Colina",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34518-jam-session-hosted-by-kyle-colina/",
-"src": "smalls"
 },
 {
 "id": "sb89357e071",
@@ -673,13 +373,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s25d4d079a0",
+"id": "s1ac0282c13",
 "date": "2026-12-02",
 "time": "23:55",
-"title": "Jam Session Hosted By Carlos Abadie",
+"title": "Jam Session Hosted By Carlos Abadie\u2019s THE QUINTET",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34513-jam-session-hosted-by-carlos-abadie/",
+"url": "https://www.smallslive.com/events/34513-jam-session-hosted-by-carlos-abadies-the-quintet/",
 "src": "smalls"
 },
 {
@@ -1233,10 +933,30 @@
 "src": "zwirner"
 },
 {
+"id": "s239906cfc3",
+"date": "2026-12-04",
+"time": "",
+"title": "Dyckman Farmhouse Museum Store Winter Sale \u2014 opens",
+"venue": "Dyckman Farmhouse",
+"cat": "houses",
+"url": "https://dyckmanfarmhouse.org/event/dyckman-farmhouse-museum-store-winter-sale/",
+"src": "dyckman"
+},
+{
 "id": "se2dbc8357e",
 "date": "2026-12-05",
 "time": "00:01",
 "title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "seb6733a468",
+"date": "2026-12-05",
+"time": "08:45",
+"title": "Witness for Life (Religious Event) \u00b7 EAST 43 STREET between LEXINGTON AVENUE and 3 AVENUE, 2 A \u2014 Full Street Closure clo",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2123,16 +1843,6 @@
 "src": "stanns"
 },
 {
-"id": "sad2018d689",
-"date": "2026-12-08",
-"time": "19:00",
-"title": "Willerm Delisfort and Jason Marshall",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/willerm-delisfort-and-jason-marshall-dec8/",
-"src": "zincbar"
-},
-{
 "id": "sb2416c034d",
 "date": "2026-12-08",
 "time": "19:00",
@@ -2140,6 +1850,16 @@
 "venue": "Zinc Bar",
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/caelan-cardello-trio-5/",
+"src": "zincbar"
+},
+{
+"id": "sad2018d689",
+"date": "2026-12-08",
+"time": "19:00",
+"title": "Willerm Delisfort and Jason Marshall",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/willerm-delisfort-and-jason-marshall-dec8/",
 "src": "zincbar"
 },
 {
@@ -2293,13 +2013,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s8c6c429b69",
+"id": "s79d2cd67e8",
 "date": "2026-12-09",
 "time": "18:00",
-"title": "Marty Ehrlich Trio",
+"title": "Marty Ehrlich Trio Exaltation",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34541-marty-ehrlich-trio/",
+"url": "https://www.smallslive.com/events/34541-marty-ehrlich-trio-exaltation/",
 "src": "smalls"
 },
 {
@@ -3753,16 +3473,6 @@
 "src": "carnegie"
 },
 {
-"id": "sd2dee2464d",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20667/20668",
-"src": "dizzys"
-},
-{
 "id": "sb3b368b4eb",
 "date": "2026-12-15",
 "time": "19:00",
@@ -3770,6 +3480,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/21940/21941",
+"src": "dizzys"
+},
+{
+"id": "sd2dee2464d",
+"date": "2026-12-15",
+"time": "19:00",
+"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20667/20668",
 "src": "dizzys"
 },
 {
@@ -3851,16 +3571,6 @@
 "cat": "art",
 "url": "https://www.guggenheim.org/event/winter-member-shopping-week",
 "src": "guggenheim"
-},
-{
-"id": "sc86393c377",
-"date": "2026-12-15",
-"time": "",
-"title": "Mozart for Munchkins \u2014 final day",
-"venue": "Temple Emanu-El \u2014 Streicker",
-"cat": "classical",
-"url": "https://emanuelnyc.org/calendar/mozart-for-munchkins-3/",
-"src": "emanuel"
 },
 {
 "id": "sc530df9871",
@@ -6423,6 +6133,16 @@
 "src": "smalls"
 },
 {
+"id": "s1ff333fb8a",
+"date": "2026-12-30",
+"time": "11:00",
+"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "sf83a21cb98",
 "date": "2026-12-30",
 "time": "13:30",
@@ -6561,6 +6281,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34517-jam-session-hosted-by-carlos-abadie/",
 "src": "smalls"
+},
+{
+"id": "s9f6c3e3dde",
+"date": "2026-12-31",
+"time": "11:00",
+"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "s6b35ad0da8",
@@ -6741,6 +6471,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34680-greg-abate-quartet/",
 "src": "smalls"
+},
+{
+"id": "s68f5ad6d5b",
+"date": "2027-01-01",
+"time": "",
+"title": "Dyckman Farmhouse Museum Store Winter Sale \u2014 final day",
+"venue": "Dyckman Farmhouse",
+"cat": "houses",
+"url": "https://dyckmanfarmhouse.org/event/dyckman-farmhouse-museum-store-winter-sale/",
+"src": "dyckman"
 },
 {
 "id": "sa7e485e10a",
@@ -7753,6 +7493,16 @@
 "src": "nyphil"
 },
 {
+"id": "s8a51cf5e72",
+"date": "2027-01-14",
+"time": "18:00",
+"title": "George Colligan Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34848-george-colligan-quartet/",
+"src": "smalls"
+},
+{
 "id": "sbf957807f6",
 "date": "2027-01-14",
 "time": "18:00",
@@ -7773,6 +7523,16 @@
 "src": "birdland"
 },
 {
+"id": "sfd647e528e",
+"date": "2027-01-14",
+"time": "19:30",
+"title": "The Louis Armstrong Educational Foundation SATCHMO\u2122 and Lifetime Achievement Awards Ceremony and Concert",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22138/22139",
+"src": "dizzys"
+},
+{
 "id": "s2310091ad5",
 "date": "2027-01-14",
 "time": "20:00",
@@ -7783,6 +7543,26 @@
 "src": "bluenote"
 },
 {
+"id": "s5844ee6444",
+"date": "2027-01-14",
+"time": "21:00",
+"title": "Neal Kirkwood Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34878-neal-kirkwood-trio/",
+"src": "mezzrow"
+},
+{
+"id": "s71e3bcdc17",
+"date": "2027-01-14",
+"time": "22:00",
+"title": "SPILATA LIVE!",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22140/22141",
+"src": "dizzys"
+},
+{
 "id": "s1bff1c1c10",
 "date": "2027-01-14",
 "time": "",
@@ -7790,6 +7570,16 @@
 "venue": "David Zwirner",
 "cat": "global",
 "url": "https://www.davidzwirner.com/exhibitions/2027/on-kawara-todays",
+"src": "zwirner"
+},
+{
+"id": "se6f0e6bf21",
+"date": "2027-01-14",
+"time": "",
+"title": "Ren\u00e9 Dani\u00ebls \u2014 opens",
+"venue": "David Zwirner",
+"cat": "global",
+"url": "https://www.davidzwirner.com/exhibitions/2027/rene-daniels",
 "src": "zwirner"
 },
 {
@@ -8713,13 +8503,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -8831,6 +8621,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/14331564",
 "src": "birdland"
+},
+{
+"id": "s0f8cb15fe2",
+"date": "2027-01-25",
+"time": "18:00",
+"title": "Tony Moreno Sextet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34948-tony-moreno-sextet/",
+"src": "smalls"
 },
 {
 "id": "s0cc6ceb1d2",
@@ -9153,6 +8953,16 @@
 "src": "birdland"
 },
 {
+"id": "s38a5ee55c6",
+"date": "2027-01-29",
+"time": "18:00",
+"title": "Randy Ingram Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34863-randy-ingram-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sc5e486acbd",
 "date": "2027-01-29",
 "time": "18:00",
@@ -9301,6 +9111,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/danny-tobias-quartet-birdland-jazz-club-tickets/14309984",
 "src": "birdland"
+},
+{
+"id": "s3a98190988",
+"date": "2027-01-30",
+"time": "18:00",
+"title": "Randy Ingram Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34864-randy-ingram-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s3b21637e03",
@@ -10683,6 +10503,16 @@
 "src": "carnegie"
 },
 {
+"id": "sd8bc4aae62",
+"date": "2027-02-18",
+"time": "",
+"title": "Ren\u00e9 Dani\u00ebls \u2014 final day",
+"venue": "David Zwirner",
+"cat": "global",
+"url": "https://www.davidzwirner.com/exhibitions/2027/rene-daniels",
+"src": "zwirner"
+},
+{
 "id": "saea4bb96e1",
 "date": "2027-02-19",
 "time": "17:30",
@@ -11013,6 +10843,16 @@
 "src": "birdland"
 },
 {
+"id": "sd5b92c092a",
+"date": "2027-02-24",
+"time": "19:00",
+"title": "Character Actors Dining Society",
+"venue": "Carnegie Hall \u00b7 Stern Auditorium",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/02/24/character-actors-dining-society-0700pm",
+"src": "carnegie"
+},
+{
 "id": "s3884014076",
 "date": "2027-02-24",
 "time": "19:30",
@@ -11147,7 +10987,7 @@
 "date": "2027-02-26",
 "time": "19:30",
 "title": "Amazonas 2027",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
+"venue": "Carnegie Hall",
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/02/26/amazonas-2027-0730pm",
 "src": "carnegie"
@@ -11823,13 +11663,13 @@
 "src": "birdland"
 },
 {
-"id": "s80b53e8a6c",
+"id": "s61bafec3b0",
 "date": "2027-03-07",
 "time": "19:30",
-"title": "NY Classical Debut Awards",
+"title": "NY Classical Debut Awards Gala Concert",
 "venue": "Carnegie Hall \u00b7 Weill Recital Hall",
 "cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2027/03/07/ny-classical-debut-awards-0730pm",
+"url": "https://www.carnegiehall.org/calendar/2027/03/07/ny-classical-debut-awards-gala-concert-0730pm",
 "src": "carnegie"
 },
 {
@@ -12581,16 +12421,6 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/isaiah-j-thompson-trio-birdland-jazz-club-tickets/14401184",
 "src": "birdland"
-},
-{
-"id": "sba9221aff0",
-"date": "2027-03-20",
-"time": "",
-"title": "Evan Gershkovich in Conversation with David Remnick",
-"venue": "Temple Emanu-El \u2014 Streicker",
-"cat": "classical",
-"url": "https://emanuelnyc.org/calendar/evan-gershkovich-in-conversation-with-david-remnick/",
-"src": "emanuel"
 },
 {
 "id": "s95b367369b",
@@ -14323,6 +14153,16 @@
 "src": "nycballet"
 },
 {
+"id": "sf9460393c9",
+"date": "2027-04-20",
+"time": "",
+"title": "Spring Soir\u00e9e 2027",
+"venue": "New York Academy of Sciences",
+"cat": "talks",
+"url": "https://www.nyas.org/shaping-science/events/spring-soiree-2027/",
+"src": "nyas"
+},
+{
 "id": "s5fe6d502ee",
 "date": "2027-04-21",
 "time": "19:00",
@@ -14561,6 +14401,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/spring-2027/all-balanchine-iv",
 "src": "nycballet"
+},
+{
+"id": "sbb0009ed80",
+"date": "2027-04-25",
+"time": "17:30",
+"title": "Luciano Minetti Trio",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/luciano-minetti-trio-birdland-jazz-club-tickets/15081743",
+"src": "birdland"
 },
 {
 "id": "s9685781f21",
@@ -16633,6 +16483,16 @@
 "src": "dizzys"
 },
 {
+"id": "s65f66d73a6",
+"date": "2027-06-05",
+"time": "19:00",
+"title": "Winter Concert with the Philharmonic Youth Choir",
+"venue": "New York Philharmonic",
+"cat": "classical",
+"url": "https://www.nyphil.org/concerts-tickets/2627/winter-concert-with-the-philharmonic-youth-choir",
+"src": "nyphil"
+},
+{
 "id": "s33f4fb3c18",
 "date": "2027-06-05",
 "time": "19:30",
@@ -17603,6 +17463,16 @@
 "src": "carnegie"
 },
 {
+"id": "s6f9bfc54b6",
+"date": "2027-07-01",
+"time": "20:00",
+"title": "NY Classical Debut Awards Gala Concert",
+"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/07/01/ny-classical-debut-awards-gala-concert-0800pm",
+"src": "carnegie"
+},
+{
 "id": "s698d111fee",
 "date": "2027-07-02",
 "time": "20:00",
@@ -17710,6 +17580,16 @@
 "venue": "Carnegie Hall \u00b7 Stern Auditorium",
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/07/11/mercyme-in-concert-0700pm",
+"src": "carnegie"
+},
+{
+"id": "s6c568fc762",
+"date": "2027-07-11",
+"time": "19:30",
+"title": "2027 Concordia Music Competition Top Honors Recital",
+"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/07/11/2027-concordia-music-competition-top-honors-recital-0730pm",
 "src": "carnegie"
 },
 {
@@ -18203,6 +18083,26 @@
 "src": "japansociety"
 },
 {
+"id": "sd33dda3c93",
+"date": "2027-11-03",
+"time": "",
+"title": "Mozart for Munchkins \u2014 opens",
+"venue": "Temple Emanu-El \u2014 Streicker",
+"cat": "classical",
+"url": "https://emanuelnyc.org/calendar/mozart-for-munchkins-3/",
+"src": "emanuel"
+},
+{
+"id": "sfa24994094",
+"date": "2027-11-04",
+"time": "",
+"title": "Ichi-go Ichi-e (\u4e00\u671f\u4e00\u4f1a) with Elizabeth Brown on Shakuhachi",
+"venue": "Japan Society",
+"cat": "talks",
+"url": "https://japansociety.org/events/ichi-go-ichi-e-with-elizabeth-brown-on-shakuhachi/",
+"src": "japansociety"
+},
+{
 "id": "s6e57d3236a",
 "date": "2027-11-07",
 "time": "",
@@ -18211,6 +18111,46 @@
 "cat": "talks",
 "url": "https://japansociety.org/events/exonemo-terminal-at-nowhere/",
 "src": "japansociety"
+},
+{
+"id": "s9623611bf9",
+"date": "2027-11-15",
+"time": "",
+"title": "The Seven Bridges",
+"venue": "Japan Society",
+"cat": "talks",
+"url": "https://japansociety.org/events/the-seven-bridges/",
+"src": "japansociety"
+},
+{
+"id": "sf5c37225f1",
+"date": "2027-11-19",
+"time": "",
+"title": "Discover Design at Andrew Heiskell Braille and Talking Book Library: Design Across Time",
+"venue": "Cooper Hewitt",
+"cat": "art",
+"url": "https://www.cooperhewitt.org/event/discover-design-at-andrew-heiskell-braille-and-talking-book-library-design-across-time-11-19-2026/",
+"src": "cooperhewitt"
+},
+{
+"id": "s3485526dfd",
+"date": "2027-11-19",
+"time": "",
+"title": "Member Morning: Guggenheim Pop",
+"venue": "Guggenheim",
+"cat": "art",
+"url": "https://www.guggenheim.org/event/member-morning-guggenheim-pop",
+"src": "guggenheim"
+},
+{
+"id": "s4267d43e10",
+"date": "2027-12-15",
+"time": "",
+"title": "Mozart for Munchkins \u2014 final day",
+"venue": "Temple Emanu-El \u2014 Streicker",
+"cat": "classical",
+"url": "https://emanuelnyc.org/calendar/mozart-for-munchkins-3/",
+"src": "emanuel"
 }
 ]
 }
