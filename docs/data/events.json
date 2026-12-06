@@ -1,127 +1,7 @@
 {
-"generated": "2026-12-05T17:37:01+00:00",
-"count": 1910,
+"generated": "2026-12-06T17:34:02+00:00",
+"count": 1923,
 "events": [
-{
-"id": "sedc3d5aaf6",
-"date": "2026-12-04",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s1d0b8ef115",
-"date": "2026-12-04",
-"time": "07:00",
-"title": "SPOTIFY WRAPPED NYC POP 2026 (Street Event) \u00b7 BOWERY between RIVINGTON STREET and DELANCEY STREET, RIVING \u2014 Curb Lane On",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "se8051eabd3",
-"date": "2026-12-04",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sfc7570070e",
-"date": "2026-12-04",
-"time": "08:00",
-"title": "Guinness at 179 West Broadway (Street Event) \u00b7 WEST BROADWAY between LEONARD STREET and WORTH STREET \u2014 Sidewalk and Curb",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sf55be30b1e",
-"date": "2026-12-04",
-"time": "08:00",
-"title": "Athena Club at 145 Allen St (Street Event) \u00b7 ALLEN STREET between RIVINGTON STREET and DELANCEY STREET \u2014 Sidewalk and Cu",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sfc8c4b81f6",
-"date": "2026-12-04",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s5da524f662",
-"date": "2026-12-04",
-"time": "12:30",
-"title": "1-Old Navy Holiday Gift Truck at 147 E. 86th St. (Street Event) \u00b7 EAST 86 STREET between 3 AVENUE and LEXINGTON AVENUE \u2014",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "scddf355f53",
-"date": "2026-12-04",
-"time": "16:30",
-"title": "Holiday Lighting (Plaza Partner Event) \u00b7 Bogardus Plaza: Bogardus Plaza Hudson Street between Chamber \u2014 Pedestrian Plaza",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s5579609ded",
-"date": "2026-12-04",
-"time": "19:30",
-"title": "Bruce Liu Performs Tchaikovsky",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/bruce-liu-and-nielsen",
-"src": "nyphil"
-},
-{
-"id": "s8e1184dbe7",
-"date": "2026-12-04",
-"time": "20:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "s8e5ad80b74",
-"date": "2026-12-04",
-"time": "",
-"title": "Unseen. Until Now.",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-"src": "zwirner"
-},
-{
-"id": "s239906cfc3",
-"date": "2026-12-04",
-"time": "",
-"title": "Dyckman Farmhouse Museum Store Winter Sale \u2014 opens",
-"venue": "Dyckman Farmhouse",
-"cat": "houses",
-"url": "https://dyckmanfarmhouse.org/event/dyckman-farmhouse-museum-store-winter-sale/",
-"src": "dyckman"
-},
 {
 "id": "se2dbc8357e",
 "date": "2026-12-05",
@@ -163,16 +43,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s3898d5aa9a",
-"date": "2026-12-05",
-"time": "12:00",
-"title": "Very Young People\u2019s Concerts: \u201cMake Believe\u201d",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/vypc-dec",
-"src": "nyphil"
-},
-{
 "id": "s93ece81870",
 "date": "2026-12-05",
 "time": "12:30",
@@ -181,26 +51,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "sb148b7e8ad",
-"date": "2026-12-05",
-"time": "13:00",
-"title": "Veritas International Music Competition Winners' Recital",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/05/veritas-international-music-competition-winners-recital-0100pm",
-"src": "carnegie"
-},
-{
-"id": "s959cf9991a",
-"date": "2026-12-05",
-"time": "13:00",
-"title": "Discover Green-Wood Trolley Tour",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/discover-green-wood-trolley-tour-31/",
-"src": "greenwood"
 },
 {
 "id": "s79db58b865",
@@ -233,16 +83,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s2e04711218",
-"date": "2026-12-05",
-"time": "13:30",
-"title": "New York Holiday Swing with Svetlana & The New York Collective",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/new-york-holiday-swing-with-blue-note-jazz-club-tickets/14342794",
-"src": "bluenote"
-},
-{
 "id": "sa7cc553406",
 "date": "2026-12-05",
 "time": "14:00",
@@ -251,176 +91,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "s5a44c82a27",
-"date": "2026-12-05",
-"time": "14:00",
-"title": "The Art of Wellbeing | Take A Breath: Songs of the Season",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/take-a-breath-dec",
-"src": "nyphil"
-},
-{
-"id": "s069a992243",
-"date": "2026-12-05",
-"time": "14:00",
-"title": "Smalls Afternoon Jam Session Hosted by Tyler Mitchell",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34999-smalls-afternoon-jam-session-hosted-by-tyler-mitchell/",
-"src": "smalls"
-},
-{
-"id": "sbaf3a29060",
-"date": "2026-12-05",
-"time": "17:30",
-"title": "Quintin Harris Trio",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/quintin-harris-trio-birdland-jazz-club-tickets/14337904",
-"src": "birdland"
-},
-{
-"id": "s4072451299",
-"date": "2026-12-05",
-"time": "18:00",
-"title": "Miguel Zen\u00c3\u00b3n & Luis Perdomo",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34555-miguel-zenon-luis-perdomo/",
-"src": "mezzrow"
-},
-{
-"id": "s14dd0e7424",
-"date": "2026-12-05",
-"time": "18:00",
-"title": "Miguel Zen\u00f3n & Luis Perdomo",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34555-miguel-zenon-luis-perdomo/",
-"src": "mezzrow"
-},
-{
-"id": "sb43ff64fbd",
-"date": "2026-12-05",
-"time": "18:00",
-"title": "David Smith Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34536-david-smith-quintet/",
-"src": "smalls"
-},
-{
-"id": "s5325347dac",
-"date": "2026-12-05",
-"time": "18:00",
-"title": "Eric Alexander Quartet featuring George Cables \u00e2\u20ac\u0153Fifth Quadrant\u00e2\u20ac\u009d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13933/?date=2026-12-05",
-"src": "smoke"
-},
-{
-"id": "s942d1d2841",
-"date": "2026-12-05",
-"time": "18:00",
-"title": "Eric Alexander Quartet featuring George Cables \u201cFifth Quadrant\u201d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13933/?date=2026-12-05",
-"src": "smoke"
-},
-{
-"id": "s93eed06f52",
-"date": "2026-12-05",
-"time": "18:30",
-"title": "Eric Alexander Quartet featuring Cyrus Chestnut \u00e2\u20ac\u0153Fifth Quadrant\u00e2\u20ac\u009d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13397/?date=2026-12-05",
-"src": "smoke"
-},
-{
-"id": "s7bc8600a87",
-"date": "2026-12-05",
-"time": "18:30",
-"title": "Eric Alexander Quartet featuring Cyrus Chestnut \u201cFifth Quadrant\u201d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13397/?date=2026-12-05",
-"src": "smoke"
-},
-{
-"id": "s75110b649c",
-"date": "2026-12-05",
-"time": "19:00",
-"title": "Brandee Younger",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/brandee-younger-birdland-theater-tickets/14337874",
-"src": "birdland"
-},
-{
-"id": "s3f5de2d2b7",
-"date": "2026-12-05",
-"time": "19:00",
-"title": "Mimi Fox Organ Trio",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21905/21910",
-"src": "dizzys"
-},
-{
-"id": "s40b8c7bd70",
-"date": "2026-12-05",
-"time": "19:00",
-"title": "Saigon",
-"venue": "St. Ann's Warehouse",
-"cat": "talks",
-"url": "https://stannswarehouse.org/show/saigon-3/",
-"src": "stanns"
-},
-{
-"id": "s134cc0aaeb",
-"date": "2026-12-05",
-"time": "19:30",
-"title": "Bruce Liu Performs Tchaikovsky",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/bruce-liu-and-nielsen",
-"src": "nyphil"
-},
-{
-"id": "s9a49f0729b",
-"date": "2026-12-05",
-"time": "20:00",
-"title": "Cindy Blackman Santana",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/cindy-blackman-santana-blue-note-jazz-club-tickets/15031983",
-"src": "bluenote"
-},
-{
-"id": "sebeaedb0f7",
-"date": "2026-12-05",
-"time": "20:00",
-"title": "A Night of Inspiration",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/05/a-night-of-inspiration-0800pm",
-"src": "carnegie"
-},
-{
-"id": "s7db45c32ba",
-"date": "2026-12-05",
-"time": "20:00",
-"title": "Korean Youth Honor Society Music Competition Winners' Recital",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/05/korean-youth-honor-society-music-competition-winners-recital-0800pm",
-"src": "carnegie"
 },
 {
 "id": "sbf51eef569",
@@ -433,66 +103,6 @@
 "src": "nycballet"
 },
 {
-"id": "s0f27a21b4e",
-"date": "2026-12-05",
-"time": "20:30",
-"title": "Joe Lovano Nonet",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/joe-lovano-nonet-birdland-jazz-club-tickets/15006663",
-"src": "birdland"
-},
-{
-"id": "s80d38990cd",
-"date": "2026-12-05",
-"time": "21:00",
-"title": "Bill Cunliffe Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34553-bill-cunliffe-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sdad8cba88a",
-"date": "2026-12-05",
-"time": "21:00",
-"title": "John Hebert Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34599-john-hebert-quartet/",
-"src": "smalls"
-},
-{
-"id": "se56d696879",
-"date": "2026-12-05",
-"time": "23:55",
-"title": "Solo Piano With William Hill III",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34684-solo-piano-with-william-hill-iii/",
-"src": "mezzrow"
-},
-{
-"id": "s8f8e2b24ce",
-"date": "2026-12-05",
-"time": "23:55",
-"title": "Matt Martinez Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34667-matt-martinez-quartet/",
-"src": "smalls"
-},
-{
-"id": "s36abf0c2da",
-"date": "2026-12-05",
-"time": "",
-"title": "Unseen. Until Now.",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/outside-in-benefit",
-"src": "zwirner"
-},
-{
 "id": "sdd72a953f0",
 "date": "2026-12-06",
 "time": "00:01",
@@ -503,20 +113,20 @@
 "src": "nycpermits"
 },
 {
-"id": "s4c13cb15fb",
+"id": "s70b641dc78",
 "date": "2026-12-06",
 "time": "08:00",
-"title": "Antorcha Guadalupana Manhattan/Bronx (Religious Event) \u00b7 328 WEST 14 STREET, WEST 14 STREET between 8 AVE and 1ST \u2014 Full",
+"title": "Glow Recipe x Ulta Brand Launch at 620 Sixth Ave. (Street Event) \u00b7 6 AVENUE between WEST 18 STREET and WEST 19 STREET \u2014 ",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
 },
 {
-"id": "s70b641dc78",
+"id": "s4c13cb15fb",
 "date": "2026-12-06",
 "time": "08:00",
-"title": "Glow Recipe x Ulta Brand Launch at 620 Sixth Ave. (Street Event) \u00b7 6 AVENUE between WEST 18 STREET and WEST 19 STREET \u2014 ",
+"title": "Antorcha Guadalupana Manhattan/Bronx (Religious Event) \u00b7 328 WEST 14 STREET, WEST 14 STREET between 8 AVE and 1ST \u2014 Full",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -543,20 +153,20 @@
 "src": "greenwood"
 },
 {
-"id": "s1d0262f373",
+"id": "s7d0d772b86",
 "date": "2026-12-06",
 "time": "11:00",
-"title": "LES Holiday Parade 2026 \u00b7 GRAND STREET between ALLEN STREET and ORCHARD STREET, GRAND \u2014 Full Street Closure closure",
+"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
 },
 {
-"id": "s7d0d772b86",
+"id": "s1d0262f373",
 "date": "2026-12-06",
 "time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"title": "LES Holiday Parade 2026 \u00b7 GRAND STREET between ALLEN STREET and ORCHARD STREET, GRAND \u2014 Full Street Closure closure",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -693,6 +303,16 @@
 "src": "smalls"
 },
 {
+"id": "s8911fd694c",
+"date": "2026-12-06",
+"time": "18:00",
+"title": "Eric Alexander Quartet featuring George Cables \u00e2\u20ac\u0153Fifth Quadrant\u00e2\u20ac\u009d Record Release",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/13933/?date=2026-12-06",
+"src": "smoke"
+},
+{
 "id": "sc3f30413e1",
 "date": "2026-12-06",
 "time": "18:00",
@@ -713,6 +333,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s898ac665ba",
+"date": "2026-12-06",
+"time": "18:30",
+"title": "Eric Alexander Quartet featuring Cyrus Chestnut \u00e2\u20ac\u0153Fifth Quadrant\u00e2\u20ac\u009d Record Release",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/13397/?date=2026-12-06",
+"src": "smoke"
+},
+{
 "id": "sc32e5a7190",
 "date": "2026-12-06",
 "time": "18:30",
@@ -723,6 +353,16 @@
 "src": "smoke"
 },
 {
+"id": "s460b308351",
+"date": "2026-12-06",
+"time": "19:00",
+"title": "Laura Anglade",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/laura-anglade-birdland-theater-tickets/14337884",
+"src": "birdland"
+},
+{
 "id": "sa39b12acf4",
 "date": "2026-12-06",
 "time": "19:30",
@@ -731,6 +371,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2026/12/06/2026-bmf-national-concert-series-new-york-0730pm",
 "src": "carnegie"
+},
+{
+"id": "sf1317a1a3f",
+"date": "2026-12-06",
+"time": "19:30",
+"title": "Valtinho Anast\u00c3\u00a1cio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/valtinho-anastacio-83/",
+"src": "zincbar"
 },
 {
 "id": "scc042d079b",
@@ -933,16 +583,6 @@
 "src": "mezzrow"
 },
 {
-"id": "sf7d3d18f05",
-"date": "2026-12-07",
-"time": "21:00",
-"title": "Joe Farnsworth Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34600-joe-farnsworth-quartet/",
-"src": "smalls"
-},
-{
 "id": "se16ccca6d6",
 "date": "2026-12-07",
 "time": "21:00",
@@ -950,6 +590,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34600-ben-solomon-quartet/",
+"src": "smalls"
+},
+{
+"id": "sf7d3d18f05",
+"date": "2026-12-07",
+"time": "21:00",
+"title": "Joe Farnsworth Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34600-joe-farnsworth-quartet/",
 "src": "smalls"
 },
 {
@@ -1753,13 +1403,13 @@
 "src": "nycpermits"
 },
 {
-"id": "s761328e949",
+"id": "sd2ee7189f9",
 "date": "2026-12-11",
 "time": "07:00",
-"title": "The Anthony Bolden Quartet",
+"title": "The Anthony Bolden Quintet",
 "venue": "Zinc Bar",
 "cat": "jazz",
-"url": "https://www.zincbar.com/event/the-anthony-bolden-quartet-3/",
+"url": "https://www.zincbar.com/event/the-anthony-bolden-quintet-3/",
 "src": "zincbar"
 },
 {
@@ -2893,16 +2543,6 @@
 "src": "carnegie"
 },
 {
-"id": "sd2dee2464d",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20667/20668",
-"src": "dizzys"
-},
-{
 "id": "sb3b368b4eb",
 "date": "2026-12-15",
 "time": "19:00",
@@ -2910,6 +2550,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/21940/21941",
+"src": "dizzys"
+},
+{
+"id": "sd2dee2464d",
+"date": "2026-12-15",
+"time": "19:00",
+"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20667/20668",
 "src": "dizzys"
 },
 {
@@ -4733,6 +4383,16 @@
 "src": "birdland"
 },
 {
+"id": "sfdff5356ab",
+"date": "2026-12-24",
+"time": "18:00",
+"title": "Marc Devine Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35209-marc-devine-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s4d70f81521",
 "date": "2026-12-24",
 "time": "18:00",
@@ -5973,6 +5633,16 @@
 "src": "smalls"
 },
 {
+"id": "scca207d804",
+"date": "2027-01-01",
+"time": "23:55",
+"title": "Solo Piano with Raphael D'Lugoff",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35045-solo-piano-with-raphael-dlugoff/",
+"src": "mezzrow"
+},
+{
 "id": "s5e369162b0",
 "date": "2027-01-01",
 "time": "23:55",
@@ -6153,6 +5823,16 @@
 "src": "smalls"
 },
 {
+"id": "s05ad2f0840",
+"date": "2027-01-02",
+"time": "23:55",
+"title": "Solo Piano with Raphael D'Lugoff",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35046-solo-piano-with-raphael-dlugoff/",
+"src": "mezzrow"
+},
+{
 "id": "sf1f9aa067f",
 "date": "2027-01-02",
 "time": "23:55",
@@ -6201,6 +5881,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/copland-clarinet-concerto",
 "src": "nyphil"
+},
+{
+"id": "sc704ed8e14",
+"date": "2027-01-03",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35133-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/",
+"src": "smalls"
 },
 {
 "id": "sd785dbeea6",
@@ -6303,6 +5993,16 @@
 "src": "smalls"
 },
 {
+"id": "s2d85cda2d0",
+"date": "2027-01-03",
+"time": "23:55",
+"title": "Jam Session Hosted By Aaron Johnson",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35134-jam-session-hosted-by-aaron-johnson/",
+"src": "smalls"
+},
+{
 "id": "s8f23b61134",
 "date": "2027-01-04",
 "time": "18:00",
@@ -6381,6 +6081,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/14309594",
 "src": "birdland"
+},
+{
+"id": "s27b4258288",
+"date": "2027-01-04",
+"time": "23:55",
+"title": "Jam Session Hosted By Mike Boone",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35135-jam-session-hosted-by-mike-boone/",
+"src": "smalls"
 },
 {
 "id": "sdc50766661",
@@ -6463,6 +6173,16 @@
 "src": "smalls"
 },
 {
+"id": "s930cbeb6ef",
+"date": "2027-01-05",
+"time": "23:55",
+"title": "Jam Session Hosted By Jason Clotter",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35136-jam-session-hosted-by-jason-clotter/",
+"src": "smalls"
+},
+{
 "id": "sa50d61d43d",
 "date": "2027-01-06",
 "time": "18:00",
@@ -6540,6 +6260,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34743-chet-doxas-sextet/",
+"src": "smalls"
+},
+{
+"id": "sa3066ebf07",
+"date": "2027-01-06",
+"time": "23:55",
+"title": "Jam Session Hosted By Carlos Abadie",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35137-jam-session-hosted-by-carlos-abadie/",
 "src": "smalls"
 },
 {
@@ -6630,6 +6360,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34745-michael-cruse-quartet/",
+"src": "smalls"
+},
+{
+"id": "s62ed7251ed",
+"date": "2027-01-07",
+"time": "23:45",
+"title": "Jam Session Hosted by Ben Barnett",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35139-jam-session-hosted-by-ben-barnett/",
 "src": "smalls"
 },
 {
@@ -6743,6 +6483,16 @@
 "src": "smalls"
 },
 {
+"id": "s74db4fd21a",
+"date": "2027-01-08",
+"time": "23:55",
+"title": "Solo Piano With Andrea Domenici",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35047-solo-piano-with-andrea-domenici/",
+"src": "mezzrow"
+},
+{
 "id": "s40182dbb1f",
 "date": "2027-01-08",
 "time": "23:55",
@@ -6781,6 +6531,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/09/crescendo-international-competition-winners-recital-0100pm",
 "src": "carnegie"
+},
+{
+"id": "s4dd431c2e3",
+"date": "2027-01-09",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by David Sandman",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35143-smalls-afternoon-jam-session-hosted-by-david-sandman/",
+"src": "smalls"
 },
 {
 "id": "s0c41908254",
@@ -6893,6 +6653,16 @@
 "src": "smalls"
 },
 {
+"id": "s7fd5af2937",
+"date": "2027-01-09",
+"time": "23:55",
+"title": "Solo Piano With Andrea Domenici",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35048-solo-piano-with-andrea-domenici/",
+"src": "mezzrow"
+},
+{
 "id": "sfcdc99163e",
 "date": "2027-01-09",
 "time": "23:55",
@@ -6931,6 +6701,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/10/attack-on-titan--symphony-from-paradis-0200pm",
 "src": "carnegie"
+},
+{
+"id": "s80184a73a8",
+"date": "2027-01-10",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35144-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/",
+"src": "smalls"
 },
 {
 "id": "sbcdb7a048c",
@@ -7033,6 +6813,16 @@
 "src": "smalls"
 },
 {
+"id": "sc8a042ca93",
+"date": "2027-01-10",
+"time": "23:55",
+"title": "Jam Session hosted by Panas Athanatos",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35147-jam-session-hosted-by-panas-athanatos/",
+"src": "smalls"
+},
+{
 "id": "sfb7cb301c0",
 "date": "2027-01-11",
 "time": "18:00",
@@ -7123,6 +6913,16 @@
 "src": "birdland"
 },
 {
+"id": "s5862284da9",
+"date": "2027-01-11",
+"time": "23:55",
+"title": "Jam Session Hosted By Adam Ray Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35148-jam-session-hosted-by-adam-ray-quartet/",
+"src": "smalls"
+},
+{
 "id": "sc62072b2ff",
 "date": "2027-01-12",
 "time": "18:00",
@@ -7210,6 +7010,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34870-nabate-isles-quartet/",
+"src": "smalls"
+},
+{
+"id": "sf088604fcf",
+"date": "2027-01-12",
+"time": "23:55",
+"title": "Jam Session Hosted By Kyle Colina",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35149-jam-session-hosted-by-kyle-colina/",
 "src": "smalls"
 },
 {
@@ -7353,13 +7163,23 @@
 "src": "mezzrow"
 },
 {
-"id": "s859302e193",
+"id": "s46aa2e826a",
 "date": "2027-01-13",
 "time": "21:00",
-"title": "Matt Chertkoff Quartet",
+"title": "Matt Chertkoff Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34872-matt-chertkoff-quartet/",
+"url": "https://www.smallslive.com/events/34872-matt-chertkoff-quintet/",
+"src": "smalls"
+},
+{
+"id": "s82de173dd4",
+"date": "2027-01-13",
+"time": "23:55",
+"title": "Jam Session Hosted By Carlos Abadie",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35150-jam-session-hosted-by-carlos-abadie/",
 "src": "smalls"
 },
 {
@@ -7461,6 +7281,16 @@
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/22140/22141",
 "src": "dizzys"
+},
+{
+"id": "sb666f93b18",
+"date": "2027-01-14",
+"time": "23:55",
+"title": "Jam Session Hosted By Matt Snow",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35155-jam-session-hosted-by-matt-snow/",
+"src": "smalls"
 },
 {
 "id": "s1bff1c1c10",
@@ -7601,6 +7431,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34852-rudresh-mahanthappa-quartet/",
 "src": "smalls"
+},
+{
+"id": "s192251ebe7",
+"date": "2027-01-15",
+"time": "23:55",
+"title": "Solo Piano with Jill McCarron",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35049-solo-piano-with-jill-mccarron/",
+"src": "mezzrow"
 },
 {
 "id": "s694ed78979",
@@ -7763,6 +7603,16 @@
 "src": "smalls"
 },
 {
+"id": "s48c2cad280",
+"date": "2027-01-16",
+"time": "23:55",
+"title": "Solo Piano with Jill McCarron",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35050-solo-piano-with-jill-mccarron/",
+"src": "mezzrow"
+},
+{
 "id": "s176dfea9ce",
 "date": "2027-01-16",
 "time": "23:55",
@@ -7801,6 +7651,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/17/dciny-visions-of-light-0200pm",
 "src": "carnegie"
+},
+{
+"id": "s4e48c312d7",
+"date": "2027-01-17",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35145-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/",
+"src": "smalls"
 },
 {
 "id": "s2e5851f763",
@@ -7943,6 +7803,16 @@
 "src": "dizzys"
 },
 {
+"id": "sa139553b8a",
+"date": "2027-01-17",
+"time": "23:55",
+"title": "Jam Session Hosted By Andrew Kushnir",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34440-jam-session-hosted-by-andrew-kushnir/",
+"src": "smalls"
+},
+{
 "id": "se630d97731",
 "date": "2027-01-18",
 "time": "18:00",
@@ -8030,6 +7900,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34892-rico-jones-quartet/",
+"src": "smalls"
+},
+{
+"id": "s3c525f369d",
+"date": "2027-01-18",
+"time": "23:55",
+"title": "Jam Session Hosted By Mike Boone",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35160-jam-session-hosted-by-mike-boone/",
 "src": "smalls"
 },
 {
@@ -8130,6 +8010,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34894-lummie-spann-quartet/",
+"src": "smalls"
+},
+{
+"id": "sc0e9201373",
+"date": "2027-01-19",
+"time": "23:55",
+"title": "Jam Session Hosted By Jason Clotter",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35161-jam-session-hosted-by-jason-clotter/",
 "src": "smalls"
 },
 {
@@ -8273,6 +8163,16 @@
 "src": "smalls"
 },
 {
+"id": "s99b7a90b05",
+"date": "2027-01-20",
+"time": "23:55",
+"title": "Jam Session Hosted By Carlos Abadie",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35162-jam-session-hosted-by-carlos-abadie/",
+"src": "smalls"
+},
+{
 "id": "s826045ce0b",
 "date": "2027-01-21",
 "time": "09:45",
@@ -8413,16 +8313,6 @@
 "src": "smalls"
 },
 {
-"id": "s029f1b738b",
-"date": "2027-01-21",
-"time": "23:55",
-"title": "Jam Session Hosted By George Garzone",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34939-jam-session-hosted-by-george-garzone/",
-"src": "smalls"
-},
-{
 "id": "s7d8cd1b6dd",
 "date": "2027-01-21",
 "time": "23:55",
@@ -8430,6 +8320,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34939-jam-session-hosted-by-ben-barnett/",
+"src": "smalls"
+},
+{
+"id": "s029f1b738b",
+"date": "2027-01-21",
+"time": "23:55",
+"title": "Jam Session Hosted By George Garzone",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34939-jam-session-hosted-by-george-garzone/",
 "src": "smalls"
 },
 {
@@ -8593,6 +8493,16 @@
 "src": "mezzrow"
 },
 {
+"id": "se9658c05a4",
+"date": "2027-01-22",
+"time": "23:55",
+"title": "Matt Martinez Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34496-matt-martinez-quartet/",
+"src": "smalls"
+},
+{
 "id": "s464c48b2d2",
 "date": "2027-01-23",
 "time": "13:00",
@@ -8611,6 +8521,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/23/elite-international-music-competition-winners-recital-0100pm",
 "src": "carnegie"
+},
+{
+"id": "s9ca2f16afd",
+"date": "2027-01-23",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Scott Ritchie",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35166-smalls-afternoon-jam-session-hosted-by-scott-ritchie/",
+"src": "smalls"
 },
 {
 "id": "s1f53a2eee4",
@@ -8763,6 +8683,16 @@
 "src": "mezzrow"
 },
 {
+"id": "sa14ab6e0f3",
+"date": "2027-01-23",
+"time": "23:55",
+"title": "Matt Martinez Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35164-matt-martinez-quartet/",
+"src": "smalls"
+},
+{
 "id": "s157247c6bb",
 "date": "2027-01-24",
 "time": "13:00",
@@ -8773,13 +8703,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -8791,6 +8721,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/24/festival-of-orchestras-0200pm",
 "src": "carnegie"
+},
+{
+"id": "s9bccbda871",
+"date": "2027-01-24",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35168-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/",
+"src": "smalls"
 },
 {
 "id": "sb4523274fa",
@@ -8923,6 +8863,16 @@
 "src": "smalls"
 },
 {
+"id": "sc79eeaca9c",
+"date": "2027-01-24",
+"time": "23:55",
+"title": "Jam Session Hosted by Jeff McGregor",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35169-jam-session-hosted-by-jeff-mcgregor/",
+"src": "smalls"
+},
+{
 "id": "s726e34f39a",
 "date": "2027-01-25",
 "time": "18:00",
@@ -9003,6 +8953,16 @@
 "src": "mezzrow"
 },
 {
+"id": "s46937ef88c",
+"date": "2027-01-25",
+"time": "21:00",
+"title": "Ari Hoenig Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35170-ari-hoenig-quartet/",
+"src": "smalls"
+},
+{
 "id": "s6784cfd4f0",
 "date": "2027-01-25",
 "time": "21:30",
@@ -9011,6 +8971,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/14309614",
 "src": "birdland"
+},
+{
+"id": "s2b68dd2098",
+"date": "2027-01-25",
+"time": "23:55",
+"title": "Jam Session Hosted By Adam Ray Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35171-jam-session-hosted-by-adam-ray-quartet/",
+"src": "smalls"
 },
 {
 "id": "s46da474ca4",
@@ -9041,6 +9011,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34996-jeremy-manasia-trio/",
 "src": "mezzrow"
+},
+{
+"id": "sa2305c5a85",
+"date": "2027-01-26",
+"time": "18:00",
+"title": "Steve Nelson Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35174-steve-nelson-quartet/",
+"src": "smalls"
 },
 {
 "id": "s030f2b9827",
@@ -9111,6 +9091,36 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/26/ars-longa-china-sound-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s226780ca2e",
+"date": "2027-01-26",
+"time": "21:00",
+"title": "Jesse Green Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35044-jesse-green-trio/",
+"src": "mezzrow"
+},
+{
+"id": "sd901dd2694",
+"date": "2027-01-26",
+"time": "21:00",
+"title": "David Gibson Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35173-david-gibson-quartet/",
+"src": "smalls"
+},
+{
+"id": "s0dc040152a",
+"date": "2027-01-26",
+"time": "23:55",
+"title": "Jam Session Hosted By Kyle Colina",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35172-jam-session-hosted-by-kyle-colina/",
+"src": "smalls"
 },
 {
 "id": "sf52711069e",
@@ -9200,6 +9210,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34949-neal-caine-quartet/",
+"src": "smalls"
+},
+{
+"id": "s48b742a6e6",
+"date": "2027-01-27",
+"time": "23:55",
+"title": "Jam Session Hosted By Carlos Abadie",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35163-jam-session-hosted-by-carlos-abadie/",
 "src": "smalls"
 },
 {
@@ -9343,6 +9363,16 @@
 "src": "smalls"
 },
 {
+"id": "sade7178d06",
+"date": "2027-01-28",
+"time": "23:55",
+"title": "Jam Session Hosted By Matt Snow",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35156-jam-session-hosted-by-matt-snow/",
+"src": "smalls"
+},
+{
 "id": "sc58f21f334",
 "date": "2027-01-29",
 "time": "17:30",
@@ -9363,13 +9393,13 @@
 "src": "mezzrow"
 },
 {
-"id": "sfe669d3a45",
+"id": "sa773a9b747",
 "date": "2027-01-29",
 "time": "18:00",
-"title": "Steve Davis Quartet",
+"title": "Steve Davis / David Hazeltine Sextet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34950-steve-davis-quartet/",
+"url": "https://www.smallslive.com/events/34950-steve-davis-david-hazeltine-sextet/",
 "src": "smalls"
 },
 {
@@ -9503,6 +9533,16 @@
 "src": "smalls"
 },
 {
+"id": "sbae44b9923",
+"date": "2027-01-29",
+"time": "23:55",
+"title": "Chris Beck Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35176-chris-beck-quartet/",
+"src": "smalls"
+},
+{
 "id": "s9930d5049d",
 "date": "2027-01-30",
 "time": "13:00",
@@ -9521,6 +9561,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/30/elite-international-music-competition-winners-recital-0100pm",
 "src": "carnegie"
+},
+{
+"id": "s8af85cc439",
+"date": "2027-01-30",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Tyler Mitchell",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35180-smalls-afternoon-jam-session-hosted-by-tyler-mitchell/",
+"src": "smalls"
 },
 {
 "id": "s7fa629f1ff",
@@ -9553,13 +9603,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s216f966f3d",
+"id": "s462972111a",
 "date": "2027-01-30",
 "time": "18:00",
-"title": "Steve Davis Quartet",
+"title": "Steve Davis / David Hazeltine Sextet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34961-steve-davis-quartet/",
+"url": "https://www.smallslive.com/events/34961-steve-davis-david-hazeltine-sextet/",
 "src": "smalls"
 },
 {
@@ -9683,6 +9733,16 @@
 "src": "smalls"
 },
 {
+"id": "sd3e014e333",
+"date": "2027-01-30",
+"time": "23:55",
+"title": "Chris Beck Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35179-chris-beck-quartet/",
+"src": "smalls"
+},
+{
 "id": "sea6f236b28",
 "date": "2027-01-30",
 "time": "",
@@ -9721,6 +9781,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/31/philip-glass-the-90th-birthday-concert-0200pm",
 "src": "carnegie"
+},
+{
+"id": "sa9753f20dc",
+"date": "2027-01-31",
+"time": "14:00",
+"title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35146-smalls-afternoon-jam-session-hosted-by-ryo-sasaki-quartet/",
+"src": "smalls"
 },
 {
 "id": "se72868329b",
@@ -9821,6 +9891,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35104-naama-trio/",
 "src": "mezzrow"
+},
+{
+"id": "sd829f80393",
+"date": "2027-01-31",
+"time": "21:00",
+"title": "Joe Magnarelli Quintet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35181-joe-magnarelli-quintet/",
+"src": "smalls"
 },
 {
 "id": "sa8bb6bc37a",
@@ -10021,6 +10101,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/john-adams-and-vikingur-olafsson",
 "src": "nyphil"
+},
+{
+"id": "s7113c59be3",
+"date": "2027-02-04",
+"time": "19:30",
+"title": "LSD (...just the high points...) Renovation",
+"venue": "St. Ann's Warehouse",
+"cat": "talks",
+"url": "https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-18/",
+"src": "stanns"
 },
 {
 "id": "sb21e4c7e0a",
@@ -17463,6 +17553,16 @@
 "src": "carnegie"
 },
 {
+"id": "s4d9f5a136c",
+"date": "2027-06-06",
+"time": "17:30",
+"title": "Champian Fulton & Klas Lindquist Present The Nonet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/champian-fulton-klas-lindquist-birdland-jazz-club-tickets/15091923",
+"src": "birdland"
+},
+{
 "id": "sa04dc9e522",
 "date": "2027-06-06",
 "time": "20:30",
@@ -17783,6 +17883,16 @@
 "src": "carnegie"
 },
 {
+"id": "s4490e8228b",
+"date": "2027-06-13",
+"time": "17:30",
+"title": "Champian Fulton & Klas Lindquist Present The Nonet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/champian-fulton-klas-lindquist-birdland-jazz-club-tickets/15091943",
+"src": "birdland"
+},
+{
 "id": "s3d550653af",
 "date": "2027-06-13",
 "time": "19:30",
@@ -18011,6 +18121,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/06/20/american-protege-winners-recital-0100pm",
 "src": "carnegie"
+},
+{
+"id": "s436964e682",
+"date": "2027-06-20",
+"time": "17:30",
+"title": "Champian Fulton & Klas Lindquist Present The Nonet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/champian-fulton-klas-lindquist-birdland-jazz-club-tickets/15091953",
+"src": "birdland"
 },
 {
 "id": "see466712d0",
@@ -18331,6 +18451,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/06/27/veksler-academy-of-music--dance-honor-recital-0100pm",
 "src": "carnegie"
+},
+{
+"id": "s040f445cc6",
+"date": "2027-06-27",
+"time": "17:30",
+"title": "Champian Fulton & Klas Lindquist Present The Nonet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/champian-fulton-klas-lindquist-birdland-jazz-club-tickets/15091933",
+"src": "birdland"
 },
 {
 "id": "s721a2f5024",
