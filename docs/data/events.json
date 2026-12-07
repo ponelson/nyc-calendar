@@ -1,277 +1,7 @@
 {
-"generated": "2026-12-06T17:34:02+00:00",
-"count": 1923,
+"generated": "2026-12-07T22:19:03+00:00",
+"count": 1899,
 "events": [
-{
-"id": "se2dbc8357e",
-"date": "2026-12-05",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "seb6733a468",
-"date": "2026-12-05",
-"time": "08:45",
-"title": "Witness for Life (Religious Event) \u00b7 EAST 43 STREET between LEXINGTON AVENUE and 3 AVENUE, 2 A \u2014 Full Street Closure clo",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s09d0cf6682",
-"date": "2026-12-05",
-"time": "10:00",
-"title": "40th Annual Miracle on Madison Avenue (Street Event) \u00b7 MADISON AVENUE between EAST 57 STREET and EAST 58 STREET \u2014 Partia",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s2d8df67afa",
-"date": "2026-12-05",
-"time": "11:00",
-"title": "Solferino Perfumes promotion (Street Event) \u00b7 EAST 59 STREET between LEXINGTON AVENUE and 3 AVENUE \u2014 Sidewalk and Curb L",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s93ece81870",
-"date": "2026-12-05",
-"time": "12:30",
-"title": "2-Old Navy Holiday Gift Truck at 610 Sixth Ave. (Street Event) \u00b7 WEST 18 STREET between 5 AVENUE and 6 AVENUE \u2014 Sidewalk",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s79db58b865",
-"date": "2026-12-05",
-"time": "13:00",
-"title": "Guadalupe December 5 (Religious Event) \u00b7 119 AVENUE B, AVENUE B between EAST 8 STREET and EAST \u2014 Full Street Closure clo",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s64cb3c7684",
-"date": "2026-12-05",
-"time": "13:00",
-"title": "RiiFFS Parfums at Lightbox (Street Event) \u00b7 WEST 37 STREET between 7 AVENUE and 8 AVENUE \u2014 Partial Sidewalk Closure clos",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s29f972f9e7",
-"date": "2026-12-05",
-"time": "13:00",
-"title": "New York City AIDS Memorial 10th Anniversary Block Party (Street Event) \u00b7 GREENWICH AVENUE between WEST 12 STREET and BA",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sa7cc553406",
-"date": "2026-12-05",
-"time": "14:00",
-"title": "Roasted Chestnuts Sampling at the Chobani Cafe (Street Event) \u00b7 WEST BROADWAY between PRINCE STREET and SPRING STREET \u2014 ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sbf51eef569",
-"date": "2026-12-05",
-"time": "20:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "sdd72a953f0",
-"date": "2026-12-06",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s70b641dc78",
-"date": "2026-12-06",
-"time": "08:00",
-"title": "Glow Recipe x Ulta Brand Launch at 620 Sixth Ave. (Street Event) \u00b7 6 AVENUE between WEST 18 STREET and WEST 19 STREET \u2014 ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s4c13cb15fb",
-"date": "2026-12-06",
-"time": "08:00",
-"title": "Antorcha Guadalupana Manhattan/Bronx (Religious Event) \u00b7 328 WEST 14 STREET, WEST 14 STREET between 8 AVE and 1ST \u2014 Full",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s10001fb9e5",
-"date": "2026-12-06",
-"time": "10:00",
-"title": "Selections from Handel\u2019s Messiah",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/abyssinian-baptist-church",
-"src": "nyphil"
-},
-{
-"id": "s206c1d99a6",
-"date": "2026-12-06",
-"time": "11:00",
-"title": "Grave Beginnings: Green-Wood By Trolley",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/grave-beginnings-green-wood-by-trolley-4/",
-"src": "greenwood"
-},
-{
-"id": "s7d0d772b86",
-"date": "2026-12-06",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s1d0262f373",
-"date": "2026-12-06",
-"time": "11:00",
-"title": "LES Holiday Parade 2026 \u00b7 GRAND STREET between ALLEN STREET and ORCHARD STREET, GRAND \u2014 Full Street Closure closure",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "se730c4a141",
-"date": "2026-12-06",
-"time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14266754",
-"src": "bluenote"
-},
-{
-"id": "s3ad4a6be05",
-"date": "2026-12-06",
-"time": "14:00",
-"title": "Chamber Orchestra of Europe",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/06/chamber-orchestra-of-europe-0200pm",
-"src": "carnegie"
-},
-{
-"id": "s4742cef83f",
-"date": "2026-12-06",
-"time": "14:00",
-"title": "Alaria Chamber Ensemble",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/06/alaria-chamber-ensemble-0200pm",
-"src": "carnegie"
-},
-{
-"id": "sbd5bc4b0b9",
-"date": "2026-12-06",
-"time": "14:00",
-"title": "Roasted Chestnuts Sampling at the Chobani Cafe (Street Event) \u00b7 WEST BROADWAY between PRINCE STREET and SPRING STREET \u2014 ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s7ca403331a",
-"date": "2026-12-06",
-"time": "14:00",
-"title": "Smalls Afternoon Jam Session Hosted by Ryo Sasaki",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34374-smalls-afternoon-jam-session-hosted-by-ryo-sasaki/",
-"src": "smalls"
-},
-{
-"id": "sb505032ff3",
-"date": "2026-12-06",
-"time": "14:00",
-"title": "Saigon",
-"venue": "St. Ann's Warehouse",
-"cat": "talks",
-"url": "https://stannswarehouse.org/show/saigon-4/",
-"src": "stanns"
-},
-{
-"id": "s0044cdb714",
-"date": "2026-12-06",
-"time": "15:00",
-"title": "New York Philharmonic Ensembles",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/merkin-dec",
-"src": "nyphil"
-},
-{
-"id": "sc9b43bdbac",
-"date": "2026-12-06",
-"time": "16:00",
-"title": "Conifers",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/conifers-2/",
-"src": "greenwood"
-},
-{
-"id": "s5b59568300",
-"date": "2026-12-06",
-"time": "16:30",
-"title": "Hanuka Menorah Lighting (Religious Event) \u00b7 EAST 75 STREET between 1 AVENUE and 2 AVENUE \u2014 Sidewalk and Curb Lane Closur",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s5686979277",
-"date": "2026-12-06",
-"time": "17:00",
-"title": "Songbook Sundays: Irving Berlin",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21912/21913",
-"src": "dizzys"
-},
 {
 "id": "se214b6204e",
 "date": "2026-12-06",
@@ -281,166 +11,6 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
-},
-{
-"id": "sbe09e7c297",
-"date": "2026-12-06",
-"time": "17:30",
-"title": "Vanessa Racci - Comfort & Joy Album Release",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/vanessa-racci-comfort-birdland-jazz-club-tickets/14223574",
-"src": "birdland"
-},
-{
-"id": "scd96044397",
-"date": "2026-12-06",
-"time": "18:00",
-"title": "Adam Brenner Octet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34537-adam-brenner-octet/",
-"src": "smalls"
-},
-{
-"id": "s8911fd694c",
-"date": "2026-12-06",
-"time": "18:00",
-"title": "Eric Alexander Quartet featuring George Cables \u00e2\u20ac\u0153Fifth Quadrant\u00e2\u20ac\u009d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13933/?date=2026-12-06",
-"src": "smoke"
-},
-{
-"id": "sc3f30413e1",
-"date": "2026-12-06",
-"time": "18:00",
-"title": "Eric Alexander Quartet featuring George Cables \u201cFifth Quadrant\u201d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13933/?date=2026-12-06",
-"src": "smoke"
-},
-{
-"id": "s9bec56b1aa",
-"date": "2026-12-06",
-"time": "18:20",
-"title": "Annual Park Avenue Tree Lighting (Street Event) \u00b7 PARK AVENUE between EAST 91 STREET and EAST 92 STREET \u2014 Sidewalk and S",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s898ac665ba",
-"date": "2026-12-06",
-"time": "18:30",
-"title": "Eric Alexander Quartet featuring Cyrus Chestnut \u00e2\u20ac\u0153Fifth Quadrant\u00e2\u20ac\u009d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13397/?date=2026-12-06",
-"src": "smoke"
-},
-{
-"id": "sc32e5a7190",
-"date": "2026-12-06",
-"time": "18:30",
-"title": "Eric Alexander Quartet featuring Cyrus Chestnut \u201cFifth Quadrant\u201d Record Release",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13397/?date=2026-12-06",
-"src": "smoke"
-},
-{
-"id": "s460b308351",
-"date": "2026-12-06",
-"time": "19:00",
-"title": "Laura Anglade",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/laura-anglade-birdland-theater-tickets/14337884",
-"src": "birdland"
-},
-{
-"id": "sa39b12acf4",
-"date": "2026-12-06",
-"time": "19:30",
-"title": "2026 BMF National Concert Series: New York",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/06/2026-bmf-national-concert-series-new-york-0730pm",
-"src": "carnegie"
-},
-{
-"id": "sf1317a1a3f",
-"date": "2026-12-06",
-"time": "19:30",
-"title": "Valtinho Anast\u00c3\u00a1cio",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/valtinho-anastacio-83/",
-"src": "zincbar"
-},
-{
-"id": "scc042d079b",
-"date": "2026-12-06",
-"time": "19:30",
-"title": "Valtinho Anast\u00e1cio",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/valtinho-anastacio-83/",
-"src": "zincbar"
-},
-{
-"id": "s23bba9979e",
-"date": "2026-12-06",
-"time": "20:00",
-"title": "Cindy Blackman Santana",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AAv8bs",
-"src": "bluenote"
-},
-{
-"id": "s64f7b6c4a6",
-"date": "2026-12-06",
-"time": "20:30",
-"title": "The Birdland Latin Jazz Orchestra",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/15006763",
-"src": "birdland"
-},
-{
-"id": "s4daa4a7e02",
-"date": "2026-12-06",
-"time": "21:00",
-"title": "Vanisha Gould Quartet",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34557-vanisha-gould-quartet/",
-"src": "mezzrow"
-},
-{
-"id": "sc8177219e4",
-"date": "2026-12-06",
-"time": "21:00",
-"title": "Dan Aran Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34344-dan-aran-quartet/",
-"src": "smalls"
-},
-{
-"id": "sf84a3b403e",
-"date": "2026-12-06",
-"time": "23:55",
-"title": "Jam Session Hosted By Aaron Johnson",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34665-jam-session-hosted-by-aaron-johnson/",
-"src": "smalls"
 },
 {
 "id": "s77dbffd126",
@@ -493,6 +63,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s1b5a58eee1",
+"date": "2026-12-07",
+"time": "17:30",
+"title": "Vince Giordano and the Nighthawks",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006533",
+"src": "birdland"
+},
+{
 "id": "s8e87ef8f32",
 "date": "2026-12-07",
 "time": "18:00",
@@ -511,6 +91,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34538-tony-leone-quintet/",
 "src": "smalls"
+},
+{
+"id": "sa52c507ded",
+"date": "2026-12-07",
+"time": "19:00",
+"title": "Daniel Reichard: It\u00e2\u20ac\u2122s a Birdland Christmas!",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/daniel-reichard-its-a-birdland-birdland-jazz-club-tickets/14320494",
+"src": "birdland"
 },
 {
 "id": "sfaec48e866",
@@ -583,16 +173,6 @@
 "src": "mezzrow"
 },
 {
-"id": "se16ccca6d6",
-"date": "2026-12-07",
-"time": "21:00",
-"title": "Ben Solomon Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34600-ben-solomon-quartet/",
-"src": "smalls"
-},
-{
 "id": "sf7d3d18f05",
 "date": "2026-12-07",
 "time": "21:00",
@@ -600,6 +180,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34600-joe-farnsworth-quartet/",
+"src": "smalls"
+},
+{
+"id": "se16ccca6d6",
+"date": "2026-12-07",
+"time": "21:00",
+"title": "Ben Solomon Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34600-ben-solomon-quartet/",
 "src": "smalls"
 },
 {
@@ -633,10 +223,10 @@
 "src": "smalls"
 },
 {
-"id": "se19d7db825",
+"id": "sf2c0e9cb56",
 "date": "2026-12-07",
 "time": "",
-"title": "Women of Emanu-El: \u201cRoy Lichtenstein: Like New\u201d at the Whitney",
+"title": "Private Tour of \u201cRoy Lichtenstein: Like New\u201d at the Whitney",
 "venue": "Temple Emanu-El \u2014 Streicker",
 "cat": "classical",
 "url": "https://emanuelnyc.org/calendar/women-of-emanu-el-roy-lichtenstein-like-new-at-the-whitney/",
@@ -2013,6 +1603,16 @@
 "src": "nycpermits"
 },
 {
+"id": "sd9d67f1381",
+"date": "2026-12-13",
+"time": "07:15",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-36/",
+"src": "greenwood"
+},
+{
 "id": "sce18ee0258",
 "date": "2026-12-13",
 "time": "09:30",
@@ -2543,16 +2143,6 @@
 "src": "carnegie"
 },
 {
-"id": "sb3b368b4eb",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21940/21941",
-"src": "dizzys"
-},
-{
 "id": "sd2dee2464d",
 "date": "2026-12-15",
 "time": "19:00",
@@ -2560,6 +2150,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20667/20668",
+"src": "dizzys"
+},
+{
+"id": "sb3b368b4eb",
+"date": "2026-12-15",
+"time": "19:00",
+"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/21940/21941",
 "src": "dizzys"
 },
 {
@@ -3713,16 +3313,6 @@
 "src": "dizzys"
 },
 {
-"id": "s73cff8d282",
-"date": "2026-12-20",
-"time": "17:00",
-"title": "Night of the Invincible Sun",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/night-of-the-invincible-sun/",
-"src": "greenwood"
-},
-{
 "id": "s2a037b42f8",
 "date": "2026-12-20",
 "time": "17:00",
@@ -3771,6 +3361,16 @@
 "cat": "jazz",
 "url": "https://tickets.smokejazz.com/shows/13819/?date=2026-12-20",
 "src": "smoke"
+},
+{
+"id": "s73cff8d282",
+"date": "2026-12-20",
+"time": "19:00",
+"title": "Night of the Invincible Sun",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/night-of-the-invincible-sun-2/",
+"src": "greenwood"
 },
 {
 "id": "s47c34c7e09",
@@ -4181,6 +3781,16 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
+},
+{
+"id": "sfeded26b77",
+"date": "2026-12-23",
+"time": "07:15",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-37/",
+"src": "greenwood"
 },
 {
 "id": "s03cc763d83",
@@ -4761,6 +4371,16 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
+},
+{
+"id": "se29dcca828",
+"date": "2026-12-27",
+"time": "07:15",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-38/",
+"src": "greenwood"
 },
 {
 "id": "sd31b2b3802",
@@ -6523,6 +6143,16 @@
 "src": "japansociety"
 },
 {
+"id": "s870bc77102",
+"date": "2027-01-08",
+"time": "",
+"title": "An Invitation to Lunch at 40 Carrots",
+"venue": "Temple Emanu-El \u2014 Streicker",
+"cat": "classical",
+"url": "https://emanuelnyc.org/calendar/women-of-emanu-el-forty-carrots-531/",
+"src": "emanuel"
+},
+{
 "id": "sbd36efaa3e",
 "date": "2027-01-09",
 "time": "13:00",
@@ -7031,6 +6661,16 @@
 "cat": "global",
 "url": "https://www.davidzwirner.com/exhibitions/2027/roy-decarava",
 "src": "zwirner"
+},
+{
+"id": "s62089388ae",
+"date": "2027-01-12",
+"time": "",
+"title": "After Divorce: Rebuilding a Meaningful Life \u2014 opens",
+"venue": "Temple Emanu-El \u2014 Streicker",
+"cat": "classical",
+"url": "https://emanuelnyc.org/calendar/after-divorce-rebuilding-a-meaningful-life/",
+"src": "emanuel"
 },
 {
 "id": "s1a8926042f",
@@ -7621,6 +7261,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34967-eric-wyatt-quartet/",
 "src": "smalls"
+},
+{
+"id": "s2207a5e7d8",
+"date": "2027-01-17",
+"time": "07:15",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-39/",
+"src": "greenwood"
 },
 {
 "id": "sae92076760",
@@ -8313,16 +7963,6 @@
 "src": "smalls"
 },
 {
-"id": "s7d8cd1b6dd",
-"date": "2027-01-21",
-"time": "23:55",
-"title": "Jam Session Hosted By Ben Barnett",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34939-jam-session-hosted-by-ben-barnett/",
-"src": "smalls"
-},
-{
 "id": "s029f1b738b",
 "date": "2027-01-21",
 "time": "23:55",
@@ -8330,6 +7970,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34939-jam-session-hosted-by-george-garzone/",
+"src": "smalls"
+},
+{
+"id": "s7d8cd1b6dd",
+"date": "2027-01-21",
+"time": "23:55",
+"title": "Jam Session Hosted By Ben Barnett",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34939-jam-session-hosted-by-ben-barnett/",
 "src": "smalls"
 },
 {
@@ -8441,6 +8091,16 @@
 "cat": "talks",
 "url": "https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-7/",
 "src": "stanns"
+},
+{
+"id": "sac0df1778f",
+"date": "2027-01-22",
+"time": "20:00",
+"title": "Katalyst",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/katalyst-blue-note-jazz-club-tickets/15093583",
+"src": "bluenote"
 },
 {
 "id": "sdab65b4316",
@@ -8623,6 +8283,16 @@
 "src": "stanns"
 },
 {
+"id": "s647a5402b2",
+"date": "2027-01-23",
+"time": "20:00",
+"title": "Katalyst",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/katalyst-blue-note-jazz-club-tickets/15093603",
+"src": "bluenote"
+},
+{
 "id": "s827d77e869",
 "date": "2027-01-23",
 "time": "20:00",
@@ -8703,13 +8373,13 @@
 "src": "carnegie"
 },
 {
-"id": "scc43adabee",
+"id": "sa0f3632173",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "Harlem Gospel Choir",
+"title": "The World Famous Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
+"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
 "src": "bluenote"
 },
 {
@@ -8831,6 +8501,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/grazinyte-tyla",
 "src": "nyphil"
+},
+{
+"id": "seca998b4dd",
+"date": "2027-01-24",
+"time": "20:00",
+"title": "Katalyst",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/katalyst-blue-note-jazz-club-tickets/15093593",
+"src": "bluenote"
 },
 {
 "id": "s2b0b5a873e",
@@ -9753,6 +9433,16 @@
 "src": "guggenheim"
 },
 {
+"id": "sc6cc37dd71",
+"date": "2027-01-31",
+"time": "07:00",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-40/",
+"src": "greenwood"
+},
+{
 "id": "s2a10211ff4",
 "date": "2027-01-31",
 "time": "13:00",
@@ -10233,6 +9923,16 @@
 "src": "nyphil"
 },
 {
+"id": "s699fc382f8",
+"date": "2027-02-05",
+"time": "19:30",
+"title": "LSD (...just the high points...) Renovation",
+"venue": "St. Ann's Warehouse",
+"cat": "talks",
+"url": "https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-19/",
+"src": "stanns"
+},
+{
 "id": "s2469d662fc",
 "date": "2027-02-05",
 "time": "20:00",
@@ -10631,6 +10331,26 @@
 "cat": "talks",
 "url": "https://japansociety.org/events/japanese-for-teens-hobbies-around-the-city-speaking-and-listening-spring-2027/",
 "src": "japansociety"
+},
+{
+"id": "s2f7d488c9a",
+"date": "2027-02-09",
+"time": "",
+"title": "After Divorce: Rebuilding a Meaningful Life \u2014 final day",
+"venue": "Temple Emanu-El \u2014 Streicker",
+"cat": "classical",
+"url": "https://emanuelnyc.org/calendar/after-divorce-rebuilding-a-meaningful-life/",
+"src": "emanuel"
+},
+{
+"id": "s18b5a21529",
+"date": "2027-02-10",
+"time": "07:00",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-41/",
+"src": "greenwood"
 },
 {
 "id": "s410adc77cf",
@@ -11163,6 +10883,16 @@
 "src": "nycballet"
 },
 {
+"id": "sbcd2192904",
+"date": "2027-02-17",
+"time": "06:45",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-42/",
+"src": "greenwood"
+},
+{
 "id": "s27b2ef7ded",
 "date": "2027-02-17",
 "time": "10:30",
@@ -11511,6 +11241,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/richard-bona-quartet-birdland-jazz-club-tickets/14379944",
 "src": "birdland"
+},
+{
+"id": "s5b95e9ddaa",
+"date": "2027-02-21",
+"time": "06:45",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-43/",
+"src": "greenwood"
 },
 {
 "id": "s5c7315b253",
@@ -12023,6 +11763,16 @@
 "src": "zwirner"
 },
 {
+"id": "s8da0caf52f",
+"date": "2027-02-28",
+"time": "06:45",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-44/",
+"src": "greenwood"
+},
+{
 "id": "s682778cafa",
 "date": "2027-02-28",
 "time": "13:00",
@@ -12533,6 +12283,16 @@
 "src": "zwirner"
 },
 {
+"id": "s7b97f8f305",
+"date": "2027-03-07",
+"time": "06:30",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-45/",
+"src": "greenwood"
+},
+{
 "id": "s899644e879",
 "date": "2027-03-07",
 "time": "13:30",
@@ -12951,6 +12711,16 @@
 "cat": "talks",
 "url": "https://japansociety.org/events/kabuki-movement-workshop/",
 "src": "japansociety"
+},
+{
+"id": "sa61a074dd8",
+"date": "2027-03-14",
+"time": "07:00",
+"title": "Birding in Peace",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/birding-in-peace-46/",
+"src": "greenwood"
 },
 {
 "id": "s202da168df",
@@ -16551,16 +16321,6 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/15077973",
 "src": "birdland"
-},
-{
-"id": "se8cf0d04ac",
-"date": "2027-05-16",
-"time": "",
-"title": "Live Operator Hours: Featuring Warp Records in the Listening Room",
-"venue": "Cooper Hewitt",
-"cat": "art",
-"url": "https://www.cooperhewitt.org/event/live-operator-hours-featuring-warp-records-in-the-listening-room-05-30-2026/",
-"src": "cooperhewitt"
 },
 {
 "id": "sc9c06a85c1",
