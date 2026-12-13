@@ -1,297 +1,7 @@
 {
-"generated": "2026-12-12T01:59:55+00:00",
-"count": 1920,
+"generated": "2026-12-13T00:45:19+00:00",
+"count": 1964,
 "events": [
-{
-"id": "s589e42a99b",
-"date": "2026-12-11",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s72433112c6",
-"date": "2026-12-11",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 DELANCEY STREET between CHRYSTIE STREET and FORSYTH STREET \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "see9d1aa8ce",
-"date": "2026-12-11",
-"time": "09:00",
-"title": "MINI Activation (Street Event) \u00b7 WEST 39 STREET between 8 AVENUE and 7 AVENUE \u2014 Sidewalk and Curb Lane Closure closure",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s0c965cb066",
-"date": "2026-12-11",
-"time": "09:00",
-"title": "Valentino Pop Up (Street Event) \u00b7 EAST 41 STREET between FIFTH AVENUE and MADISON AVENUE \u2014 Partial Sidewalk Closure clos",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s7abe0a931c",
-"date": "2026-12-11",
-"time": "10:00",
-"title": "The EFT Marketplace Pop Up At 873 Washington St. (Street Event) \u00b7 WASHINGTON STREET between WEST 13 STREET and WEST 14 S",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sefb4601766",
-"date": "2026-12-11",
-"time": "11:00",
-"title": "Prada Vision Playground (Street Event) \u00b7 CROSBY STREET between GRAND STREET and HOWARD STREET \u2014 Sidewalk and Curb Lane C",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sf4b4637986",
-"date": "2026-12-11",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s82b10fb938",
-"date": "2026-12-11",
-"time": "12:00",
-"title": "Class of 2027 WHEELS Seniors College March (Parade) \u00b7 511 WEST 182 STREET, AUDUBON AVENUE between WEST 183 STREE \u2014 Full ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "scef0675de3",
-"date": "2026-12-11",
-"time": "17:30",
-"title": "Birdland Big Band",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/birdland-big-band-birdland-jazz-club-tickets/15007453",
-"src": "birdland"
-},
-{
-"id": "s179107e85c",
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Lucy Yeghiazaryan Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34565-lucy-yeghiazaryan-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sc74498042e",
-"date": "2026-12-11",
-"time": "18:00",
-"title": "James Zollar Sextet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34602-james-zollar-sextet/",
-"src": "smalls"
-},
-{
-"id": "s8f3dbeae6e",
-"date": "2026-12-11",
-"time": "18:00",
-"title": "Countdown 2027 Coltrane Festival I: Melissa Aldana Quintet feat. Walter Smith III",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13818/?date=2026-12-11",
-"src": "smoke"
-},
-{
-"id": "s430edfc1f7",
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Bria Skonberg",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/bria-skonberg-birdland-theater-tickets/14317484",
-"src": "birdland"
-},
-{
-"id": "s6da14e670c",
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237594",
-"src": "bluenote"
-},
-{
-"id": "s1d656072b5",
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Ulysses Owens, Jr. Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21922/21927",
-"src": "dizzys"
-},
-{
-"id": "s155e417408",
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Handel\u2019s Messiah",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/handels-messiah",
-"src": "nyphil"
-},
-{
-"id": "s2ec5e17ead",
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Saigon",
-"venue": "St. Ann's Warehouse",
-"cat": "talks",
-"url": "https://stannswarehouse.org/show/saigon-8/",
-"src": "stanns"
-},
-{
-"id": "sacf25ad921",
-"date": "2026-12-11",
-"time": "19:00",
-"title": "Santi Debriano\u00e2\u20ac\u2122s Bembe Arktet",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/santi-debrianos-bembe-arktet-5/",
-"src": "zincbar"
-},
-{
-"id": "s0342d77bb4",
-"date": "2026-12-11",
-"time": "19:30",
-"title": "Sounds of the Season",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/sounds-of-the-season",
-"src": "nyphil"
-},
-{
-"id": "s6f6a4d5385",
-"date": "2026-12-11",
-"time": "20:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "s4696930d59",
-"date": "2026-12-11",
-"time": "21:00",
-"title": "JD Walter Quartet",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34567-jd-walter-quartet/",
-"src": "mezzrow"
-},
-{
-"id": "sc815b28e53",
-"date": "2026-12-11",
-"time": "21:00",
-"title": "Freddie Bryant Transformation ORGAN Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34603-freddie-bryant-transformation-organ-quartet/",
-"src": "smalls"
-},
-{
-"id": "s0ae82a4234",
-"date": "2026-12-11",
-"time": "22:30",
-"title": "Emmet Cohen Trio",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/emmet-cohen-trio-birdland-jazz-club-tickets/15005653",
-"src": "birdland"
-},
-{
-"id": "s36417f337e",
-"date": "2026-12-11",
-"time": "23:55",
-"title": "Solo Piano With Simona Premazzi",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34728-solo-piano-with-simona-premazzi/",
-"src": "mezzrow"
-},
-{
-"id": "s48529e065f",
-"date": "2026-12-11",
-"time": "23:55",
-"title": "Anthony Wonsey Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34668-anthony-wonsey-quintet/",
-"src": "smalls"
-},
-{
-"id": "s9507116a22",
-"date": "2026-12-11",
-"time": "",
-"title": "Winter Member Shopping Week",
-"venue": "Guggenheim",
-"cat": "art",
-"url": "https://www.guggenheim.org/event/winter-member-shopping-week",
-"src": "guggenheim"
-},
-{
-"id": "sb04a465347",
-"date": "2026-12-11",
-"time": "",
-"title": "Haruki Murakami in NYC",
-"venue": "Japan Society",
-"cat": "talks",
-"url": "https://japansociety.org/events/murakamivip/",
-"src": "japansociety"
-},
-{
-"id": "sd88929f7ab",
-"date": "2026-12-11",
-"time": "",
-"title": "Murakami Mixtape",
-"venue": "Japan Society",
-"cat": "talks",
-"url": "https://japansociety.org/events/haruki-murakami/",
-"src": "japansociety"
-},
-{
-"id": "s95f0254a06",
-"date": "2026-12-11",
-"time": "",
-"title": "Friday Evening Worship Service with Special Guest Mohammad Darawshe",
-"venue": "Temple Emanu-El \u2014 Streicker",
-"cat": "classical",
-"url": "https://emanuelnyc.org/calendar/friday-evening-worship-service-with-mohammad-darawshe/",
-"src": "emanuel"
-},
 {
 "id": "s40f71ff513",
 "date": "2026-12-12",
@@ -423,16 +133,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s53fa47d7e6",
-"date": "2026-12-12",
-"time": "11:30",
-"title": "The CB Quintet Presents : A Jazz Tribute to Vince Guaraldi's Charlie Brown Christmas",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-cb-quintet-presents-blue-note-jazz-club-tickets/15054153",
-"src": "bluenote"
-},
-{
 "id": "se717b361da",
 "date": "2026-12-12",
 "time": "11:30",
@@ -453,36 +153,6 @@
 "src": "nycpermits"
 },
 {
-"id": "sbb275c1b3a",
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Golden Classical Music Awards Ceremony",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/12/golden-classical-music-awards-ceremony-0100pm",
-"src": "carnegie"
-},
-{
-"id": "s6a61af0a44",
-"date": "2026-12-12",
-"time": "13:00",
-"title": "Discover Green-Wood Trolley Tour",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/discover-green-wood-trolley-tour-32/",
-"src": "greenwood"
-},
-{
-"id": "sebfd2756c2",
-"date": "2026-12-12",
-"time": "13:30",
-"title": "The CB Quintet Presents : A Jazz Tribute to Vince Guraldi's Charlie Brown Christmas",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-cb-quintet-presents-blue-note-jazz-club-tickets/14381434",
-"src": "bluenote"
-},
-{
 "id": "s0b035aee59",
 "date": "2026-12-12",
 "time": "14:00",
@@ -491,16 +161,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "sc1f79629bd",
-"date": "2026-12-12",
-"time": "14:00",
-"title": "Smalls Afternoon Jam Session Hosted by David Sandman",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35002-smalls-afternoon-jam-session-hosted-by-david-sandman/",
-"src": "smalls"
 },
 {
 "id": "s0aab5d73ed",
@@ -551,6 +211,16 @@
 "cat": "jazz",
 "url": "https://tickets.smokejazz.com/shows/13818/?date=2026-12-12",
 "src": "smoke"
+},
+{
+"id": "se0c71a92c3",
+"date": "2026-12-12",
+"time": "19:00",
+"title": "Bria Skonberg",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/bria-skonberg-birdland-theater-tickets/14317534",
+"src": "birdland"
 },
 {
 "id": "s6fd4375cff",
@@ -623,6 +293,16 @@
 "src": "nycballet"
 },
 {
+"id": "sed2f0ecbb6",
+"date": "2026-12-12",
+"time": "20:00",
+"title": "CHRISTIAN McBRIDE & INSIDE STRAIGHT",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---christian-mcbride---inside-straight",
+"src": "vanguard"
+},
+{
 "id": "sf1ff50ecf9",
 "date": "2026-12-12",
 "time": "20:30",
@@ -679,7 +359,7 @@
 "title": "Yoshitomo Nara \u2014 final day",
 "venue": "David Zwirner",
 "cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/yoshitomo-nara",
+"url": "https://www.davidzwirner.com/exhibitions",
 "src": "zwirner"
 },
 {
@@ -953,6 +633,16 @@
 "src": "carnegie"
 },
 {
+"id": "s7944a77547",
+"date": "2026-12-13",
+"time": "20:00",
+"title": "CHRISTIAN McBRIDE & INSIDE STRAIGHT",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---christian-mcbride---inside-straight",
+"src": "vanguard"
+},
+{
 "id": "se536970e50",
 "date": "2026-12-13",
 "time": "20:30",
@@ -1143,6 +833,16 @@
 "src": "carnegie"
 },
 {
+"id": "s8a7d096b1d",
+"date": "2026-12-14",
+"time": "20:00",
+"title": "Vanguard Jazz Orchestra",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-255",
+"src": "vanguard"
+},
+{
 "id": "s7359f0dbb0",
 "date": "2026-12-14",
 "time": "21:00",
@@ -1313,16 +1013,6 @@
 "src": "carnegie"
 },
 {
-"id": "sd2dee2464d",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20667/20668",
-"src": "dizzys"
-},
-{
 "id": "sb3b368b4eb",
 "date": "2026-12-15",
 "time": "19:00",
@@ -1330,6 +1020,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/21940/21941",
+"src": "dizzys"
+},
+{
+"id": "sd2dee2464d",
+"date": "2026-12-15",
+"time": "19:00",
+"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20667/20668",
 "src": "dizzys"
 },
 {
@@ -1361,6 +1061,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2026/12/15/mastervoices-0730pm",
 "src": "carnegie"
+},
+{
+"id": "sd32c44fa7e",
+"date": "2026-12-15",
+"time": "20:00",
+"title": "Kenny Barron Sextet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-800-pm---kenny-barron-sextet",
+"src": "vanguard"
 },
 {
 "id": "sf3bd114e97",
@@ -1561,6 +1271,16 @@
 "cat": "talks",
 "url": "https://stannswarehouse.org/show/saigon-11/",
 "src": "stanns"
+},
+{
+"id": "sa7705d6dc9",
+"date": "2026-12-16",
+"time": "20:00",
+"title": "Kenny Barron Sextet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/wednesday-800-pm---kenny-barron-sextet",
+"src": "vanguard"
 },
 {
 "id": "sdc6ccc6402",
@@ -1793,6 +1513,16 @@
 "src": "nyphil"
 },
 {
+"id": "s5ac96c9f4c",
+"date": "2026-12-17",
+"time": "20:00",
+"title": "Kenny Barron Sextet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/thursday-800-pm---kenny-barron-sextet",
+"src": "vanguard"
+},
+{
 "id": "s7e5f9b8e6d",
 "date": "2026-12-17",
 "time": "21:00",
@@ -2021,6 +1751,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
+},
+{
+"id": "s6289fc2728",
+"date": "2026-12-18",
+"time": "20:00",
+"title": "Kenny Barron Sextet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/friday-800-pm---kenny-barron-sextet",
+"src": "vanguard"
 },
 {
 "id": "sf57b4683ac",
@@ -2291,6 +2031,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
+},
+{
+"id": "s3e8169ebf8",
+"date": "2026-12-19",
+"time": "20:00",
+"title": "Kenny Barron Sextet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---kenny-barron-sextet",
+"src": "vanguard"
 },
 {
 "id": "sdee7cc62d4",
@@ -2623,6 +2373,16 @@
 "src": "zincbar"
 },
 {
+"id": "sdbda81b2d3",
+"date": "2026-12-20",
+"time": "20:00",
+"title": "Kenny Barron Sextet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---kenny-barron-sextet",
+"src": "vanguard"
+},
+{
 "id": "s434a480e78",
 "date": "2026-12-20",
 "time": "21:00",
@@ -2771,6 +2531,16 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/the-campbell-brothers-3/",
 "src": "zincbar"
+},
+{
+"id": "sb69f1a7c40",
+"date": "2026-12-21",
+"time": "20:00",
+"title": "Vanguard Jazz Orchestra",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-256",
+"src": "vanguard"
 },
 {
 "id": "s668244208c",
@@ -2941,6 +2711,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2026/12/22/christmas-night-opera-gala-2026-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s59b92aa9f2",
+"date": "2026-12-22",
+"time": "20:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-800-pm---kenny-barron-quartet",
+"src": "vanguard"
 },
 {
 "id": "sfa17601a05",
@@ -3133,6 +2913,16 @@
 "src": "carnegie"
 },
 {
+"id": "sbee560a8c9",
+"date": "2026-12-23",
+"time": "20:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/wednesday-800-pm---kenny-barron-quartet",
+"src": "vanguard"
+},
+{
 "id": "s67f36d1a69",
 "date": "2026-12-23",
 "time": "21:00",
@@ -3293,6 +3083,16 @@
 "src": "dizzys"
 },
 {
+"id": "sad09a65370",
+"date": "2026-12-24",
+"time": "20:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/thursday-800-pm---kenny-barron-quartet",
+"src": "vanguard"
+},
+{
 "id": "sf958089ecd",
 "date": "2026-12-24",
 "time": "21:00",
@@ -3391,6 +3191,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237634",
 "src": "bluenote"
+},
+{
+"id": "se68d6dc41d",
+"date": "2026-12-25",
+"time": "20:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/friday-800-pm---kenny-barron-quartet",
+"src": "vanguard"
 },
 {
 "id": "s6d68adcc10",
@@ -3561,6 +3371,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
+},
+{
+"id": "sd8b46a3bb3",
+"date": "2026-12-26",
+"time": "20:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---kenny-barron-quartet",
+"src": "vanguard"
 },
 {
 "id": "sbea6514531",
@@ -3763,6 +3583,16 @@
 "src": "zincbar"
 },
 {
+"id": "sc12e821108",
+"date": "2026-12-27",
+"time": "20:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---kenny-barron-quartet",
+"src": "vanguard"
+},
+{
 "id": "s9b81f1f67e",
 "date": "2026-12-27",
 "time": "21:00",
@@ -3921,6 +3751,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2026/12/28/new-york-string-orchestra-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s466a1002ff",
+"date": "2026-12-28",
+"time": "20:00",
+"title": "Vanguard Jazz Orchestra",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-257",
+"src": "vanguard"
 },
 {
 "id": "s1fcd950a73",
@@ -4083,6 +3923,16 @@
 "src": "zincbar"
 },
 {
+"id": "s38f5d6e6ee",
+"date": "2026-12-29",
+"time": "20:00",
+"title": "New Year\u2019s Eve 2027 with Chris Potter Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-800-pm---chris-potter-quartet-4",
+"src": "vanguard"
+},
+{
 "id": "sff464f05a9",
 "date": "2026-12-29",
 "time": "21:00",
@@ -4241,6 +4091,16 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/mejedi-owusu-quartet-2/",
 "src": "zincbar"
+},
+{
+"id": "s0cc2221296",
+"date": "2026-12-30",
+"time": "20:00",
+"title": "New Year\u2019s Eve 2027 with Chris Potter Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/wednesday-800-pm---chris-potter-quartet-4",
+"src": "vanguard"
 },
 {
 "id": "s8fad8aa844",
@@ -4503,6 +4363,16 @@
 "src": "zincbar"
 },
 {
+"id": "s4f5d33bafd",
+"date": "2027-01-01",
+"time": "20:00",
+"title": "New Year\u2019s Eve 2027 with Chris Potter Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/friday-800-pm---chris-potter-quartet-5",
+"src": "vanguard"
+},
+{
 "id": "s60f25fef48",
 "date": "2027-01-01",
 "time": "21:00",
@@ -4693,6 +4563,16 @@
 "src": "nycballet"
 },
 {
+"id": "s492b0d501d",
+"date": "2027-01-02",
+"time": "20:00",
+"title": "New Year\u2019s Eve 2027 with Chris Potter Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---chris-potter-quartet-4",
+"src": "vanguard"
+},
+{
 "id": "se8efae781d",
 "date": "2027-01-02",
 "time": "21:00",
@@ -4861,6 +4741,16 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/valtinho-anastacio-87/",
 "src": "zincbar"
+},
+{
+"id": "s7dc7182bd2",
+"date": "2027-01-03",
+"time": "20:00",
+"title": "New Year\u2019s Eve 2027 with Chris Potter Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---chris-potter-quartet-5",
+"src": "vanguard"
 },
 {
 "id": "sabed6bb905",
@@ -5953,6 +5843,16 @@
 "src": "carnegie"
 },
 {
+"id": "s29296022dc",
+"date": "2027-01-11",
+"time": "20:00",
+"title": "Vanguard Jazz Orchestra",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-258",
+"src": "vanguard"
+},
+{
 "id": "s8052a1408f",
 "date": "2027-01-11",
 "time": "21:00",
@@ -5991,6 +5891,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35148-jam-session-hosted-by-adam-ray-quartet/",
 "src": "smalls"
+},
+{
+"id": "sab5d53f2bd",
+"date": "2027-01-12",
+"time": "00:30",
+"title": "Test Event for PPT (Street Event) \u00b7 BLEECKER STREET between THOMPSON STREET and SULLIVAN STREET \u2014 Full Street Closure cl",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "sc62072b2ff",
@@ -6071,6 +5981,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/ink-ebony-riley-blue-note-jazz-club-tickets/15060253",
 "src": "bluenote"
+},
+{
+"id": "s3a26ae7e89",
+"date": "2027-01-12",
+"time": "20:00",
+"title": "Kris Davis Trio",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-800-pm---kris-davis-trio-3",
+"src": "vanguard"
 },
 {
 "id": "s5fe02b44b0",
@@ -6263,6 +6183,16 @@
 "src": "bluenote"
 },
 {
+"id": "sfff5bdcee0",
+"date": "2027-01-13",
+"time": "20:00",
+"title": "Kris Davis Trio",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/wednesday-800-pm---kris-davis-trio-2",
+"src": "vanguard"
+},
+{
 "id": "s8ca2fe7521",
 "date": "2027-01-13",
 "time": "21:00",
@@ -6361,6 +6291,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/nappy-roots-blue-note-jazz-club-tickets/15069033",
 "src": "bluenote"
+},
+{
+"id": "sfdb2de237a",
+"date": "2027-01-14",
+"time": "20:00",
+"title": "Kris Davis Trio",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/thursday-800-pm---kris-davis-trio-2",
+"src": "vanguard"
 },
 {
 "id": "s5844ee6444",
@@ -6543,6 +6483,16 @@
 "src": "stanns"
 },
 {
+"id": "s31f1a6f3c7",
+"date": "2027-01-15",
+"time": "20:00",
+"title": "Kris Davis Trio",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/friday-800-pm---kris-davis-trio-2",
+"src": "vanguard"
+},
+{
 "id": "saa6d759472",
 "date": "2027-01-15",
 "time": "20:30",
@@ -6721,6 +6671,16 @@
 "cat": "talks",
 "url": "https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-2/",
 "src": "stanns"
+},
+{
+"id": "s6f6f3c279f",
+"date": "2027-01-16",
+"time": "20:00",
+"title": "Kris Davis Trio",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---kris-davis-trio-2",
+"src": "vanguard"
 },
 {
 "id": "sda619d22f7",
@@ -6943,13 +6903,23 @@
 "src": "zincbar"
 },
 {
-"id": "s7648330704",
+"id": "s7f6eac68e3",
+"date": "2027-01-17",
+"time": "20:00",
+"title": "Kris Davis Trio",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---kris-davis-trio-2",
+"src": "vanguard"
+},
+{
+"id": "s5d6a06fb68",
 "date": "2027-01-17",
 "time": "21:00",
-"title": "Camille Thurman Duo",
+"title": "Camille Thurman & Jean-Michel Pilc Duo",
 "venue": "Mezzrow",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34954-camille-thurman-duo/",
+"url": "https://www.smallslive.com/events/34954-camille-thurman-jean-michel-pilc-duo/",
 "src": "mezzrow"
 },
 {
@@ -7043,6 +7013,16 @@
 "src": "dizzys"
 },
 {
+"id": "sb59e7cf6ab",
+"date": "2027-01-18",
+"time": "19:00",
+"title": "Summer Camargo Quartet",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/summer-camargo-quartet-2/",
+"src": "zincbar"
+},
+{
 "id": "s8623346179",
 "date": "2027-01-18",
 "time": "20:00",
@@ -7051,6 +7031,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/stout-friends-blue-note-jazz-club-tickets/15066403",
 "src": "bluenote"
+},
+{
+"id": "s688969b5b7",
+"date": "2027-01-18",
+"time": "20:00",
+"title": "Vanguard Jazz Orchestra",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-259",
+"src": "vanguard"
 },
 {
 "id": "sa1b59c9837",
@@ -7093,13 +7083,13 @@
 "src": "smalls"
 },
 {
-"id": "s853f509575",
+"id": "s6c704cb50a",
 "date": "2027-01-19",
 "time": "18:00",
-"title": "Kate Baker Trio",
+"title": "Kate Baker Quartet",
 "venue": "Mezzrow",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34994-kate-baker-trio/",
+"url": "https://www.smallslive.com/events/34994-kate-baker-quartet/",
 "src": "mezzrow"
 },
 {
@@ -7143,6 +7133,16 @@
 "src": "dizzys"
 },
 {
+"id": "sd0cbca7168",
+"date": "2027-01-19",
+"time": "19:00",
+"title": "Tawanda with the Gabriel Schillinger-Hyman Trio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/tawanda-with-the-gabriel-schillinger-hyman-trio/",
+"src": "zincbar"
+},
+{
 "id": "s63884c33a3",
 "date": "2027-01-19",
 "time": "19:30",
@@ -7163,6 +7163,16 @@
 "src": "stanns"
 },
 {
+"id": "s4a7080541e",
+"date": "2027-01-19",
+"time": "20:00",
+"title": "Special Quartet: Nir Felder \u00d7 Matt Penman \u00d7 Keith Carlock featuring Chris Potter",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/special-quartet-nir-felder-blue-note-jazz-club-tickets/15109143",
+"src": "bluenote"
+},
+{
 "id": "s206f6c2ec4",
 "date": "2027-01-19",
 "time": "20:00",
@@ -7171,6 +7181,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/19/the-cleveland-orchestra-0800pm",
 "src": "carnegie"
+},
+{
+"id": "sc649ec77e3",
+"date": "2027-01-19",
+"time": "20:00",
+"title": "Joe Martin Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-800-pm---joe-martin-quartet-1",
+"src": "vanguard"
 },
 {
 "id": "s6f8859fe8b",
@@ -7283,6 +7303,16 @@
 "src": "dizzys"
 },
 {
+"id": "sf44f59f72d",
+"date": "2027-01-20",
+"time": "19:00",
+"title": "Leslie Pintchik Trio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/leslie-pintchik-trio-3/",
+"src": "zincbar"
+},
+{
 "id": "s45539af1ee",
 "date": "2027-01-20",
 "time": "19:30",
@@ -7313,6 +7343,16 @@
 "src": "stanns"
 },
 {
+"id": "s44c86410bc",
+"date": "2027-01-20",
+"time": "20:00",
+"title": "NF3: Nir Felder \u00d7 Matt Penman \u00d7 Keith Carlock Trio",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/nf3-nir-felder-matt-blue-note-jazz-club-tickets/15109163",
+"src": "bluenote"
+},
+{
 "id": "s139fb33bfc",
 "date": "2027-01-20",
 "time": "20:00",
@@ -7321,6 +7361,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/20/the-cleveland-orchestra-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s4585841d91",
+"date": "2027-01-20",
+"time": "20:00",
+"title": "Joe Martin Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/wednesday-800-pm---joe-martin-quartet-1",
+"src": "vanguard"
 },
 {
 "id": "s2d17f8e086",
@@ -7473,6 +7523,26 @@
 "src": "nyphil"
 },
 {
+"id": "se8d630532d",
+"date": "2027-01-21",
+"time": "20:00",
+"title": "Black Iris Quartet: Nir Felder \u00d7 Ben Wendel \u00d7 Matt Penman \u00d7 Keith Carlock",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/black-iris-quartet-nir-felder-blue-note-jazz-club-tickets/15109183",
+"src": "bluenote"
+},
+{
+"id": "s91950478c8",
+"date": "2027-01-21",
+"time": "20:00",
+"title": "Joe Martin Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/thursday-800-pm---joe-martin-quartet-1",
+"src": "vanguard"
+},
+{
 "id": "sfe86d99faf",
 "date": "2027-01-21",
 "time": "21:00",
@@ -7583,6 +7653,16 @@
 "src": "dizzys"
 },
 {
+"id": "s8c08ec5fce",
+"date": "2027-01-22",
+"time": "19:00",
+"title": "The Abraham Burton Quartet",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/the-abraham-burton-quartet-2/",
+"src": "zincbar"
+},
+{
 "id": "sa1227458f9",
 "date": "2027-01-22",
 "time": "19:30",
@@ -7651,6 +7731,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/22/yoko-shimomura-39th-anniversary-orchestra-concert-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s96c0c6f1db",
+"date": "2027-01-22",
+"time": "20:00",
+"title": "Joe Martin Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/friday-800-pm---joe-martin-quartet-1",
+"src": "vanguard"
 },
 {
 "id": "s8fdfe428c9",
@@ -7741,6 +7831,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/danny-tobias-quartet-birdland-jazz-club-tickets/14309974",
 "src": "birdland"
+},
+{
+"id": "s18f0a00125",
+"date": "2027-01-23",
+"time": "17:30",
+"title": "The Abraham Burton Quartet",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/the-abraham-burton-quartet-3/",
+"src": "zincbar"
 },
 {
 "id": "s02e6c4bb70",
@@ -7853,6 +7953,16 @@
 "src": "carnegie"
 },
 {
+"id": "sd90b8ae2d5",
+"date": "2027-01-23",
+"time": "20:00",
+"title": "Joe Martin Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---joe-martin-quartet-1",
+"src": "vanguard"
+},
+{
 "id": "s565ba83fb5",
 "date": "2027-01-23",
 "time": "20:30",
@@ -7913,13 +8023,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -8063,6 +8173,16 @@
 "src": "bluenote"
 },
 {
+"id": "s088af58656",
+"date": "2027-01-24",
+"time": "20:00",
+"title": "Joe Martin Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---joe-martin-quartet-1",
+"src": "vanguard"
+},
+{
 "id": "s2b0b5a873e",
 "date": "2027-01-24",
 "time": "20:30",
@@ -8143,6 +8263,16 @@
 "src": "dizzys"
 },
 {
+"id": "scd6f5586c2",
+"date": "2027-01-25",
+"time": "19:00",
+"title": "Mark Whitfield Trio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/mark-whitfield-trio-7/",
+"src": "zincbar"
+},
+{
 "id": "se8189bc819",
 "date": "2027-01-25",
 "time": "19:30",
@@ -8171,6 +8301,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/yazmin-lacey-blue-note-jazz-club-tickets/14430864",
 "src": "bluenote"
+},
+{
+"id": "se019e1acfb",
+"date": "2027-01-25",
+"time": "20:00",
+"title": "Vanguard Jazz Orchestra",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-260",
+"src": "vanguard"
 },
 {
 "id": "sb6c33f11c3",
@@ -8283,6 +8423,16 @@
 "src": "dizzys"
 },
 {
+"id": "s9402bc8f2c",
+"date": "2027-01-26",
+"time": "19:00",
+"title": "April Varner Quartet",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/april-varner-quartet-3/",
+"src": "zincbar"
+},
+{
 "id": "sac694c6964",
 "date": "2027-01-26",
 "time": "19:30",
@@ -8331,6 +8481,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/01/26/ars-longa-china-sound-0800pm",
 "src": "carnegie"
+},
+{
+"id": "sd11c0f8267",
+"date": "2027-01-26",
+"time": "20:00",
+"title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-800-pm---fred-hersch--thomas-morgan--johnathan-blake-1",
+"src": "vanguard"
 },
 {
 "id": "s226780ca2e",
@@ -8403,6 +8563,16 @@
 "src": "dizzys"
 },
 {
+"id": "s27efa899af",
+"date": "2027-01-27",
+"time": "19:00",
+"title": "Tyler Bullock Trio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/tyler-bullock-trio-4/",
+"src": "zincbar"
+},
+{
 "id": "s2a943007d3",
 "date": "2027-01-27",
 "time": "19:30",
@@ -8431,6 +8601,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/stanley-clarke-blue-note-jazz-club-tickets/14443644",
 "src": "bluenote"
+},
+{
+"id": "s1d9df6f203",
+"date": "2027-01-27",
+"time": "20:00",
+"title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/wednesday-800-pm---fred-hersch--thomas-morgan--johnathan-blake-1",
+"src": "vanguard"
 },
 {
 "id": "sa9daaa00a2",
@@ -8583,6 +8763,16 @@
 "src": "bluenote"
 },
 {
+"id": "sa53a6efaf9",
+"date": "2027-01-28",
+"time": "20:00",
+"title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/thursday-800-pm---fred-hersch--thomas-morgan--johnathan-blake-1",
+"src": "vanguard"
+},
+{
 "id": "s36b5792713",
 "date": "2027-01-28",
 "time": "21:00",
@@ -8673,6 +8863,16 @@
 "src": "dizzys"
 },
 {
+"id": "s8ec016b366",
+"date": "2027-01-29",
+"time": "19:00",
+"title": "Ryan Devlin Quartet",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/ryan-devlin-quartet/",
+"src": "zincbar"
+},
+{
 "id": "s40638ce891",
 "date": "2027-01-29",
 "time": "19:30",
@@ -8743,6 +8943,16 @@
 "src": "carnegie"
 },
 {
+"id": "s91e7c4d325",
+"date": "2027-01-29",
+"time": "20:00",
+"title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/friday-800-pm---fred-hersch--thomas-morgan--johnathan-blake-1",
+"src": "vanguard"
+},
+{
 "id": "s3a311b6531",
 "date": "2027-01-29",
 "time": "20:30",
@@ -8771,6 +8981,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34951-hank-allen-barfield-quintet/",
 "src": "smalls"
+},
+{
+"id": "s3400d11467",
+"date": "2027-01-29",
+"time": "23:55",
+"title": "Solo Piano With Vahagn Hayrapetyan",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35238-solo-piano-with-vahagn-hayrapetyan/",
+"src": "mezzrow"
 },
 {
 "id": "sbae44b9923",
@@ -8831,6 +9051,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/danny-tobias-quartet-birdland-jazz-club-tickets/14309984",
 "src": "birdland"
+},
+{
+"id": "s6f5b04402b",
+"date": "2027-01-30",
+"time": "17:30",
+"title": "Ryan Devlin Quartet",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/12292/",
+"src": "zincbar"
 },
 {
 "id": "s3a98190988",
@@ -8943,6 +9173,16 @@
 "src": "carnegie"
 },
 {
+"id": "s71aa5c78f3",
+"date": "2027-01-30",
+"time": "20:00",
+"title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/saturday-800-pm---fred-hersch--thomas-morgan--johnathan-blake-1",
+"src": "vanguard"
+},
+{
 "id": "s900dd3f578",
 "date": "2027-01-30",
 "time": "20:30",
@@ -8971,6 +9211,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34962-hank-allen-barfield-quintet/",
 "src": "smalls"
+},
+{
+"id": "s2a09318535",
+"date": "2027-01-30",
+"time": "23:55",
+"title": "Solo Piano With Vahagn Hayrapetyan",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35239-solo-piano-with-vahagn-hayrapetyan/",
+"src": "mezzrow"
 },
 {
 "id": "sd3e014e333",
@@ -9093,13 +9343,13 @@
 "src": "birdland"
 },
 {
-"id": "s4ecc4cc694",
+"id": "sb03708c718",
 "date": "2027-01-31",
 "time": "18:00",
-"title": "Kavita Shah Quartet",
+"title": "Kavita Shah Trio",
 "venue": "Mezzrow",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34969-kavita-shah-quartet/",
+"url": "https://www.smallslive.com/events/34969-kavita-shah-trio/",
 "src": "mezzrow"
 },
 {
@@ -9141,6 +9391,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/stanley-clarke-blue-note-jazz-club-tickets/14443664",
 "src": "bluenote"
+},
+{
+"id": "s9ce6fe8328",
+"date": "2027-01-31",
+"time": "20:00",
+"title": "Fred Hersch / Thomas Morgan / Johnathan Blake",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/sunday-800-pm---fred-hersch--thomas-morgan--johnathan-blake-1",
+"src": "vanguard"
 },
 {
 "id": "sce178c15eb",
@@ -9923,6 +10183,16 @@
 "src": "birdland"
 },
 {
+"id": "s7ed801ea74",
+"date": "2027-02-07",
+"time": "21:00",
+"title": "Marie-Claire",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35127-marie-claire/",
+"src": "mezzrow"
+},
+{
 "id": "s1f9fe38884",
 "date": "2027-02-07",
 "time": "21:00",
@@ -10171,6 +10441,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/winter-2027/all-balanchine-ii",
 "src": "nycballet"
+},
+{
+"id": "s8d05adc19d",
+"date": "2027-02-10",
+"time": "19:30",
+"title": "LSD (...just the high points...) Renovation",
+"venue": "St. Ann's Warehouse",
+"cat": "talks",
+"url": "https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-23/",
+"src": "stanns"
 },
 {
 "id": "s7ffea0f612",
@@ -11433,6 +11713,16 @@
 "src": "nycballet"
 },
 {
+"id": "s07916c3f17",
+"date": "2027-02-23",
+"time": "20:00",
+"title": "Esperanza Spalding Residency",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108403",
+"src": "bluenote"
+},
+{
 "id": "s5ced350168",
 "date": "2027-02-23",
 "time": "",
@@ -11533,6 +11823,16 @@
 "src": "nycballet"
 },
 {
+"id": "sab674b54a1",
+"date": "2027-02-24",
+"time": "20:00",
+"title": "Esperanza Spalding Residency",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108423",
+"src": "bluenote"
+},
+{
 "id": "s9965a84513",
 "date": "2027-02-24",
 "time": "21:00",
@@ -11613,6 +11913,16 @@
 "src": "nyphil"
 },
 {
+"id": "s7b91785b01",
+"date": "2027-02-25",
+"time": "20:00",
+"title": "Esperanza Spalding Residency",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108473",
+"src": "bluenote"
+},
+{
 "id": "sd8b70b2707",
 "date": "2027-02-25",
 "time": "21:00",
@@ -11651,6 +11961,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35227-mark-soskin-trio/",
 "src": "mezzrow"
+},
+{
+"id": "s17b97b7015",
+"date": "2027-02-26",
+"time": "18:00",
+"title": "Jon Thomas Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35234-jon-thomas-quartet/",
+"src": "smalls"
 },
 {
 "id": "scd23c7391f",
@@ -11701,6 +12021,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/emanuel-ax-performs-beethoven",
 "src": "nyphil"
+},
+{
+"id": "sf05eca6fdb",
+"date": "2027-02-26",
+"time": "20:00",
+"title": "Esperanza Spalding Residency",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108493",
+"src": "bluenote"
 },
 {
 "id": "s6ea930bdf9",
@@ -11803,6 +12133,16 @@
 "src": "smalls"
 },
 {
+"id": "sfcc4f59029",
+"date": "2027-02-27",
+"time": "18:00",
+"title": "Jon Thomas Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35235-jon-thomas-quartet/",
+"src": "smalls"
+},
+{
 "id": "se0976f1a6c",
 "date": "2027-02-27",
 "time": "19:30",
@@ -11821,6 +12161,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/emanuel-ax-performs-beethoven",
 "src": "nyphil"
+},
+{
+"id": "s8eadbaf9ce",
+"date": "2027-02-27",
+"time": "20:00",
+"title": "Esperanza Spalding Residency",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108513",
+"src": "bluenote"
 },
 {
 "id": "s18f59b7b55",
@@ -11971,6 +12321,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/02/28/elite-international-music-competition-winners-recital-0730pm",
 "src": "carnegie"
+},
+{
+"id": "s51552987fb",
+"date": "2027-02-28",
+"time": "20:00",
+"title": "Esperanza Spalding Residency",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/esperanza-spalding-residency-blue-note-jazz-club-tickets/15108453",
+"src": "bluenote"
 },
 {
 "id": "s0d5c6f5a89",
@@ -12253,16 +12613,6 @@
 "src": "birdland"
 },
 {
-"id": "s4a5e6c9b88",
-"date": "2027-03-05",
-"time": "19:00",
-"title": "Michele Rosewoman and Quintessence",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22231/22232",
-"src": "dizzys"
-},
-{
 "id": "s5c78c7bf19",
 "date": "2027-03-05",
 "time": "19:00",
@@ -12270,6 +12620,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20722/20723",
+"src": "dizzys"
+},
+{
+"id": "s4a5e6c9b88",
+"date": "2027-03-05",
+"time": "19:00",
+"title": "Michele Rosewoman and Quintessence",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22231/22232",
 "src": "dizzys"
 },
 {
@@ -12693,6 +13053,16 @@
 "src": "nyphil"
 },
 {
+"id": "s1b4f892c79",
+"date": "2027-03-10",
+"time": "20:00",
+"title": "Arin Ray",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/arin-ray-blue-note-jazz-club-tickets/15109623",
+"src": "bluenote"
+},
+{
 "id": "sc93f6b1c00",
 "date": "2027-03-10",
 "time": "20:00",
@@ -12731,6 +13101,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/marina-abramovic-alma-y-fuego",
 "src": "nyphil"
+},
+{
+"id": "s110e091554",
+"date": "2027-03-11",
+"time": "20:00",
+"title": "Arin Ray",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/arin-ray-blue-note-jazz-club-tickets/15109653",
+"src": "bluenote"
 },
 {
 "id": "s6409fbbb48",
@@ -12801,6 +13181,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/marina-abramovic-alma-y-fuego",
 "src": "nyphil"
+},
+{
+"id": "sd8864bbf19",
+"date": "2027-03-12",
+"time": "20:00",
+"title": "Robert Randolph",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/robert-randolph-blue-note-jazz-club-tickets/15095823",
+"src": "bluenote"
 },
 {
 "id": "s04d93bb742",
@@ -12893,6 +13283,16 @@
 "src": "nyphil"
 },
 {
+"id": "s0c9f7e9364",
+"date": "2027-03-13",
+"time": "20:00",
+"title": "Robert Randolph",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/robert-randolph-blue-note-jazz-club-tickets/15095853",
+"src": "bluenote"
+},
+{
 "id": "sacf8134c76",
 "date": "2027-03-13",
 "time": "20:00",
@@ -12981,6 +13381,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/marina-abramovic-alma-y-fuego",
 "src": "nyphil"
+},
+{
+"id": "s25d41954cb",
+"date": "2027-03-14",
+"time": "20:00",
+"title": "Robert Randolph",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/robert-randolph-blue-note-jazz-club-tickets/15095873",
+"src": "bluenote"
 },
 {
 "id": "sf3bb451d2b",
@@ -14181,6 +14591,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/hilary-hahn-premieres-david-langs-concerto",
 "src": "nyphil"
+},
+{
+"id": "s5cca074f42",
+"date": "2027-04-05",
+"time": "20:00",
+"title": "Iniko: Star Pilgrim",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/iniko-star-pilgrim-blue-note-jazz-club-tickets/15108803",
+"src": "bluenote"
 },
 {
 "id": "s96e696a5e7",
@@ -16293,6 +16713,16 @@
 "src": "nycballet"
 },
 {
+"id": "s72604add5c",
+"date": "2027-05-11",
+"time": "20:00",
+"title": "Moor Mother & Irreversible Entanglements",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/moor-mother-irreversible-entanglements-blue-note-jazz-club-tickets/15109513",
+"src": "bluenote"
+},
+{
 "id": "s1491b9bca6",
 "date": "2027-05-11",
 "time": "20:00",
@@ -16331,6 +16761,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/spring-2027/eclectic-nycb-ii",
 "src": "nycballet"
+},
+{
+"id": "s55a5e29aac",
+"date": "2027-05-12",
+"time": "20:00",
+"title": "Moor Mother & Irreversible Entanglements",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/moor-mother-irreversible-entanglements-blue-note-jazz-club-tickets/15109533",
+"src": "bluenote"
 },
 {
 "id": "sd7b04cc6d0",
