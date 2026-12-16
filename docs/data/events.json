@@ -1,6 +1,6 @@
 {
-"generated": "2026-12-16T04:00:16+00:00",
-"count": 1920,
+"generated": "2026-12-16T19:13:48+00:00",
+"count": 1909,
 "events": [
 {
 "id": "sa16e9edef2",
@@ -43,76 +43,6 @@
 "src": "nycpermits"
 },
 {
-"id": "se118d34637",
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Chris Flory Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34573-chris-flory-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sf0d0f64ed9",
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Steve Ash Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34573-steve-ash-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sd397d5894f",
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Jon Gordon Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34610-jon-gordon-quartet/",
-"src": "smalls"
-},
-{
-"id": "sffad64e592",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Stacey Kent",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005713",
-"src": "birdland"
-},
-{
-"id": "sc903704a32",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237934",
-"src": "bluenote"
-},
-{
-"id": "sb3b368b4eb",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21940/21941",
-"src": "dizzys"
-},
-{
-"id": "sd2dee2464d",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20667/20668",
-"src": "dizzys"
-},
-{
 "id": "sd4542c2335",
 "date": "2026-12-15",
 "time": "19:00",
@@ -121,46 +51,6 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
-},
-{
-"id": "s6d0cf07322",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "Danton Boller Trio",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/danton-boller-trio-4/",
-"src": "zincbar"
-},
-{
-"id": "s617d03d25b",
-"date": "2026-12-15",
-"time": "23:30",
-"title": "VINYL AFTER HOURS",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34471-vinyl-after-hours/",
-"src": "mezzrow"
-},
-{
-"id": "sd10ceaa4aa",
-"date": "2026-12-15",
-"time": "23:55",
-"title": "Jam Session Hosted By Kyle Colina",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34519-jam-session-hosted-by-kyle-colina/",
-"src": "smalls"
-},
-{
-"id": "s9cba6d4fe9",
-"date": "2026-12-15",
-"time": "",
-"title": "Winter Member Shopping Week",
-"venue": "Guggenheim",
-"cat": "art",
-"url": "https://www.guggenheim.org/event/winter-member-shopping-week",
-"src": "guggenheim"
 },
 {
 "id": "sc530df9871",
@@ -201,6 +91,16 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
+},
+{
+"id": "sf13eb1f2d7",
+"date": "2026-12-16",
+"time": "17:30",
+"title": "David Ostwald's Louis Armstrong Eternity Band",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/david-ostwalds-louis-armstrong-eternity-birdland-theater-tickets/15007343",
+"src": "birdland"
 },
 {
 "id": "s56da20e5e0",
@@ -3303,10 +3203,10 @@
 "src": "smalls"
 },
 {
-"id": "s217e42f817",
+"id": "s85142a9d75",
 "date": "2026-12-31",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -3573,13 +3473,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s5e369162b0",
+"id": "sc0a985e9d0",
 "date": "2027-01-01",
 "time": "23:55",
-"title": "Ken Fowser Quartet",
+"title": "Ken Fowser Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34937-ken-fowser-quartet/",
+"url": "https://www.smallslive.com/events/34937-ken-fowser-quintet/",
 "src": "smalls"
 },
 {
@@ -3773,13 +3673,13 @@
 "src": "mezzrow"
 },
 {
-"id": "sf1f9aa067f",
+"id": "seb77e53041",
 "date": "2027-01-02",
 "time": "23:55",
-"title": "Ken Fowser Quartet",
+"title": "Ken Fowser Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34963-ken-fowser-quartet/",
+"url": "https://www.smallslive.com/events/34963-ken-fowser-quintet/",
 "src": "smalls"
 },
 {
@@ -4233,10 +4133,10 @@
 "src": "smalls"
 },
 {
-"id": "s8df4250d7b",
+"id": "s5ff1f63907",
 "date": "2027-01-06",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -5433,13 +5333,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s69cb5fe48c",
+"id": "s5a44240002",
 "date": "2027-01-13",
 "time": "18:00",
-"title": "Davy Mooney Quartet",
+"title": "Davy Mooney Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34871-davy-mooney-quartet/",
+"url": "https://www.smallslive.com/events/34871-davy-mooney-quintet/",
 "src": "smalls"
 },
 {
@@ -6613,13 +6513,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s8e771829b7",
+"id": "s4aad428196",
 "date": "2027-01-19",
 "time": "21:00",
-"title": "Lummie Spann Quartet",
+"title": "Lummie Spann Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34894-lummie-spann-quartet/",
+"url": "https://www.smallslive.com/events/34894-lummie-spann-quintet/",
 "src": "smalls"
 },
 {
@@ -7463,13 +7363,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -9431,6 +9331,16 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/winter-2027/contemporary-choreography-ii",
 "src": "nycballet"
+},
+{
+"id": "s008958caf0",
+"date": "2027-02-06",
+"time": "15:00",
+"title": "Discover Another New York Tour and Tasting",
+"venue": "Mount Vernon Hotel Museum",
+"cat": "houses",
+"url": "https://mvhm.org/event/discover-another-new-york-tour-and-tasting/",
+"src": "mvhm"
 },
 {
 "id": "se28964edc2",
@@ -14953,13 +14863,13 @@
 "src": "birdland"
 },
 {
-"id": "s3e04710d12",
+"id": "s122455a577",
 "date": "2027-04-18",
 "time": "13:00",
-"title": "MidAmerica Productions Concert Series",
+"title": "New England Symphonic Ensemble",
 "venue": "Carnegie Hall \u00b7 Stern Auditorium",
 "cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2027/04/18/midamerica-productions-concert-series-0100pm",
+"url": "https://www.carnegiehall.org/calendar/2027/04/18/new-england-symphonic-ensemble-0100pm",
 "src": "carnegie"
 },
 {
@@ -17923,16 +17833,6 @@
 "src": "birdland"
 },
 {
-"id": "sd31aa478f0",
-"date": "2027-06-14",
-"time": "",
-"title": "Design in Motion / Dise\u00f1o en Movimiento",
-"venue": "Cooper Hewitt",
-"cat": "art",
-"url": "https://www.cooperhewitt.org/event/design-in-motion-diseno-en-movimiento-06-14-2026/",
-"src": "cooperhewitt"
-},
-{
 "id": "s1f286b2a43",
 "date": "2027-06-15",
 "time": "19:00",
@@ -18401,16 +18301,6 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/06/26/final-fantasy-40th-anniversary-distant-worlds-music-from-final-fantasy---etern-0800pm",
 "src": "carnegie"
-},
-{
-"id": "s3512abdefa",
-"date": "2027-06-26",
-"time": "",
-"title": "Alex Da Corte\u2019s ROY G BIV (2022)",
-"venue": "Guggenheim",
-"cat": "art",
-"url": "https://www.guggenheim.org/event/alex-da-cortes-roy-g-biv-2022",
-"src": "guggenheim"
 },
 {
 "id": "s2b7e972fdc",
