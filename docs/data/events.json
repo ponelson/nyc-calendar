@@ -1,162 +1,22 @@
 {
-"generated": "2026-12-15T05:55:16+00:00",
-"count": 1896,
+"generated": "2026-12-16T04:00:16+00:00",
+"count": 1920,
 "events": [
-{
-"id": "s74a8d38539",
-"date": "2026-12-14",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s4499d61c22",
-"date": "2026-12-14",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s62ac366ef1",
-"date": "2026-12-14",
-"time": "11:00",
-"title": "Rolling Stone X Shark Ninja Pop Up (Street Event) \u00b7 EAST 41 STREET between 5 AVENUE and MADISON AVENUE \u2014 Partial Sidewal",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s9bbad50416",
-"date": "2026-12-14",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s46b45c809e",
-"date": "2026-12-14",
-"time": "17:30",
-"title": "Vince Giordano and the Nighthawks",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006483",
-"src": "birdland"
-},
-{
-"id": "s330f53a294",
-"date": "2026-12-14",
-"time": "18:00",
-"title": "Jeremy Manasia Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34656-jeremy-manasia-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s2e93abcded",
-"date": "2026-12-14",
-"time": "18:00",
-"title": "Jochen Rueckert Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34608-jochen-rueckert-quartet/",
-"src": "smalls"
-},
-{
-"id": "s290fad92e9",
-"date": "2026-12-14",
-"time": "19:00",
-"title": "We Love the Winter Weather: Songs of the Season",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/we-love-the-winter-weather-birdland-jazz-club-tickets/14283884",
-"src": "birdland"
-},
-{
-"id": "s81862333f3",
-"date": "2026-12-14",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1A7JF_-",
-"src": "bluenote"
-},
-{
-"id": "sd0133a7dd3",
-"date": "2026-12-14",
-"time": "19:00",
-"title": "Joe Block\u00e2\u20ac\u2122s Holiday Extravaganza feat. vocalists Shabnam Abedi and Imani Rouselle",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21937/21938",
-"src": "dizzys"
-},
-{
-"id": "s076e4b49a5",
-"date": "2026-12-14",
-"time": "19:00",
-"title": "Bianca Censori ART EXHIBIT (Street Event) \u00b7 BOWERY between CANAL STREET and BAYARD STREET \u2014 Partial Sidewalk Closure clo",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sfb01f4ffbc",
-"date": "2026-12-14",
-"time": "19:00",
-"title": "April Varner\u00e2\u20ac\u2122s Vocal Revue",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/april-varners-vocal-revue-3/",
-"src": "zincbar"
-},
-{
-"id": "s8a7d096b1d",
-"date": "2026-12-14",
-"time": "20:00",
-"title": "Vanguard Jazz Orchestra",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/monday-800-pm---vanguard-jazz-orchestra-255",
-"src": "vanguard"
-},
-{
-"id": "s6faf1b4158",
-"date": "2026-12-14",
-"time": "",
-"title": "Winter Member Shopping Week",
-"venue": "Guggenheim",
-"cat": "art",
-"url": "https://www.guggenheim.org/event/winter-member-shopping-week",
-"src": "guggenheim"
-},
-{
-"id": "s732ef9f051",
-"date": "2026-12-14",
-"time": "",
-"title": "Marty Supreme",
-"venue": "Japan Society",
-"cat": "talks",
-"url": "https://japansociety.org/events/marty-supreme/",
-"src": "japansociety"
-},
 {
 "id": "sa16e9edef2",
 "date": "2026-12-15",
 "time": "00:01",
 "title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "sefe21b1688",
+"date": "2026-12-15",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -183,16 +43,6 @@
 "src": "nycpermits"
 },
 {
-"id": "sf0d0f64ed9",
-"date": "2026-12-15",
-"time": "18:00",
-"title": "Steve Ash Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34573-steve-ash-trio/",
-"src": "mezzrow"
-},
-{
 "id": "se118d34637",
 "date": "2026-12-15",
 "time": "18:00",
@@ -200,6 +50,16 @@
 "venue": "Mezzrow",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34573-chris-flory-trio/",
+"src": "mezzrow"
+},
+{
+"id": "sf0d0f64ed9",
+"date": "2026-12-15",
+"time": "18:00",
+"title": "Steve Ash Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34573-steve-ash-trio/",
 "src": "mezzrow"
 },
 {
@@ -211,16 +71,6 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34610-jon-gordon-quartet/",
 "src": "smalls"
-},
-{
-"id": "s83f9316a50",
-"date": "2026-12-15",
-"time": "18:30",
-"title": "Signatures for Safekeeping: Preparing End-of-Life Documents",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/signatures-for-safekeeping-preparing-end-of-life-documents-postponed/",
-"src": "greenwood"
 },
 {
 "id": "sffad64e592",
@@ -243,14 +93,14 @@
 "src": "bluenote"
 },
 {
-"id": "sb567c96577",
+"id": "sb3b368b4eb",
 "date": "2026-12-15",
 "time": "19:00",
-"title": "Golden Classical Music Awards Ceremony",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/15/golden-classical-music-awards-ceremony-0700pm",
-"src": "carnegie"
+"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/21940/21941",
+"src": "dizzys"
 },
 {
 "id": "sd2dee2464d",
@@ -260,16 +110,6 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20667/20668",
-"src": "dizzys"
-},
-{
-"id": "sb3b368b4eb",
-"date": "2026-12-15",
-"time": "19:00",
-"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21940/21941",
 "src": "dizzys"
 },
 {
@@ -291,46 +131,6 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/danton-boller-trio-4/",
 "src": "zincbar"
-},
-{
-"id": "se70956f4bb",
-"date": "2026-12-15",
-"time": "19:30",
-"title": "MasterVoices",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/15/mastervoices-0730pm",
-"src": "carnegie"
-},
-{
-"id": "sd32c44fa7e",
-"date": "2026-12-15",
-"time": "20:00",
-"title": "Kenny Barron Sextet",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/tuesday-800-pm---kenny-barron-sextet",
-"src": "vanguard"
-},
-{
-"id": "sf3bd114e97",
-"date": "2026-12-15",
-"time": "21:00",
-"title": "Toru Dodo Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34574-toru-dodo-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sf2fb5610bf",
-"date": "2026-12-15",
-"time": "21:00",
-"title": "Ricky Rodriguez Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34611-ricky-rodriguez-quartet/",
-"src": "smalls"
 },
 {
 "id": "s617d03d25b",
@@ -473,16 +273,6 @@
 "src": "carnegie"
 },
 {
-"id": "sddee0f0d10",
-"date": "2026-12-16",
-"time": "19:00",
-"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21940/21943",
-"src": "dizzys"
-},
-{
 "id": "s906c77e16d",
 "date": "2026-12-16",
 "time": "19:00",
@@ -490,6 +280,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20667/20672",
+"src": "dizzys"
+},
+{
+"id": "sddee0f0d10",
+"date": "2026-12-16",
+"time": "19:00",
+"title": "The Pan-American Nutcracker Suite: Joe McCarthy's NY Afro Bop Alliance Big Band",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/21940/21943",
 "src": "dizzys"
 },
 {
@@ -823,6 +623,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s68aa217369",
+"date": "2026-12-18",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s9bab943dde",
 "date": "2026-12-18",
 "time": "09:00",
@@ -1063,6 +873,16 @@
 "src": "smalls"
 },
 {
+"id": "s4e6b80bc42",
+"date": "2026-12-19",
+"time": "00:01",
+"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s248def99ec",
 "date": "2026-12-19",
 "time": "00:01",
@@ -1073,10 +893,10 @@
 "src": "nycpermits"
 },
 {
-"id": "s4e6b80bc42",
+"id": "s1fd459d936",
 "date": "2026-12-19",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -1373,6 +1193,16 @@
 "src": "nycpermits"
 },
 {
+"id": "sc310b326fe",
+"date": "2026-12-20",
+"time": "08:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 DELANCEY STREET between CHRYSTIE STREET and FORSYTH STREET \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s3044b60c76",
 "date": "2026-12-20",
 "time": "11:00",
@@ -1663,6 +1493,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s52a265deb0",
+"date": "2026-12-21",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s4c32f419c3",
 "date": "2026-12-21",
 "time": "11:00",
@@ -1833,6 +1673,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s6d15bc6df9",
+"date": "2026-12-22",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s5b5370aee2",
 "date": "2026-12-22",
 "time": "10:00",
@@ -1941,16 +1791,6 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/johnny-oneal-trio-8/",
 "src": "zincbar"
-},
-{
-"id": "se677e5aa12",
-"date": "2026-12-22",
-"time": "20:00",
-"title": "Christmas Night Opera Gala 2026",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/22/christmas-night-opera-gala-2026-0800pm",
-"src": "carnegie"
 },
 {
 "id": "s59b92aa9f2",
@@ -2363,6 +2203,16 @@
 "src": "smalls"
 },
 {
+"id": "sfe9bf2b100",
+"date": "2026-12-25",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s507aaacdbb",
 "date": "2026-12-25",
 "time": "11:00",
@@ -2487,6 +2337,16 @@
 "date": "2026-12-26",
 "time": "00:01",
 "title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "s38196c8af5",
+"date": "2026-12-26",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2683,6 +2543,16 @@
 "src": "greenwood"
 },
 {
+"id": "sfd05391c67",
+"date": "2026-12-27",
+"time": "08:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 DELANCEY STREET between CHRYSTIE STREET and FORSYTH STREET \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "sd31b2b3802",
 "date": "2026-12-27",
 "time": "11:00",
@@ -2873,10 +2743,30 @@
 "src": "nycpermits"
 },
 {
+"id": "s7345ec46e7",
+"date": "2026-12-28",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s739d50d4d8",
 "date": "2026-12-28",
 "time": "11:00",
 "title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "sfd9a229e4c",
+"date": "2026-12-28",
+"time": "12:00",
+"title": "Good Riddance Day (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pedestrian Plaz",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -3063,10 +2953,30 @@
 "src": "nycpermits"
 },
 {
+"id": "s983c2361a1",
+"date": "2026-12-29",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s36320bd673",
 "date": "2026-12-29",
 "time": "11:00",
 "title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "s0a6f867cdc",
+"date": "2026-12-29",
+"time": "11:00",
+"title": "New Years Eve 2026 confetti test (Plaza Partner Event) \u00b7 Times Square: 45/46 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 ",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -3531,6 +3441,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/birdland-big-band-new-years-birdland-jazz-club-tickets/15007503",
 "src": "birdland"
+},
+{
+"id": "s7fb1f43461",
+"date": "2027-01-01",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "s444be9208a",
@@ -4043,6 +3963,16 @@
 "src": "smalls"
 },
 {
+"id": "se178e18b12",
+"date": "2027-01-04",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s843a9fed94",
 "date": "2027-01-04",
 "time": "11:00",
@@ -4063,13 +3993,13 @@
 "src": "mezzrow"
 },
 {
-"id": "se1d0b44dba",
+"id": "sb67f313995",
 "date": "2027-01-04",
 "time": "18:00",
-"title": "Owen Howard Quartet",
+"title": "Owen Howard Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34738-owen-howard-quartet/",
+"url": "https://www.smallslive.com/events/34738-owen-howard-quintet/",
 "src": "smalls"
 },
 {
@@ -4143,6 +4073,16 @@
 "src": "birdland"
 },
 {
+"id": "sf266d323c9",
+"date": "2027-01-04",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35242-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s27b4258288",
 "date": "2027-01-04",
 "time": "23:55",
@@ -4167,6 +4107,16 @@
 "date": "2027-01-05",
 "time": "00:30",
 "title": "Test Event for PPT (Street Event) \u00b7 BLEECKER STREET between THOMPSON STREET and SULLIVAN STREET \u2014 Full Street Closure cl",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "s3bd85b1b96",
+"date": "2027-01-05",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -4261,6 +4211,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34741-greg-murphy-quartet/",
 "src": "smalls"
+},
+{
+"id": "sa121b517a9",
+"date": "2027-01-05",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35243-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "s930cbeb6ef",
@@ -4381,6 +4341,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34743-chet-doxas-sextet/",
 "src": "smalls"
+},
+{
+"id": "sdb6375c44f",
+"date": "2027-01-06",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35244-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "sa3066ebf07",
@@ -4513,6 +4483,16 @@
 "src": "smalls"
 },
 {
+"id": "sd42c0a6423",
+"date": "2027-01-07",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35245-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s62ed7251ed",
 "date": "2027-01-07",
 "time": "23:45",
@@ -4531,6 +4511,16 @@
 "cat": "jazz",
 "url": "https://www.zincbar.com/event/mark-gross/",
 "src": "zincbar"
+},
+{
+"id": "s1aac46f16a",
+"date": "2027-01-08",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "sd11f5ab895",
@@ -5043,6 +5033,16 @@
 "src": "smalls"
 },
 {
+"id": "s46c5b731c5",
+"date": "2027-01-11",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "sfb7cb301c0",
 "date": "2027-01-11",
 "time": "18:00",
@@ -5063,13 +5063,13 @@
 "src": "mezzrow"
 },
 {
-"id": "sa71f0eedbe",
+"id": "s57a14255c4",
 "date": "2027-01-11",
 "time": "18:00",
-"title": "Jerome Jennings Quartet",
+"title": "Jerome Jennings Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34867-jerome-jennings-quartet/",
+"url": "https://www.smallslive.com/events/34867-jerome-jennings-quintet/",
 "src": "smalls"
 },
 {
@@ -5163,6 +5163,16 @@
 "src": "birdland"
 },
 {
+"id": "s701987822a",
+"date": "2027-01-11",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35246-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s5862284da9",
 "date": "2027-01-11",
 "time": "23:55",
@@ -5177,6 +5187,16 @@
 "date": "2027-01-12",
 "time": "00:30",
 "title": "Test Event for PPT (Street Event) \u00b7 BLEECKER STREET between THOMPSON STREET and SULLIVAN STREET \u2014 Full Street Closure cl",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "s5c3573530c",
+"date": "2027-01-12",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -5293,6 +5313,16 @@
 "src": "smalls"
 },
 {
+"id": "s86389cdaa2",
+"date": "2027-01-12",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35247-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "sf088604fcf",
 "date": "2027-01-12",
 "time": "23:55",
@@ -5341,6 +5371,16 @@
 "cat": "classical",
 "url": "https://emanuelnyc.org/calendar/mozart-for-munchkins-3-866/",
 "src": "emanuel"
+},
+{
+"id": "s41366b1bf4",
+"date": "2027-01-13",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "s9b5baa08f7",
@@ -5493,6 +5533,16 @@
 "src": "smalls"
 },
 {
+"id": "sd4c6bc6449",
+"date": "2027-01-13",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35248-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s82de173dd4",
 "date": "2027-01-13",
 "time": "23:55",
@@ -5507,6 +5557,16 @@
 "date": "2027-01-14",
 "time": "00:30",
 "title": "Test Event for PPT (Street Event) \u00b7 BLEECKER STREET between THOMPSON STREET and SULLIVAN STREET \u2014 Full Street Closure cl",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "s77875514a1",
+"date": "2027-01-14",
+"time": "07:30",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -5573,6 +5633,16 @@
 "src": "dizzys"
 },
 {
+"id": "s2353f46aac",
+"date": "2027-01-14",
+"time": "20:00",
+"title": "Savion Glover",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/savion-glover-blue-note-jazz-club-tickets/15113043",
+"src": "bluenote"
+},
+{
 "id": "s2310091ad5",
 "date": "2027-01-14",
 "time": "20:00",
@@ -5621,6 +5691,16 @@
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/22140/22141",
 "src": "dizzys"
+},
+{
+"id": "s4142148871",
+"date": "2027-01-14",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35249-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "s4c528eda92",
@@ -6143,16 +6223,6 @@
 "src": "birdland"
 },
 {
-"id": "s19f418f997",
-"date": "2027-01-17",
-"time": "18:00",
-"title": "Tamuz Nissim Quartet",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34879-tamuz-nissim-quartet/",
-"src": "mezzrow"
-},
-{
 "id": "s5d6a06fb68",
 "date": "2027-01-17",
 "time": "18:00",
@@ -6160,6 +6230,16 @@
 "venue": "Mezzrow",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34954-camille-thurman-jean-michel-pilc-duo/",
+"src": "mezzrow"
+},
+{
+"id": "s19f418f997",
+"date": "2027-01-17",
+"time": "18:00",
+"title": "Tamuz Nissim Quartet",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34879-tamuz-nissim-quartet/",
 "src": "mezzrow"
 },
 {
@@ -6393,6 +6473,16 @@
 "src": "smalls"
 },
 {
+"id": "sf2eefa49a5",
+"date": "2027-01-18",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35250-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s3c525f369d",
 "date": "2027-01-18",
 "time": "23:55",
@@ -6531,6 +6621,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34894-lummie-spann-quartet/",
 "src": "smalls"
+},
+{
+"id": "s87ab02ee9d",
+"date": "2027-01-19",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35251-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "sc0e9201373",
@@ -6713,6 +6813,16 @@
 "src": "smalls"
 },
 {
+"id": "sa68dbb07d4",
+"date": "2027-01-20",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35252-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s99b7a90b05",
 "date": "2027-01-20",
 "time": "23:55",
@@ -6881,6 +6991,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34944-marc-mommaas-quartet/",
 "src": "smalls"
+},
+{
+"id": "s49f7ff5ac1",
+"date": "2027-01-21",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35253-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "s029f1b738b",
@@ -7173,13 +7293,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s96a180a7b3",
+"id": "sd79d059ab7",
 "date": "2027-01-23",
 "time": "18:00",
-"title": "George Coleman Jnr Quartet",
+"title": "George Coleman Jnr Quintet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34959-george-coleman-jnr-quartet/",
+"url": "https://www.smallslive.com/events/34959-george-coleman-jnr-quintet/",
 "src": "smalls"
 },
 {
@@ -7343,13 +7463,13 @@
 "src": "carnegie"
 },
 {
-"id": "scc43adabee",
+"id": "sa0f3632173",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "Harlem Gospel Choir",
+"title": "The World Famous Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
+"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
 "src": "bluenote"
 },
 {
@@ -7563,6 +7683,16 @@
 "src": "smalls"
 },
 {
+"id": "s8932768173",
+"date": "2027-01-25",
+"time": "18:30",
+"title": "Digging Deeper: Public History at Green-Wood (Members Only)",
+"venue": "Green-Wood Cemetery",
+"cat": "access",
+"url": "https://www.green-wood.com/event/digging-deeper-public-history-at-green-wood-members-only/",
+"src": "greenwood"
+},
+{
 "id": "s0cc6ceb1d2",
 "date": "2027-01-25",
 "time": "19:00",
@@ -7663,14 +7793,14 @@
 "src": "birdland"
 },
 {
-"id": "s0b908b2bb1",
+"id": "sac7a4fd8ca",
 "date": "2027-01-25",
-"time": "23:55",
-"title": "Jam Session Hosted By Mike Boone",
-"venue": "Smalls",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/35217-jam-session-hosted-by-mike-boone/",
-"src": "smalls"
+"url": "https://www.smallslive.com/events/35254-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "s2b68dd2098",
@@ -7680,6 +7810,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35171-jam-session-hosted-by-adam-ray-quartet/",
+"src": "smalls"
+},
+{
+"id": "s0b908b2bb1",
+"date": "2027-01-25",
+"time": "23:55",
+"title": "Jam Session Hosted By Mike Boone",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35217-jam-session-hosted-by-mike-boone/",
 "src": "smalls"
 },
 {
@@ -7833,6 +7973,16 @@
 "src": "smalls"
 },
 {
+"id": "s10bc9e3d52",
+"date": "2027-01-26",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35255-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "s0dc040152a",
 "date": "2027-01-26",
 "time": "23:55",
@@ -7951,6 +8101,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34949-neal-caine-quartet/",
 "src": "smalls"
+},
+{
+"id": "sec0b709794",
+"date": "2027-01-27",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35256-vinyl-after-hours/",
+"src": "mezzrow"
 },
 {
 "id": "s48b742a6e6",
@@ -8113,6 +8273,16 @@
 "src": "smalls"
 },
 {
+"id": "s5a0553a8cd",
+"date": "2027-01-28",
+"time": "23:30",
+"title": "VINYL AFTER HOURS",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35257-vinyl-after-hours/",
+"src": "mezzrow"
+},
+{
 "id": "sade7178d06",
 "date": "2027-01-28",
 "time": "23:55",
@@ -8163,16 +8333,6 @@
 "src": "smoke"
 },
 {
-"id": "s3f71c92875",
-"date": "2027-01-29",
-"time": "19:00",
-"title": "Elio Villafranca: Florentina",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20703/20704",
-"src": "dizzys"
-},
-{
 "id": "s9e924e46a6",
 "date": "2027-01-29",
 "time": "19:00",
@@ -8180,6 +8340,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/22088/22091",
+"src": "dizzys"
+},
+{
+"id": "s3f71c92875",
+"date": "2027-01-29",
+"time": "19:00",
+"title": "Elio Villafranca: Florentina",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20703/20704",
 "src": "dizzys"
 },
 {
@@ -8750,6 +8920,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35181-joe-magnarelli-quartet/",
+"src": "smalls"
+},
+{
+"id": "s568c4f1f01",
+"date": "2027-01-31",
+"time": "23:55",
+"title": "Jam Session Hosted By Aaron Johnson",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35241-jam-session-hosted-by-aaron-johnson/",
 "src": "smalls"
 },
 {
@@ -9923,6 +10103,16 @@
 "src": "carnegie"
 },
 {
+"id": "s7a75f8c22d",
+"date": "2027-02-11",
+"time": "21:00",
+"title": "Noah Stoneman Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35182-noah-stoneman-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s8c520d9bb7",
 "date": "2027-02-11",
 "time": "21:00",
@@ -10963,6 +11153,16 @@
 "src": "smalls"
 },
 {
+"id": "s7b646fe90c",
+"date": "2027-02-22",
+"time": "19:00",
+"title": "THE BRYCE EDWARDS FRIVOLITY HOUR",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/the-bryce-edwards-frivolity-hour-birdland-jazz-club-tickets/15112453",
+"src": "birdland"
+},
+{
 "id": "s20ad9d2744",
 "date": "2027-02-22",
 "time": "19:00",
@@ -10980,6 +11180,16 @@
 "venue": "Carnegie Hall \u00b7 Weill Recital Hall",
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/02/22/new-artists-concert-0730pm",
+"src": "carnegie"
+},
+{
+"id": "se9f0d79712",
+"date": "2027-02-22",
+"time": "20:00",
+"title": "EVERYDAY RAPTURE in Concert",
+"venue": "Carnegie Hall \u00b7 Stern Auditorium",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/02/22/everyday-rapture-in-concert-0800pm",
 "src": "carnegie"
 },
 {
@@ -11230,16 +11440,6 @@
 "venue": "Carnegie Hall \u00b7 Weill Recital Hall",
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/02/25/estel-vivo-casanovas-saxophone-0700pm",
-"src": "carnegie"
-},
-{
-"id": "sa84ffbe26a",
-"date": "2027-02-25",
-"time": "19:30",
-"title": "Kronos Quartet",
-"venue": "Carnegie Hall \u00b7 Zankel Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2027/02/25/kronos-quartet-0730pm",
 "src": "carnegie"
 },
 {
@@ -11963,16 +12163,6 @@
 "src": "birdland"
 },
 {
-"id": "s5c78c7bf19",
-"date": "2027-03-05",
-"time": "19:00",
-"title": "The Art of the Song: Kate Kortum and Ekep Nkwelle",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20722/20723",
-"src": "dizzys"
-},
-{
 "id": "s4a5e6c9b88",
 "date": "2027-03-05",
 "time": "19:00",
@@ -11980,6 +12170,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/22231/22232",
+"src": "dizzys"
+},
+{
+"id": "s5c78c7bf19",
+"date": "2027-03-05",
+"time": "19:00",
+"title": "The Art of the Song: Kate Kortum and Ekep Nkwelle",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20722/20723",
 "src": "dizzys"
 },
 {
@@ -12573,6 +12773,16 @@
 "src": "carnegie"
 },
 {
+"id": "s5cb8b37d9a",
+"date": "2027-03-13",
+"time": "13:30",
+"title": "Gideon King & City Blog",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/gideon-king-city-blog-blue-note-jazz-club-tickets/15106103",
+"src": "bluenote"
+},
+{
 "id": "s4e66d69aee",
 "date": "2027-03-13",
 "time": "14:00",
@@ -12661,6 +12871,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/anat-cohen-quartet-birdland-jazz-club-tickets/14400914",
 "src": "birdland"
+},
+{
+"id": "s1cd79a1d1a",
+"date": "2027-03-13",
+"time": "",
+"title": "Roy DeCarava \u2014 final day",
+"venue": "David Zwirner",
+"cat": "global",
+"url": "https://www.davidzwirner.com/exhibitions/2027/roy-decarava",
+"src": "zwirner"
 },
 {
 "id": "s714025b2b2",
@@ -13103,16 +13323,6 @@
 "src": "birdland"
 },
 {
-"id": "sa32c1dab40",
-"date": "2027-03-20",
-"time": "",
-"title": "Roy DeCarava \u2014 final day",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2027/roy-decarava",
-"src": "zwirner"
-},
-{
 "id": "s95b367369b",
 "date": "2027-03-21",
 "time": "13:00",
@@ -13140,6 +13350,16 @@
 "venue": "Carnegie Hall \u00b7 Stern Auditorium",
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/03/21/siegfried-0200pm",
+"src": "carnegie"
+},
+{
+"id": "s6ded6b6ce9",
+"date": "2027-03-21",
+"time": "19:30",
+"title": "Nathan Carter",
+"venue": "Carnegie Hall \u00b7 Zankel Hall",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/03/21/nathan-carter-0730pm",
 "src": "carnegie"
 },
 {
@@ -15953,13 +16173,13 @@
 "src": "carnegie"
 },
 {
-"id": "sf2ee56fc86",
+"id": "s24544005f5",
 "date": "2027-05-09",
 "time": "13:00",
-"title": "MidAmerica Productions Concert Series",
+"title": "Oxford Philharmonic Orchestra",
 "venue": "Carnegie Hall \u00b7 Stern Auditorium",
 "cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2027/05/09/midamerica-productions-concert-series-0100pm",
+"url": "https://www.carnegiehall.org/calendar/2027/05/09/oxford-philharmonic-orchestra-0100pm",
 "src": "carnegie"
 },
 {
@@ -17993,6 +18213,16 @@
 "src": "carnegie"
 },
 {
+"id": "s21b265ad5a",
+"date": "2027-06-23",
+"time": "19:30",
+"title": "Kronos Quartet",
+"venue": "Carnegie Hall \u00b7 Zankel Hall",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/06/23/kronos-quartet-0730pm",
+"src": "carnegie"
+},
+{
 "id": "s7e8014f086",
 "date": "2027-06-23",
 "time": "20:00",
@@ -18811,6 +19041,16 @@
 "cat": "art",
 "url": "https://www.cooperhewitt.org/event/discover-design-online-design-across-time-10-06-2026/",
 "src": "cooperhewitt"
+},
+{
+"id": "s06d6ba6483",
+"date": "2027-10-07",
+"time": "",
+"title": "Lessons in Leadership",
+"venue": "Temple Emanu-El \u2014 Streicker",
+"cat": "classical",
+"url": "https://emanuelnyc.org/calendar/lessons-in-leadership/",
+"src": "emanuel"
 },
 {
 "id": "s3cb8d01c2b",
