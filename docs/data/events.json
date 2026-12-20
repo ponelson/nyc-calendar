@@ -1,102 +1,22 @@
 {
-"generated": "2026-12-19T14:48:56+00:00",
-"count": 1879,
+"generated": "2026-12-20T14:58:44+00:00",
+"count": 1870,
 "events": [
 {
-"id": "s0609b9142b",
-"date": "2026-12-18",
+"id": "s248def99ec",
+"date": "2026-12-19",
 "time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
+"title": "HOLIDAY CART ACTIVATION (Street Event) \u00b7 WOOSTER STREET between SPRING STREET and BROOME STREET \u2014 Partial Sidewalk Closu",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "s68aa217369",
-"date": "2026-12-18",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s9bab943dde",
-"date": "2026-12-18",
-"time": "09:00",
-"title": "DOT Partner Pell Open Streets Events (Open Street Partner Event) \u00b7 PELL STREET between BOWERY and MOTT STREET \u2014 Full Str",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sc2abe1fb70",
-"date": "2026-12-18",
-"time": "10:00",
-"title": "Tuckernuck Storefront Hot Chocolate Cart (Street Event) \u00b7 MADISON AVENUE between EAST 83 STREET and EAST 84 STREET \u2014 Par",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s1c012d3765",
-"date": "2026-12-18",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s10bad4fdfd",
-"date": "2026-12-18",
-"time": "18:00",
-"title": "Daniel Arsham: Ways of Seeing (Street Event) \u00b7 WEST 13 STREET between 9 AVENUE and WASHINGTON STREET \u2014 Curb Lane Only cl",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s4f0362bcbc",
-"date": "2026-12-18",
-"time": "19:30",
-"title": "Harry Potter and the Sorcerer\u2019s Stone\u2122 in Concert",
-"venue": "New York Philharmonic",
-"cat": "classical",
-"url": "https://www.nyphil.org/concerts-tickets/2627/aots-harry-potter",
-"src": "nyphil"
-},
-{
-"id": "sd4f873a6d4",
-"date": "2026-12-18",
-"time": "20:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
 },
 {
 "id": "s4e6b80bc42",
 "date": "2026-12-19",
 "time": "00:01",
 "title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s248def99ec",
-"date": "2026-12-19",
-"time": "00:01",
-"title": "HOLIDAY CART ACTIVATION (Street Event) \u00b7 WOOSTER STREET between SPRING STREET and BROOME STREET \u2014 Partial Sidewalk Closu",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -133,6 +53,16 @@
 "src": "nycpermits"
 },
 {
+"id": "se616f8b70c",
+"date": "2026-12-19",
+"time": "11:00",
+"title": "Jonas Holiday Market (Street Event) \u00b7 GREENE STREET between PRINCE STREET and WEST HOUSTON STREET \u2014 Partial Sidewalk Clo",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s5a98867b4e",
 "date": "2026-12-19",
 "time": "12:00",
@@ -153,36 +83,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s374859965d",
-"date": "2026-12-19",
-"time": "13:00",
-"title": "American Prot\u00e9g\u00e9 Winners Recital",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/19/american-protege-winners-recital-0100pm",
-"src": "carnegie"
-},
-{
-"id": "sa9dd4a2b51",
-"date": "2026-12-19",
-"time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030243",
-"src": "bluenote"
-},
-{
-"id": "se01771d603",
-"date": "2026-12-19",
-"time": "14:00",
-"title": "Big Band HolidaysThe Jazz at Lincoln Center Orchestra",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20667/20677",
-"src": "dizzys"
-},
-{
 "id": "sadf622ee2f",
 "date": "2026-12-19",
 "time": "14:00",
@@ -193,116 +93,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s6c4f4136fd",
-"date": "2026-12-19",
-"time": "14:00",
-"title": "Smalls Afternoon Jam Session Hosted by Tyler Mitchell",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35001-smalls-afternoon-jam-session-hosted-by-tyler-mitchell/",
-"src": "smalls"
-},
-{
-"id": "s8786af7136",
-"date": "2026-12-19",
-"time": "14:30",
-"title": "Conrad Tao",
-"venue": "Carnegie Hall \u00b7 Resnick Education Wing",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/19/conrad-tao-0230pm",
-"src": "carnegie"
-},
-{
-"id": "sf434654f07",
-"date": "2026-12-19",
-"time": "17:30",
-"title": "Carole J. Bufford",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/carole-j-bufford-birdland-jazz-club-tickets/14337814",
-"src": "birdland"
-},
-{
-"id": "sd19b1fecda",
-"date": "2026-12-19",
-"time": "18:00",
-"title": "Pete Malinverni Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34579-pete-malinverni-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sd3dbcb3b0a",
-"date": "2026-12-19",
-"time": "18:00",
-"title": "Roberta Piket Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34618-roberta-piket-quintet/",
-"src": "smalls"
-},
-{
-"id": "s7534017d48",
-"date": "2026-12-19",
-"time": "18:00",
-"title": "Countdown 2027 Coltrane Festival II: Ravi Coltrane Quartet",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13819/?date=2026-12-19",
-"src": "smoke"
-},
-{
-"id": "s8d623346c9",
-"date": "2026-12-19",
-"time": "19:00",
-"title": "David DeJesus and the Boptet - Celebrating Charlie Parker",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/david-dejesus-and-the-boptet-birdland-theater-tickets/14447714",
-"src": "birdland"
-},
-{
-"id": "s4d782d3cc1",
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237544",
-"src": "bluenote"
-},
-{
-"id": "s6e369d6d6e",
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Christian Sands Quartet: Christmas Stories",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21945/21950",
-"src": "dizzys"
-},
-{
-"id": "s43ee31a748",
-"date": "2026-12-19",
-"time": "19:00",
-"title": "Saigon",
-"venue": "St. Ann's Warehouse",
-"cat": "talks",
-"url": "https://stannswarehouse.org/show/saigon-14/",
-"src": "stanns"
-},
-{
-"id": "sace7ca2da8",
-"date": "2026-12-19",
-"time": "19:30",
-"title": "Randy Edelman: American Original",
-"venue": "Carnegie Hall \u00b7 Zankel Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/19/randy-edelman-american-original-0730pm",
-"src": "carnegie"
-},
-{
 "id": "sc626d1afbb",
 "date": "2026-12-19",
 "time": "19:30",
@@ -311,16 +101,6 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/aots-harry-potter",
 "src": "nyphil"
-},
-{
-"id": "sfb79e0f4b2",
-"date": "2026-12-19",
-"time": "20:00",
-"title": "The New York Pops",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/19/the-new-york-pops-0800pm",
-"src": "carnegie"
 },
 {
 "id": "s041a0112c5",
@@ -335,27 +115,27 @@
 {
 "id": "s3e8169ebf8",
 "date": "2026-12-19",
-"time": "20:00",
+"time": "22:00",
 "title": "Kenny Barron Sextet",
 "venue": "Village Vanguard",
 "cat": "jazz",
-"url": "https://squadup.com/events/saturday-800-pm---kenny-barron-sextet",
+"url": "https://squadup.com/events/saturday-1000-pm---kenny-barron-sextet",
 "src": "vanguard"
 },
 {
 "id": "sdee7cc62d4",
 "date": "2026-12-19",
-"time": "20:30",
+"time": "22:30",
 "title": "Stacey Kent",
 "venue": "Birdland",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005763",
+"url": "https://www.ticketweb.com/event/stacey-kent-birdland-jazz-club-tickets/15005733",
 "src": "birdland"
 },
 {
 "id": "s2aededca60",
 "date": "2026-12-19",
-"time": "21:00",
+"time": "22:30",
 "title": "Caelan Cardello Trio",
 "venue": "Mezzrow",
 "cat": "jazz",
@@ -365,7 +145,7 @@
 {
 "id": "sb26938725d",
 "date": "2026-12-19",
-"time": "21:00",
+"time": "22:30",
 "title": "George Burton Quartet",
 "venue": "Smalls",
 "cat": "jazz",
@@ -391,36 +171,6 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34672-chris-beck-quartet/",
 "src": "smalls"
-},
-{
-"id": "s0a1831921c",
-"date": "2026-12-19",
-"time": "",
-"title": "Oscar Murillo \u2014 final day",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/oscar-murillo-unfinished-thinking-paintings-and-social-maps",
-"src": "zwirner"
-},
-{
-"id": "s5caa8efbd5",
-"date": "2026-12-19",
-"time": "",
-"title": "No Plan at All: Prints from BORCH Editions \u2014 final day",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/no-plan-at-all-prints-from-borch-editions",
-"src": "zwirner"
-},
-{
-"id": "s79840f2527",
-"date": "2026-12-19",
-"time": "",
-"title": "Jem Perucchini \u2014 final day",
-"venue": "David Zwirner",
-"cat": "global",
-"url": "https://www.davidzwirner.com/exhibitions/2026/jem-perucchini",
-"src": "zwirner"
 },
 {
 "id": "sce3f2561fd",
@@ -1113,10 +863,10 @@
 "src": "greenwood"
 },
 {
-"id": "sc4374d2f59",
+"id": "saf28c62323",
 "date": "2026-12-23",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -1293,10 +1043,10 @@
 "src": "smalls"
 },
 {
-"id": "s6f8c67889e",
+"id": "sb3fc185d9a",
 "date": "2026-12-24",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2373,10 +2123,10 @@
 "src": "smalls"
 },
 {
-"id": "s9de9e143d8",
+"id": "s672891ff34",
 "date": "2026-12-30",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2543,10 +2293,10 @@
 "src": "smalls"
 },
 {
-"id": "s217e42f817",
+"id": "s85142a9d75",
 "date": "2026-12-31",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -3473,10 +3223,10 @@
 "src": "smalls"
 },
 {
-"id": "s5ff1f63907",
+"id": "s8df4250d7b",
 "date": "2027-01-06",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -4533,16 +4283,6 @@
 "src": "vanguard"
 },
 {
-"id": "s5fe02b44b0",
-"date": "2027-01-12",
-"time": "21:00",
-"title": "Jason Yeager Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34835-jason-yeager-trio/",
-"src": "mezzrow"
-},
-{
 "id": "s9f8b9b90ec",
 "date": "2027-01-12",
 "time": "21:00",
@@ -4550,6 +4290,16 @@
 "venue": "Mezzrow",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35266-richie-vitale-trio/",
+"src": "mezzrow"
+},
+{
+"id": "s5fe02b44b0",
+"date": "2027-01-12",
+"time": "21:00",
+"title": "Jason Yeager Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34835-jason-yeager-trio/",
 "src": "mezzrow"
 },
 {
@@ -6733,13 +6483,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -6823,16 +6573,6 @@
 "src": "mezzrow"
 },
 {
-"id": "s412615c599",
-"date": "2027-01-24",
-"time": "18:00",
-"title": "Bernd Reiter Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
-"src": "smalls"
-},
-{
 "id": "sf2adc7bd59",
 "date": "2027-01-24",
 "time": "18:00",
@@ -6840,6 +6580,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35267-john-sneider-quintet/",
+"src": "smalls"
+},
+{
+"id": "s412615c599",
+"date": "2027-01-24",
+"time": "18:00",
+"title": "Bernd Reiter Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
 "src": "smalls"
 },
 {
@@ -7083,16 +6833,6 @@
 "src": "mezzrow"
 },
 {
-"id": "s0b908b2bb1",
-"date": "2027-01-25",
-"time": "23:55",
-"title": "Jam Session Hosted By Mike Boone",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35217-jam-session-hosted-by-mike-boone/",
-"src": "smalls"
-},
-{
 "id": "s2b68dd2098",
 "date": "2027-01-25",
 "time": "23:55",
@@ -7100,6 +6840,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35171-jam-session-hosted-by-adam-ray-quartet/",
+"src": "smalls"
+},
+{
+"id": "s0b908b2bb1",
+"date": "2027-01-25",
+"time": "23:55",
+"title": "Jam Session Hosted By Mike Boone",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35217-jam-session-hosted-by-mike-boone/",
 "src": "smalls"
 },
 {
@@ -7543,13 +7293,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s60c45df1de",
+"id": "s9cfb8deea3",
 "date": "2027-01-28",
 "time": "21:00",
-"title": "Thomas Linger Quartet",
+"title": "Thomas Linger Trio",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34946-thomas-linger-quartet/",
+"url": "https://www.smallslive.com/events/34946-thomas-linger-trio/",
 "src": "smalls"
 },
 {
@@ -7613,16 +7363,6 @@
 "src": "smoke"
 },
 {
-"id": "s9e924e46a6",
-"date": "2027-01-29",
-"time": "19:00",
-"title": "James Carter, Cyrus Chestnut, Reginald Veal, Ali Jackson",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22088/22091",
-"src": "dizzys"
-},
-{
 "id": "s3f71c92875",
 "date": "2027-01-29",
 "time": "19:00",
@@ -7630,6 +7370,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20703/20704",
+"src": "dizzys"
+},
+{
+"id": "s9e924e46a6",
+"date": "2027-01-29",
+"time": "19:00",
+"title": "James Carter, Cyrus Chestnut, Reginald Veal, Ali Jackson",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22088/22091",
 "src": "dizzys"
 },
 {
@@ -8333,6 +8083,16 @@
 "src": "smalls"
 },
 {
+"id": "s07972da08d",
+"date": "2027-02-03",
+"time": "18:00",
+"title": "Joe Farnsworth \u201cTime To Swing\u201d Quartet featuring Patrick Bartley, Christian Sands & Peter Washington",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14380/?date=2027-02-03",
+"src": "smoke"
+},
+{
 "id": "scd6d60b30c",
 "date": "2027-02-03",
 "time": "19:00",
@@ -8431,6 +8191,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35105-joris-teepe-quartet/",
 "src": "smalls"
+},
+{
+"id": "sbe69572bdf",
+"date": "2027-02-04",
+"time": "18:00",
+"title": "Joe Farnsworth \u201cTime To Swing\u201d Quartet featuring Patrick Bartley, Christian Sands & Peter Washington",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14380/?date=2027-02-04",
+"src": "smoke"
 },
 {
 "id": "sd512262357",
@@ -8571,6 +8341,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35014-jed-levy-quartet/",
 "src": "smalls"
+},
+{
+"id": "s81749d43da",
+"date": "2027-02-05",
+"time": "18:00",
+"title": "Joe Farnsworth \u201cTime To Swing\u201d Quartet featuring Patrick Bartley, Christian Sands & Peter Washington",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14380/?date=2027-02-05",
+"src": "smoke"
 },
 {
 "id": "s218422f990",
@@ -8751,6 +8531,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35015-jed-levy-quartet/",
 "src": "smalls"
+},
+{
+"id": "s2149e20b65",
+"date": "2027-02-06",
+"time": "18:00",
+"title": "Joe Farnsworth \u201cTime To Swing\u201d Quartet featuring Patrick Bartley, Christian Sands & Peter Washington",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14380/?date=2027-02-06",
+"src": "smoke"
 },
 {
 "id": "sef6573ed56",
@@ -8961,6 +8751,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35110-alexander-mccabe-quartet/",
 "src": "smalls"
+},
+{
+"id": "s02f143cd38",
+"date": "2027-02-07",
+"time": "18:00",
+"title": "Joe Farnsworth \u201cTime To Swing\u201d Quartet featuring Patrick Bartley, Christian Sands & Peter Washington",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14380/?date=2027-02-07",
+"src": "smoke"
 },
 {
 "id": "s072cdd3ef2",
@@ -9203,6 +9003,16 @@
 "src": "smalls"
 },
 {
+"id": "sfaae17dbfc",
+"date": "2027-02-10",
+"time": "18:00",
+"title": "A Messenger\u2019s Tribute to Art Blakey featuring Carl Allen",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14381/?date=2027-02-10",
+"src": "smoke"
+},
+{
 "id": "s410adc77cf",
 "date": "2027-02-10",
 "time": "19:00",
@@ -9321,6 +9131,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35020-andrew-renfroe-quartet/",
 "src": "smalls"
+},
+{
+"id": "s194d87ca7d",
+"date": "2027-02-11",
+"time": "18:00",
+"title": "A Messenger\u2019s Tribute to Art Blakey featuring Carl Allen",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14381/?date=2027-02-11",
+"src": "smoke"
 },
 {
 "id": "s1d890b1cac",
@@ -9461,6 +9281,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35021-rodney-jones-quartet/",
 "src": "smalls"
+},
+{
+"id": "sfb8b41b1b1",
+"date": "2027-02-12",
+"time": "18:00",
+"title": "A Messenger\u2019s Tribute to Art Blakey featuring Carl Allen",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14381/?date=2027-02-12",
+"src": "smoke"
 },
 {
 "id": "sec618836bd",
@@ -9613,6 +9443,16 @@
 "src": "smalls"
 },
 {
+"id": "sdf47bbb785",
+"date": "2027-02-13",
+"time": "18:00",
+"title": "A Messenger\u2019s Tribute to Art Blakey featuring Carl Allen",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14381/?date=2027-02-13",
+"src": "smoke"
+},
+{
 "id": "s7fa5261793",
 "date": "2027-02-13",
 "time": "19:00",
@@ -9761,6 +9601,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35023-rodney-jones-quartet/",
 "src": "smalls"
+},
+{
+"id": "sa49727ac6e",
+"date": "2027-02-14",
+"time": "18:00",
+"title": "A Messenger\u2019s Tribute to Art Blakey featuring Carl Allen",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14381/?date=2027-02-14",
+"src": "smoke"
 },
 {
 "id": "saf5bb63013",
@@ -9973,6 +9823,16 @@
 "src": "smalls"
 },
 {
+"id": "s95cc079c7a",
+"date": "2027-02-17",
+"time": "18:00",
+"title": "Steve Wilson \"Enduring Sonance\" Quintet featuring Renee Rosnes",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14382/?date=2027-02-17",
+"src": "smoke"
+},
+{
 "id": "s8ffc51d47d",
 "date": "2027-02-17",
 "time": "19:00",
@@ -10071,6 +9931,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35028-itai-kriss-quartet/",
 "src": "smalls"
+},
+{
+"id": "s7b60f2dec6",
+"date": "2027-02-18",
+"time": "18:00",
+"title": "Steve Wilson \"Enduring Sonance\" Quintet featuring Renee Rosnes",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14382/?date=2027-02-18",
+"src": "smoke"
 },
 {
 "id": "s6b8f9b95b0",
@@ -10181,6 +10051,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35116-david-schumacher-quartet/",
 "src": "smalls"
+},
+{
+"id": "sdfcabb67d4",
+"date": "2027-02-19",
+"time": "18:00",
+"title": "Steve Wilson \"Enduring Sonance\" Quintet featuring Renee Rosnes",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14382/?date=2027-02-19",
+"src": "smoke"
 },
 {
 "id": "s12a91c7dfb",
@@ -10301,6 +10181,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35117-david-schumacher-quartet/",
 "src": "smalls"
+},
+{
+"id": "s370cdc56a6",
+"date": "2027-02-20",
+"time": "18:00",
+"title": "Steve Wilson \"Enduring Sonance\" Quintet featuring Renee Rosnes",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14382/?date=2027-02-20",
+"src": "smoke"
 },
 {
 "id": "sc01cb7ca4c",
@@ -10461,6 +10351,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35118-ilhan-saferali-quintet/",
 "src": "smalls"
+},
+{
+"id": "s30262adebc",
+"date": "2027-02-21",
+"time": "18:00",
+"title": "Steve Wilson \"Enduring Sonance\" Quintet featuring Renee Rosnes",
+"venue": "Smoke Jazz Club",
+"cat": "jazz",
+"url": "https://tickets.smokejazz.com/shows/14382/?date=2027-02-21",
+"src": "smoke"
 },
 {
 "id": "sa87c0c7d8f",
@@ -11033,16 +10933,6 @@
 "src": "mezzrow"
 },
 {
-"id": "se56b019e8d",
-"date": "2027-02-27",
-"time": "18:00",
-"title": "Orrin Evans Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35033-orrin-evans-quartet/",
-"src": "smalls"
-},
-{
 "id": "sfcc4f59029",
 "date": "2027-02-27",
 "time": "18:00",
@@ -11050,6 +10940,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35235-jon-thomas-quartet/",
+"src": "smalls"
+},
+{
+"id": "se56b019e8d",
+"date": "2027-02-27",
+"time": "18:00",
+"title": "Orrin Evans Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35033-orrin-evans-quartet/",
 "src": "smalls"
 },
 {
@@ -11513,16 +11413,6 @@
 "src": "birdland"
 },
 {
-"id": "s4a5e6c9b88",
-"date": "2027-03-05",
-"time": "19:00",
-"title": "Michele Rosewoman and Quintessence",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22231/22232",
-"src": "dizzys"
-},
-{
 "id": "s5c78c7bf19",
 "date": "2027-03-05",
 "time": "19:00",
@@ -11530,6 +11420,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20722/20723",
+"src": "dizzys"
+},
+{
+"id": "s4a5e6c9b88",
+"date": "2027-03-05",
+"time": "19:00",
+"title": "Michele Rosewoman and Quintessence",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22231/22232",
 "src": "dizzys"
 },
 {
@@ -12711,6 +12611,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/03/20/music-fest-rising-talents-festival-1200pm",
 "src": "carnegie"
+},
+{
+"id": "s801069483a",
+"date": "2027-03-20",
+"time": "14:00",
+"title": "The Years",
+"venue": "St. Ann's Warehouse",
+"cat": "talks",
+"url": "https://stannswarehouse.org/show/the-years-2/",
+"src": "stanns"
 },
 {
 "id": "sc480d495d7",
