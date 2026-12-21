@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-20T14:58:44+00:00",
+  "generated": "2026-12-21T18:28:29+00:00",
   "healthy": 22,
   "total": 27,
   "venues": [
@@ -8,46 +8,46 @@
       "name": "New York City Ballet",
       "cat": "dance",
       "strategy": "custom",
-      "count": 89,
+      "count": 88,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "nyphil",
       "name": "New York Philharmonic",
       "cat": "classical",
       "strategy": "custom",
-      "count": 118,
+      "count": 116,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "carnegie",
       "name": "Carnegie Hall",
       "cat": "classical",
       "strategy": "custom",
-      "count": 470,
+      "count": 466,
       "error": null,
-      "note": "470 kept 2026-12-20..2027-10-10; captured 1 query(ies), saved | 1000/page ok, 1 page(s); 8 JSON payloads: GET https://ekr.zdassets.com/compose/c75361b5-631d-4288-92e3-d9b7917747ea -> dict['products'] | POST https://www.carnegiehall.org/api/sitecore/cartData/tours -> dict['data', 'success']",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "466 kept 2026-12-21..2027-10-10; captured 1 query(ies), saved | 1000/page ok, 1 page(s); 8 JSON payloads: GET https://ekr.zdassets.com/compose/c75361b5-631d-4288-92e3-d9b7917747ea -> dict['products'] | POST https://www.carnegiehall.org/api/sitecore/cartData/tours -> dict['data', 'success']",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "emanuel",
       "name": "Temple Emanu-El \u2014 Streicker",
       "cat": "classical",
       "strategy": "custom",
-      "count": 23,
+      "count": 18,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "stanns",
       "name": "St. Ann's Warehouse",
       "cat": "talks",
       "strategy": "ics",
-      "count": 30,
+      "count": 29,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "japansociety",
@@ -56,7 +56,7 @@
       "strategy": "custom",
       "count": 47,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "nyas",
@@ -65,7 +65,7 @@
       "strategy": "custom",
       "count": 19,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "simons",
@@ -90,7 +90,7 @@
       "strategy": "custom",
       "count": 6,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "cooperhewitt",
@@ -99,7 +99,7 @@
       "strategy": "custom",
       "count": 11,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "rubin",
@@ -116,87 +116,87 @@
       "strategy": "jsonld",
       "count": 19,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "vanguard",
       "name": "Village Vanguard",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 37,
+      "count": 35,
       "error": null,
-      "note": "37 acts 2026-12-19..2027-01-31 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:72rows | paged to 72 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/village_vanguard/events?venues=villag -> rsc[189111] | GET https://www.nycjazz.guide/venues?_rsc=4tf4g -> rsc[55957] | GET https://www.nycjazz.guide/?_rsc=4tf4g -> rsc[188227] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "35 acts 2026-12-21..2027-01-31 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:70rows | paged to 70 rows; rsc payloads:7; captured: 14 JSON payloads: GET https://www.nycjazz.guide/venues?_rsc=4tf4g -> rsc[55956] | GET https://www.nycjazz.guide/?_rsc=4tf4g -> rsc[190489] | GET https://www.nycjazz.guide/venues/village_vanguard/events?venues=villag -> rsc[189263] | GET https://www.nycjazz.guide/venues/village_vanguard?_rsc=4tf4g -> rsc[33770]",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "bluenote",
       "name": "Blue Note",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 138,
+      "count": 136,
       "error": null,
-      "note": "138 acts 2026-12-20..2027-06-27 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:248rows | paged to 248 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/blue_note/events?venues=blue_note&_rs -> rsc[185351] | GET https://www.nycjazz.guide/?_rsc=qxqgp -> rsc[188227] | GET https://www.nycjazz.guide/venues?_rsc=qxqgp -> rsc[55957] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "136 acts 2026-12-21..2027-06-27 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:245rows | paged to 245 rows; rsc payloads:7; captured: 14 JSON payloads: GET https://www.nycjazz.guide/?_rsc=qxqgp -> rsc[190489] | GET https://www.nycjazz.guide/venues?_rsc=qxqgp -> rsc[55956] | GET https://www.nycjazz.guide/venues/blue_note/events?venues=blue_note&_rs -> rsc[186987] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "smalls",
       "name": "Smalls",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 199,
+      "count": 193,
       "error": null,
-      "note": "199 acts 2026-12-19..2027-03-02 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:332rows | paged to 332 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/smalls/events?venues=smalls&_rsc=1dwx -> rsc[184055] | GET https://www.nycjazz.guide/venues?_rsc=5y7ap -> rsc[55957] | GET https://www.nycjazz.guide/?_rsc=5y7ap -> rsc[188227] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "193 acts 2026-12-21..2027-03-02 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:326rows | paged to 326 rows; rsc payloads:7; captured: 14 JSON payloads: GET https://www.nycjazz.guide/venues?_rsc=5y7ap -> rsc[55956] | GET https://www.nycjazz.guide/?_rsc=5y7ap -> rsc[190489] | GET https://www.nycjazz.guide/venues/smalls/events?venues=smalls&_rsc=1dwx -> rsc[184449] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "mezzrow",
       "name": "Mezzrow",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 130,
+      "count": 126,
       "error": null,
-      "note": "130 acts 2026-12-19..2027-03-03 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:227rows | paged to 227 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues?_rsc=syx7s -> rsc[55957] | GET https://www.nycjazz.guide/?_rsc=syx7s -> rsc[188227] | GET https://www.nycjazz.guide/venues/mezzrow?_rsc=syx7s -> rsc[33171] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "126 acts 2026-12-21..2027-03-03 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:223rows | paged to 223 rows; rsc payloads:7; captured: 14 JSON payloads: GET https://www.nycjazz.guide/venues?_rsc=syx7s -> rsc[55956] | GET https://www.nycjazz.guide/?_rsc=syx7s -> rsc[190489] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType | GET https://www.nycjazz.guide/venues/mezzrow/events?venues=mezzrow&_rsc=vp -> rsc[184386]",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "dizzys",
       "name": "Dizzy's Club",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 145,
+      "count": 144,
       "error": null,
-      "note": "145 acts 2026-12-20..2027-06-19 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:244rows | paged to 244 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/dizzys_club_lincoln_center/events?ven -> rsc[189759] | GET https://www.nycjazz.guide/?_rsc=1emrt -> rsc[188227] | GET https://www.nycjazz.guide/venues?_rsc=1emrt -> rsc[55957] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "144 acts 2026-12-21..2027-06-19 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:240rows | paged to 240 rows; rsc payloads:7; captured: 14 JSON payloads: GET https://www.nycjazz.guide/?_rsc=1emrt -> rsc[190489] | GET https://www.nycjazz.guide/venues?_rsc=1emrt -> rsc[55956] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType | GET https://www.nycjazz.guide/venues/dizzys_club_lincoln_center/events?ven -> rsc[190444]",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "smoke",
       "name": "Smoke Jazz Club",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 49,
+      "count": 48,
       "error": null,
-      "note": "49 acts 2026-12-20..2027-02-21 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:121rows | paged to 121 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/smoke_jazz_club?_rsc=14cjg -> rsc[34360] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType | GET https://www.nycjazz.guide/venues/smoke_jazz_club/events?venues=smoke_j -> rsc[185008] | GET https://www.nycjazz.guide/venues?_rsc=14cjg -> rsc[55957]",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "48 acts 2026-12-22..2027-02-21 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:119rows | paged to 119 rows; rsc payloads:7; captured: 14 JSON payloads: GET https://www.nycjazz.guide/venues?_rsc=14cjg -> rsc[55956] | GET https://www.nycjazz.guide/?_rsc=14cjg -> rsc[190489] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType | GET https://www.nycjazz.guide/venues/smoke_jazz_club/events?venues=smoke_j -> rsc[185578]",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "birdland",
       "name": "Birdland",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 211,
+      "count": 218,
       "error": null,
-      "note": "211 acts 2026-12-19..2027-06-28 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:339rows | paged to 339 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/birdland/events?venues=birdland&_rsc= -> rsc[188606] | GET https://www.nycjazz.guide/?_rsc=1q3nx -> rsc[188227] | GET https://www.nycjazz.guide/venues?_rsc=1q3nx -> rsc[55957] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "218 acts 2026-12-21..2027-06-28 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:350rows | paged to 350 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/birdland/events?venues=birdland&_rsc= -> rsc[187940] | GET https://www.nycjazz.guide/?_rsc=1q3nx -> rsc[190489] | GET https://www.nycjazz.guide/venues?_rsc=1q3nx -> rsc[55956] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "zincbar",
       "name": "Zinc Bar",
       "cat": "jazz",
       "strategy": "custom",
-      "count": 37,
+      "count": 36,
       "error": null,
-      "note": "37 acts 2026-12-20..2027-01-31 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:66rows | paged to 66 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/zinc_bar/events?venues=zinc_bar&_rsc= -> rsc[185923] | GET https://www.nycjazz.guide/venues?_rsc=1prsu -> rsc[55957] | GET https://www.nycjazz.guide/api/auth/get-session -> NoneType | GET https://www.nycjazz.guide/?_rsc=1prsu -> rsc[188227]",
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "note": "36 acts 2026-12-21..2027-01-31 via api; /api/events?venues=*&limit=500:200:dict['events', 'hasMore', 'matchedCount']:64rows | paged to 64 rows; rsc payloads:7; captured: 12 JSON payloads: GET https://www.nycjazz.guide/venues/zinc_bar/events?venues=zinc_bar&_rsc= -> rsc[186098] | GET https://www.nycjazz.guide/venues?_rsc=1prsu -> rsc[55956] | GET https://www.nycjazz.guide/?_rsc=1prsu -> rsc[190489] | GET https://www.nycjazz.guide/venues/zinc_bar/events?venues=zinc_bar&_rsc= -> rsc[186098]",
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "mvhm",
@@ -205,7 +205,7 @@
       "strategy": "ics",
       "count": 4,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "bartowpell",
@@ -230,25 +230,25 @@
       "strategy": "ics",
       "count": 1,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "greenwood",
       "name": "Green-Wood Cemetery",
       "cat": "access",
       "strategy": "ics",
-      "count": 17,
+      "count": 14,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     },
     {
       "id": "nycpermits",
       "name": "NYC Permitted Events",
       "cat": "streets",
       "strategy": "custom",
-      "count": 70,
+      "count": 61,
       "error": null,
-      "last_ok": "2026-12-20T14:58:44+00:00"
+      "last_ok": "2026-12-21T18:28:29+00:00"
     }
   ]
 }
