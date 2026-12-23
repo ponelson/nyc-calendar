@@ -1,127 +1,7 @@
 {
-"generated": "2026-12-22T16:20:14+00:00",
-"count": 1824,
+"generated": "2026-12-23T16:07:44+00:00",
+"count": 1806,
 "events": [
-{
-"id": "s4f3d4b78f3",
-"date": "2026-12-21",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s52a265deb0",
-"date": "2026-12-21",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s4c32f419c3",
-"date": "2026-12-21",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s846d364ab9",
-"date": "2026-12-21",
-"time": "19:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "se0a50f609c",
-"date": "2026-12-21",
-"time": "21:00",
-"title": "Matt Wilson\u00e2\u20ac\u2122s Christmas Tree-O",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21954/21956",
-"src": "dizzys"
-},
-{
-"id": "s668244208c",
-"date": "2026-12-21",
-"time": "21:00",
-"title": "Jesse Green Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34490-jesse-green-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s1c55595de7",
-"date": "2026-12-21",
-"time": "21:00",
-"title": "Mike Ledonne Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34623-mike-ledonne-quartet/",
-"src": "smalls"
-},
-{
-"id": "s95c72165b3",
-"date": "2026-12-21",
-"time": "21:30",
-"title": "Vince Giordano and the Nighthawks",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006633",
-"src": "birdland"
-},
-{
-"id": "sd3b46fe5c3",
-"date": "2026-12-21",
-"time": "21:30",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237964",
-"src": "bluenote"
-},
-{
-"id": "sb69f1a7c40",
-"date": "2026-12-21",
-"time": "22:00",
-"title": "Vanguard Jazz Orchestra",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/monday-1000-pm---vanguard-jazz-orchestra-259",
-"src": "vanguard"
-},
-{
-"id": "sf08c2bab58",
-"date": "2026-12-21",
-"time": "22:30",
-"title": "A Swinging Birdland Christmas",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/a-swinging-birdland-christmas-birdland-jazz-club-tickets/15005883",
-"src": "birdland"
-},
-{
-"id": "s127fb17a9d",
-"date": "2026-12-21",
-"time": "23:30",
-"title": "VINYL AFTER HOURS",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34474-vinyl-after-hours/",
-"src": "mezzrow"
-},
 {
 "id": "s0b26463ec0",
 "date": "2026-12-22",
@@ -143,16 +23,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s5b5370aee2",
-"date": "2026-12-22",
-"time": "10:00",
-"title": "Toddler Takeover at the Green-House",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/toddler-takeover-at-the-green-house-3/2026-12-22/",
-"src": "greenwood"
-},
-{
 "id": "s3550545dd0",
 "date": "2026-12-22",
 "time": "11:00",
@@ -161,76 +31,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "s38e50f2940",
-"date": "2026-12-22",
-"time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030273",
-"src": "bluenote"
-},
-{
-"id": "s252f3b259c",
-"date": "2026-12-22",
-"time": "17:30",
-"title": "Christmas with Champian Fulton",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005953",
-"src": "birdland"
-},
-{
-"id": "sca38aa9d91",
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Harvey Diamond w. Cameron Brown",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34584-harvey-diamond-w-cameron-brown/",
-"src": "mezzrow"
-},
-{
-"id": "sc61136b8af",
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Amanda Monaco Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34641-amanda-monaco-quartet/",
-"src": "smalls"
-},
-{
-"id": "s57ab13bbbd",
-"date": "2026-12-22",
-"time": "18:00",
-"title": "Countdown 2027 Coltrane Festival III: \u201cThe John Coltrane and Johnny Hartman Songbook\u201d with special guest Nicholas Bearde",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13839/?date=2026-12-22",
-"src": "smoke"
-},
-{
-"id": "sf3ee5897ee",
-"date": "2026-12-22",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237944",
-"src": "bluenote"
-},
-{
-"id": "s360541c6a4",
-"date": "2026-12-22",
-"time": "19:00",
-"title": "Matt Wilson\u2019s Christmas Tree-O",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21954/21957",
-"src": "dizzys"
 },
 {
 "id": "sc60b4957fe",
@@ -243,24 +43,14 @@
 "src": "nycballet"
 },
 {
-"id": "s43c6c6d4b0",
+"id": "s7cd95afa62",
 "date": "2026-12-22",
-"time": "19:00",
-"title": "Johnny O\u2019Neal Trio",
-"venue": "Zinc Bar",
+"time": "21:00",
+"title": "Matt Wilson\u00e2\u20ac\u2122s Christmas Tree-O",
+"venue": "Dizzy's Club",
 "cat": "jazz",
-"url": "https://www.zincbar.com/event/johnny-oneal-trio-8/",
-"src": "zincbar"
-},
-{
-"id": "s59b92aa9f2",
-"date": "2026-12-22",
-"time": "20:00",
-"title": "Kenny Barron Quartet",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/tuesday-800-pm---kenny-barron-quartet",
-"src": "vanguard"
+"url": "https://ticketing.jazz.org/21954/21958",
+"src": "dizzys"
 },
 {
 "id": "sfa17601a05",
@@ -283,24 +73,44 @@
 "src": "smalls"
 },
 {
-"id": "sb8dd7b4774",
+"id": "s6fd5a85848",
 "date": "2026-12-22",
-"time": "23:30",
-"title": "VINYL AFTER HOURS",
-"venue": "Mezzrow",
+"time": "21:30",
+"title": "Vince Giordano and the Nighthawks",
+"venue": "Birdland",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34475-vinyl-after-hours/",
-"src": "mezzrow"
+"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006613",
+"src": "birdland"
 },
 {
-"id": "s82ea7acd74",
+"id": "sf3ee5897ee",
 "date": "2026-12-22",
-"time": "23:55",
-"title": "Jam Session Hosted By Jason Clotter",
-"venue": "Smalls",
+"time": "21:30",
+"title": "Chris Botti",
+"venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34524-jam-session-hosted-by-jason-clotter/",
-"src": "smalls"
+"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237954",
+"src": "bluenote"
+},
+{
+"id": "s59b92aa9f2",
+"date": "2026-12-22",
+"time": "22:00",
+"title": "Kenny Barron Quartet",
+"venue": "Village Vanguard",
+"cat": "jazz",
+"url": "https://squadup.com/events/tuesday-1000-pm---kenny-barron-quartet",
+"src": "vanguard"
+},
+{
+"id": "s252f3b259c",
+"date": "2026-12-22",
+"time": "22:30",
+"title": "Christmas with Champian Fulton",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005893",
+"src": "birdland"
 },
 {
 "id": "sbb2e51e42b",
@@ -321,16 +131,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "sfeded26b77",
-"date": "2026-12-23",
-"time": "07:15",
-"title": "Birding in Peace",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/birding-in-peace-37/",
-"src": "greenwood"
 },
 {
 "id": "saf28c62323",
@@ -661,6 +461,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34528-x-mas-eve-jam-hosted-by-ben-barnett/",
 "src": "smalls"
+},
+{
+"id": "s37636944dc",
+"date": "2026-12-25",
+"time": "00:01",
+"title": "SAKS ROPE AND STANCHIONS (Street Event) \u00b7 5 AVENUE between EAST 49 STREET and EAST 50 STREET \u2014 Partial Sidewalk Closure ",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
 },
 {
 "id": "sfe9bf2b100",
@@ -1207,6 +1017,16 @@
 "date": "2026-12-28",
 "time": "07:30",
 "title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
+"id": "s28282b469e",
+"date": "2026-12-28",
+"time": "08:45",
+"title": "Witness for Life (Religious Event) \u00b7 WEST 37 STREET between SEVENTH AVENUE and BROADWAY, AVENU \u2014 Partial Sidewalk Closur",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2793,13 +2613,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s17adeed285",
+"id": "s74ebebdebd",
 "date": "2027-01-06",
 "time": "21:00",
-"title": "Chet Doxas Sextet",
+"title": "Chet Doxas Sextet - The Music of Duke Ellington",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34743-chet-doxas-sextet/",
+"url": "https://www.smallslive.com/events/34743-chet-doxas-sextet-the-music-of-duke-ellington/",
 "src": "smalls"
 },
 {
@@ -4113,16 +3933,6 @@
 "src": "dizzys"
 },
 {
-"id": "s2310091ad5",
-"date": "2027-01-14",
-"time": "20:00",
-"title": "Nappy Roots",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/nappy-roots-blue-note-jazz-club-tickets/15069033",
-"src": "bluenote"
-},
-{
 "id": "s2353f46aac",
 "date": "2027-01-14",
 "time": "20:00",
@@ -4130,6 +3940,16 @@
 "venue": "Blue Note",
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/savion-glover-blue-note-jazz-club-tickets/15113043",
+"src": "bluenote"
+},
+{
+"id": "s2310091ad5",
+"date": "2027-01-14",
+"time": "20:00",
+"title": "Nappy Roots",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/nappy-roots-blue-note-jazz-club-tickets/15069033",
 "src": "bluenote"
 },
 {
@@ -5983,13 +5803,13 @@
 "src": "carnegie"
 },
 {
-"id": "scc43adabee",
+"id": "sa0f3632173",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "Harlem Gospel Choir",
+"title": "The World Famous Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
+"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
 "src": "bluenote"
 },
 {
@@ -6073,16 +5893,6 @@
 "src": "mezzrow"
 },
 {
-"id": "sf2adc7bd59",
-"date": "2027-01-24",
-"time": "18:00",
-"title": "John Sneider Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35267-john-sneider-quintet/",
-"src": "smalls"
-},
-{
 "id": "s412615c599",
 "date": "2027-01-24",
 "time": "18:00",
@@ -6090,6 +5900,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
+"src": "smalls"
+},
+{
+"id": "sf2adc7bd59",
+"date": "2027-01-24",
+"time": "18:00",
+"title": "John Sneider Quintet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35267-john-sneider-quintet/",
 "src": "smalls"
 },
 {
@@ -6333,16 +6153,6 @@
 "src": "mezzrow"
 },
 {
-"id": "s0b908b2bb1",
-"date": "2027-01-25",
-"time": "23:55",
-"title": "Jam Session Hosted By Mike Boone",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35217-jam-session-hosted-by-mike-boone/",
-"src": "smalls"
-},
-{
 "id": "s2b68dd2098",
 "date": "2027-01-25",
 "time": "23:55",
@@ -6350,6 +6160,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35171-jam-session-hosted-by-adam-ray-quartet/",
+"src": "smalls"
+},
+{
+"id": "s0b908b2bb1",
+"date": "2027-01-25",
+"time": "23:55",
+"title": "Jam Session Hosted By Mike Boone",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35217-jam-session-hosted-by-mike-boone/",
 "src": "smalls"
 },
 {
@@ -10303,16 +10123,6 @@
 "src": "mezzrow"
 },
 {
-"id": "scd23c7391f",
-"date": "2027-02-26",
-"time": "18:00",
-"title": "Orrin Evans Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35032-orrin-evans-quartet/",
-"src": "smalls"
-},
-{
 "id": "s17b97b7015",
 "date": "2027-02-26",
 "time": "18:00",
@@ -10320,6 +10130,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35234-jon-thomas-quartet/",
+"src": "smalls"
+},
+{
+"id": "scd23c7391f",
+"date": "2027-02-26",
+"time": "18:00",
+"title": "Orrin Evans Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35032-orrin-evans-quartet/",
 "src": "smalls"
 },
 {
@@ -12943,16 +12763,6 @@
 "src": "carnegie"
 },
 {
-"id": "sfa49f08368",
-"date": "2027-04-02",
-"time": "19:00",
-"title": "Duduka Da Fonseca, Maucha Adnet & Helio Alves: Jobim & Getz 100 Years",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22327/22336",
-"src": "dizzys"
-},
-{
 "id": "s9df65c7e38",
 "date": "2027-04-02",
 "time": "19:00",
@@ -12960,6 +12770,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20738/20739",
+"src": "dizzys"
+},
+{
+"id": "sfa49f08368",
+"date": "2027-04-02",
+"time": "19:00",
+"title": "Duduka Da Fonseca, Maucha Adnet & Helio Alves: Jobim & Getz 100 Years",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22327/22336",
 "src": "dizzys"
 },
 {
