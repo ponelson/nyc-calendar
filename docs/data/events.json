@@ -1,127 +1,7 @@
 {
-"generated": "2026-12-23T16:07:44+00:00",
-"count": 1806,
+"generated": "2026-12-24T16:00:32+00:00",
+"count": 1796,
 "events": [
-{
-"id": "s0b26463ec0",
-"date": "2026-12-22",
-"time": "00:01",
-"title": "NYE x America 250 Activation (Plaza Partner Event) \u00b7 Times Square: 42/43 Broadway Pedestrian Plaza (Times Sq) BRO \u2014 Pede",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s6d15bc6df9",
-"date": "2026-12-22",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s3550545dd0",
-"date": "2026-12-22",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sc60b4957fe",
-"date": "2026-12-22",
-"time": "19:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
-{
-"id": "s7cd95afa62",
-"date": "2026-12-22",
-"time": "21:00",
-"title": "Matt Wilson\u00e2\u20ac\u2122s Christmas Tree-O",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21954/21958",
-"src": "dizzys"
-},
-{
-"id": "sfa17601a05",
-"date": "2026-12-22",
-"time": "21:00",
-"title": "Zack Shubert Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34585-zack-shubert-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s433d9b38f6",
-"date": "2026-12-22",
-"time": "21:00",
-"title": "Matt Garcia Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34639-matt-garcia-quartet/",
-"src": "smalls"
-},
-{
-"id": "s6fd5a85848",
-"date": "2026-12-22",
-"time": "21:30",
-"title": "Vince Giordano and the Nighthawks",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/vince-giordano-and-the-nighthawks-birdland-theater-tickets/15006613",
-"src": "birdland"
-},
-{
-"id": "sf3ee5897ee",
-"date": "2026-12-22",
-"time": "21:30",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237954",
-"src": "bluenote"
-},
-{
-"id": "s59b92aa9f2",
-"date": "2026-12-22",
-"time": "22:00",
-"title": "Kenny Barron Quartet",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/tuesday-1000-pm---kenny-barron-quartet",
-"src": "vanguard"
-},
-{
-"id": "s252f3b259c",
-"date": "2026-12-22",
-"time": "22:30",
-"title": "Christmas with Champian Fulton",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005893",
-"src": "birdland"
-},
-{
-"id": "sbb2e51e42b",
-"date": "2026-12-22",
-"time": "",
-"title": "Beginner Mah-Jongg Class \u2014 final day",
-"venue": "Temple Emanu-El \u2014 Streicker",
-"cat": "classical",
-"url": "https://emanuelnyc.org/calendar/beginner-mah-jongg-class/",
-"src": "emanuel"
-},
 {
 "id": "sbbc77b64a2",
 "date": "2026-12-23",
@@ -153,76 +33,6 @@
 "src": "nycpermits"
 },
 {
-"id": "sdb43fc1926",
-"date": "2026-12-23",
-"time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030323",
-"src": "bluenote"
-},
-{
-"id": "s3f9a8e6a90",
-"date": "2026-12-23",
-"time": "17:30",
-"title": "Christmas with Champian Fulton",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15005993",
-"src": "birdland"
-},
-{
-"id": "sd5eed6cc47",
-"date": "2026-12-23",
-"time": "18:00",
-"title": "JinJoo Yoo Quartet",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34586-jinjoo-yoo-quartet/",
-"src": "mezzrow"
-},
-{
-"id": "sf4315fd564",
-"date": "2026-12-23",
-"time": "18:00",
-"title": "Pete Zimmer Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34624-pete-zimmer-quartet/",
-"src": "smalls"
-},
-{
-"id": "sbf3a62f40a",
-"date": "2026-12-23",
-"time": "18:00",
-"title": "Countdown 2027 Coltrane Festival IV: Jeremy Pelt with the Countdown Festival Quartet featuring Vincent Herring & Eric Sc",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13820/?date=2026-12-23",
-"src": "smoke"
-},
-{
-"id": "s78a5f5b694",
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237714",
-"src": "bluenote"
-},
-{
-"id": "s4e05db982b",
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Marcus Printup's Holiday Pajama Party",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22131/22132",
-"src": "dizzys"
-},
-{
 "id": "s28de01e79d",
 "date": "2026-12-23",
 "time": "19:00",
@@ -231,86 +41,6 @@
 "cat": "dance",
 "url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
 "src": "nycballet"
-},
-{
-"id": "sa539921a00",
-"date": "2026-12-23",
-"time": "19:00",
-"title": "Seoyeon Im Quartet",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/seoyeon-im-quartet-2/",
-"src": "zincbar"
-},
-{
-"id": "s705e7331af",
-"date": "2026-12-23",
-"time": "19:30",
-"title": "The Masterwork Chorus with Orchestra",
-"venue": "Carnegie Hall \u00b7 Stern Auditorium",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/23/the-masterwork-chorus-with-orchestra-0730pm",
-"src": "carnegie"
-},
-{
-"id": "sbee560a8c9",
-"date": "2026-12-23",
-"time": "20:00",
-"title": "Kenny Barron Quartet",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/wednesday-800-pm---kenny-barron-quartet",
-"src": "vanguard"
-},
-{
-"id": "s67f36d1a69",
-"date": "2026-12-23",
-"time": "21:00",
-"title": "Quintin Harris Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34587-quintin-harris-trio/",
-"src": "mezzrow"
-},
-{
-"id": "s32f20fc1d1",
-"date": "2026-12-23",
-"time": "21:00",
-"title": "Eduardo Belo Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34640-eduardo-belo-quintet/",
-"src": "smalls"
-},
-{
-"id": "saa5b3cafb2",
-"date": "2026-12-23",
-"time": "22:00",
-"title": "Bryan Eng Trio",
-"venue": "Zinc Bar",
-"cat": "jazz",
-"url": "https://www.zincbar.com/event/bryan-eng-trio-4/",
-"src": "zincbar"
-},
-{
-"id": "sf90512422a",
-"date": "2026-12-23",
-"time": "23:30",
-"title": "VINYL AFTER HOURS",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34476-vinyl-after-hours/",
-"src": "mezzrow"
-},
-{
-"id": "s0e96b34700",
-"date": "2026-12-23",
-"time": "23:55",
-"title": "Jam Session Hosted By Carlos Abadie",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34516-jam-session-hosted-by-carlos-abadie/",
-"src": "smalls"
 },
 {
 "id": "sb3fc185d9a",
@@ -393,6 +123,16 @@
 "src": "smoke"
 },
 {
+"id": "scec6745747",
+"date": "2026-12-24",
+"time": "19:00",
+"title": "Emma Smith Quartet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/emma-smith-quartet-birdland-theater-tickets/15006913",
+"src": "birdland"
+},
+{
 "id": "s4460b4f4a7",
 "date": "2026-12-24",
 "time": "19:00",
@@ -411,6 +151,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2026/12/24/new-york-string-orchestra-0700pm",
 "src": "carnegie"
+},
+{
+"id": "sb6d5aad852",
+"date": "2026-12-24",
+"time": "19:00",
+"title": "Marcus Printup\u00e2\u20ac\u2122s Ugly Holiday Sweater Party",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/21959/21962",
+"src": "dizzys"
 },
 {
 "id": "sb4b4fc7255",
@@ -2523,6 +2273,16 @@
 "src": "nycpermits"
 },
 {
+"id": "s087fedad07",
+"date": "2027-01-06",
+"time": "11:00",
+"title": "49th Annual Three Kings Day Parade \u00b7 EAST 106 STREET between PARK AVENUE and 5 AVENUE, EAST 10 \u2014 Full Street Closure clo",
+"venue": "NYC Permitted Events",
+"cat": "streets",
+"url": "https://www.nyc.gov/site/cecm/index.page",
+"src": "nycpermits"
+},
+{
 "id": "s8bc7926f2b",
 "date": "2027-01-06",
 "time": "11:00",
@@ -2613,13 +2373,13 @@
 "src": "mezzrow"
 },
 {
-"id": "s74ebebdebd",
+"id": "s17adeed285",
 "date": "2027-01-06",
 "time": "21:00",
-"title": "Chet Doxas Sextet - The Music of Duke Ellington",
+"title": "Chet Doxas Sextet",
 "venue": "Smalls",
 "cat": "jazz",
-"url": "https://www.smallslive.com/events/34743-chet-doxas-sextet-the-music-of-duke-ellington/",
+"url": "https://www.smallslive.com/events/34743-chet-doxas-sextet/",
 "src": "smalls"
 },
 {
@@ -2653,10 +2413,10 @@
 "src": "nycpermits"
 },
 {
-"id": "s601a167119",
+"id": "saf6d9e70f5",
 "date": "2027-01-07",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -3583,16 +3343,6 @@
 "src": "vanguard"
 },
 {
-"id": "s5fe02b44b0",
-"date": "2027-01-12",
-"time": "21:00",
-"title": "Jason Yeager Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34835-jason-yeager-trio/",
-"src": "mezzrow"
-},
-{
 "id": "s9f8b9b90ec",
 "date": "2027-01-12",
 "time": "21:00",
@@ -3600,6 +3350,16 @@
 "venue": "Mezzrow",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35266-richie-vitale-trio/",
+"src": "mezzrow"
+},
+{
+"id": "s5fe02b44b0",
+"date": "2027-01-12",
+"time": "21:00",
+"title": "Jason Yeager Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34835-jason-yeager-trio/",
 "src": "mezzrow"
 },
 {
@@ -3933,16 +3693,6 @@
 "src": "dizzys"
 },
 {
-"id": "s2353f46aac",
-"date": "2027-01-14",
-"time": "20:00",
-"title": "Savion Glover",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/savion-glover-blue-note-jazz-club-tickets/15113043",
-"src": "bluenote"
-},
-{
 "id": "s2310091ad5",
 "date": "2027-01-14",
 "time": "20:00",
@@ -3950,6 +3700,16 @@
 "venue": "Blue Note",
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/nappy-roots-blue-note-jazz-club-tickets/15069033",
+"src": "bluenote"
+},
+{
+"id": "s2353f46aac",
+"date": "2027-01-14",
+"time": "20:00",
+"title": "Savion Glover",
+"venue": "Blue Note",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/savion-glover-blue-note-jazz-club-tickets/15113043",
 "src": "bluenote"
 },
 {
@@ -4533,16 +4293,6 @@
 "src": "birdland"
 },
 {
-"id": "s19f418f997",
-"date": "2027-01-17",
-"time": "18:00",
-"title": "Tamuz Nissim Quartet",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34879-tamuz-nissim-quartet/",
-"src": "mezzrow"
-},
-{
 "id": "s5d6a06fb68",
 "date": "2027-01-17",
 "time": "18:00",
@@ -4550,6 +4300,16 @@
 "venue": "Mezzrow",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34954-camille-thurman-jean-michel-pilc-duo/",
+"src": "mezzrow"
+},
+{
+"id": "s19f418f997",
+"date": "2027-01-17",
+"time": "18:00",
+"title": "Tamuz Nissim Quartet",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34879-tamuz-nissim-quartet/",
 "src": "mezzrow"
 },
 {
@@ -5803,13 +5563,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -5893,16 +5653,6 @@
 "src": "mezzrow"
 },
 {
-"id": "s412615c599",
-"date": "2027-01-24",
-"time": "18:00",
-"title": "Bernd Reiter Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
-"src": "smalls"
-},
-{
 "id": "sf2adc7bd59",
 "date": "2027-01-24",
 "time": "18:00",
@@ -5910,6 +5660,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35267-john-sneider-quintet/",
+"src": "smalls"
+},
+{
+"id": "s412615c599",
+"date": "2027-01-24",
+"time": "18:00",
+"title": "Bernd Reiter Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
 "src": "smalls"
 },
 {
@@ -10123,16 +9883,6 @@
 "src": "mezzrow"
 },
 {
-"id": "s17b97b7015",
-"date": "2027-02-26",
-"time": "18:00",
-"title": "Jon Thomas Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35234-jon-thomas-quartet/",
-"src": "smalls"
-},
-{
 "id": "scd23c7391f",
 "date": "2027-02-26",
 "time": "18:00",
@@ -10140,6 +9890,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35032-orrin-evans-quartet/",
+"src": "smalls"
+},
+{
+"id": "s17b97b7015",
+"date": "2027-02-26",
+"time": "18:00",
+"title": "Jon Thomas Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35234-jon-thomas-quartet/",
 "src": "smalls"
 },
 {
@@ -10763,16 +10523,6 @@
 "src": "birdland"
 },
 {
-"id": "s5c78c7bf19",
-"date": "2027-03-05",
-"time": "19:00",
-"title": "The Art of the Song: Kate Kortum and Ekep Nkwelle",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/20722/20723",
-"src": "dizzys"
-},
-{
 "id": "s4a5e6c9b88",
 "date": "2027-03-05",
 "time": "19:00",
@@ -10780,6 +10530,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/22231/22232",
+"src": "dizzys"
+},
+{
+"id": "s5c78c7bf19",
+"date": "2027-03-05",
+"time": "19:00",
+"title": "The Art of the Song: Kate Kortum and Ekep Nkwelle",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/20722/20723",
 "src": "dizzys"
 },
 {
@@ -13083,13 +12843,13 @@
 "src": "birdland"
 },
 {
-"id": "s32895b9a42",
+"id": "s38f0dbe5b7",
 "date": "2027-04-06",
 "time": "13:00",
-"title": "2027 New York International Music Festival",
+"title": "2027 New York International Music Festival - Afternoon Adjudicated Concert",
 "venue": "Carnegie Hall \u00b7 Stern Auditorium",
 "cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2027/04/06/2027-new-york-international-music-festival-0100pm",
+"url": "https://www.carnegiehall.org/calendar/2027/04/06/2027-new-york-international-music-festival---afternoon-adjudicated-concert-0100pm",
 "src": "carnegie"
 },
 {
@@ -13130,6 +12890,16 @@
 "venue": "Carnegie Hall \u00b7 Weill Recital Hall",
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/04/06/israeli-chamber-project-0800pm",
+"src": "carnegie"
+},
+{
+"id": "s9da0d6cdb8",
+"date": "2027-04-06",
+"time": "20:30",
+"title": "2027 New York International Music Festival - Evening Showcase Concert",
+"venue": "Carnegie Hall \u00b7 Stern Auditorium",
+"cat": "classical",
+"url": "https://www.carnegiehall.org/calendar/2027/04/06/2027-new-york-international-music-festival---evening-showcase-concert-0830pm",
 "src": "carnegie"
 },
 {
@@ -15163,6 +14933,16 @@
 "src": "carnegie"
 },
 {
+"id": "s6dfebc182f",
+"date": "2027-05-10",
+"time": "21:00",
+"title": "Sean Imboden Large Ensemble feat. Taylor Eigsti & Mike Rodriguez",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22375/22377",
+"src": "dizzys"
+},
+{
 "id": "s7d9d990453",
 "date": "2027-05-10",
 "time": "21:30",
@@ -15171,6 +14951,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/jim-carusos-cast-party-with-birdland-jazz-club-tickets/15078223",
 "src": "birdland"
+},
+{
+"id": "se9b1a17ed2",
+"date": "2027-05-11",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22379",
+"src": "dizzys"
 },
 {
 "id": "s4de9e2b670",
@@ -15223,6 +15013,16 @@
 "src": "carnegie"
 },
 {
+"id": "s75414fae50",
+"date": "2027-05-12",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22381",
+"src": "dizzys"
+},
+{
 "id": "s043d90d43b",
 "date": "2027-05-12",
 "time": "19:30",
@@ -15241,6 +15041,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/moor-mother-irreversible-entanglements-blue-note-jazz-club-tickets/15109533",
 "src": "bluenote"
+},
+{
+"id": "s24f5ed1c3f",
+"date": "2027-05-13",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22383",
+"src": "dizzys"
 },
 {
 "id": "sd7b04cc6d0",
@@ -15293,6 +15103,16 @@
 "src": "birdland"
 },
 {
+"id": "s47fe20e6e3",
+"date": "2027-05-14",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22385",
+"src": "dizzys"
+},
+{
 "id": "s09f63b66dd",
 "date": "2027-05-14",
 "time": "19:30",
@@ -15341,6 +15161,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/05/15/little-mozarts-international-competition-0100pm",
 "src": "carnegie"
+},
+{
+"id": "s529b74de10",
+"date": "2027-05-15",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22387",
+"src": "dizzys"
 },
 {
 "id": "s5349634424",
@@ -15443,6 +15273,16 @@
 "src": "nycballet"
 },
 {
+"id": "sa3578c33e3",
+"date": "2027-05-16",
+"time": "17:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22389",
+"src": "dizzys"
+},
+{
 "id": "sc775bd35f2",
 "date": "2027-05-16",
 "time": "19:30",
@@ -15513,6 +15353,16 @@
 "src": "carnegie"
 },
 {
+"id": "s2a025113b2",
+"date": "2027-05-18",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22391",
+"src": "dizzys"
+},
+{
 "id": "sb36d195dde",
 "date": "2027-05-18",
 "time": "19:30",
@@ -15541,6 +15391,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/05/18/festival-chamber-music-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s53100e4fb6",
+"date": "2027-05-19",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22393",
+"src": "dizzys"
 },
 {
 "id": "sd1d287ed13",
@@ -15581,6 +15441,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/mitsuko-uchida-plays-beethoven",
 "src": "nyphil"
+},
+{
+"id": "s42dbc01811",
+"date": "2027-05-20",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22395",
+"src": "dizzys"
 },
 {
 "id": "se793dcffe7",
@@ -15673,6 +15543,16 @@
 "src": "carnegie"
 },
 {
+"id": "s7192f33b8b",
+"date": "2027-05-21",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22397",
+"src": "dizzys"
+},
+{
 "id": "s7724b159b0",
 "date": "2027-05-21",
 "time": "19:30",
@@ -15751,6 +15631,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/05/22/joyce-didonato-master-class-0400pm",
 "src": "carnegie"
+},
+{
+"id": "s5a3c06d89f",
+"date": "2027-05-22",
+"time": "19:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22399",
+"src": "dizzys"
 },
 {
 "id": "sa9d473e464",
@@ -15871,6 +15761,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/05/23/joyce-didonato-master-class-0400pm",
 "src": "carnegie"
+},
+{
+"id": "s3a9695fa52",
+"date": "2027-05-23",
+"time": "17:00",
+"title": "Bill Charlap Trio",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22378/22401",
+"src": "dizzys"
 },
 {
 "id": "s1fe8a07a22",
