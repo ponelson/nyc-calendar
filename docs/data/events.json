@@ -1,37 +1,7 @@
 {
-"generated": "2026-12-25T16:07:22+00:00",
-"count": 1780,
+"generated": "2026-12-26T15:25:10+00:00",
+"count": 1806,
 "events": [
-{
-"id": "sb3fc185d9a",
-"date": "2026-12-24",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "se34e0e188d",
-"date": "2026-12-24",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s0fe5bb7d6a",
-"date": "2026-12-24",
-"time": "14:00",
-"title": "George Balanchine's The Nutcracker\u00ae",
-"venue": "New York City Ballet",
-"cat": "dance",
-"url": "https://www.nycballet.com/season-and-tickets/george-balanchines-the-nutcracker/george-balanchines-the-nutcracker",
-"src": "nycballet"
-},
 {
 "id": "s37636944dc",
 "date": "2026-12-25",
@@ -61,126 +31,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "s62b423bbef",
-"date": "2026-12-25",
-"time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030343",
-"src": "bluenote"
-},
-{
-"id": "s14dd81d521",
-"date": "2026-12-25",
-"time": "17:30",
-"title": "Christmas with Champian Fulton",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/christmas-with-champian-fulton-birdland-jazz-club-tickets/15006033",
-"src": "birdland"
-},
-{
-"id": "s92f7b54279",
-"date": "2026-12-25",
-"time": "18:00",
-"title": "Imani Rousselle Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34588-imani-rousselle-trio/",
-"src": "mezzrow"
-},
-{
-"id": "seedc8b382f",
-"date": "2026-12-25",
-"time": "18:00",
-"title": "Waldron Mahdi Ricks Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34626-waldron-mahdi-ricks-quintet/",
-"src": "smalls"
-},
-{
-"id": "s1e31b39875",
-"date": "2026-12-25",
-"time": "18:00",
-"title": "Countdown 2027 Coltrane Festival VI: Eddie Henderson with the Countdown Festival Quartet featuring Vincent Herring & Eri",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13841/?date=2026-12-25",
-"src": "smoke"
-},
-{
-"id": "s8bbc43aaad",
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Emma Smith Quartet",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/emma-smith-quartet-birdland-theater-tickets/15006873",
-"src": "birdland"
-},
-{
-"id": "s87a9be70e8",
-"date": "2026-12-25",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237634",
-"src": "bluenote"
-},
-{
-"id": "se68d6dc41d",
-"date": "2026-12-25",
-"time": "20:00",
-"title": "Kenny Barron Quartet",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/friday-800-pm---kenny-barron-quartet",
-"src": "vanguard"
-},
-{
-"id": "s6d68adcc10",
-"date": "2026-12-25",
-"time": "21:00",
-"title": "David Kikoski Solo Piano",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34590-david-kikoski-solo-piano/",
-"src": "mezzrow"
-},
-{
-"id": "s65d94f27d4",
-"date": "2026-12-25",
-"time": "21:00",
-"title": "Asante Santi Debriano Sextet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34627-asante-santi-debriano-sextet/",
-"src": "smalls"
-},
-{
-"id": "s6947e51781",
-"date": "2026-12-25",
-"time": "23:55",
-"title": "Round Midnight Solo Piano with Jihee Heo",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34731-round-midnight-solo-piano-with-jihee-heo/",
-"src": "mezzrow"
-},
-{
-"id": "sb071afe778",
-"date": "2026-12-25",
-"time": "23:55",
-"title": "Saul Rubin Zebtet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34721-saul-rubin-zebtet/",
-"src": "smalls"
 },
 {
 "id": "s5f0364695f",
@@ -291,6 +141,16 @@
 "cat": "jazz",
 "url": "https://tickets.smokejazz.com/shows/13843/?date=2026-12-26",
 "src": "smoke"
+},
+{
+"id": "sc7daa8d0aa",
+"date": "2026-12-26",
+"time": "19:00",
+"title": "Emma Smith Quartet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/emma-smith-quartet-birdland-theater-tickets/15006883",
+"src": "birdland"
 },
 {
 "id": "sdcccf7118a",
@@ -4123,16 +3983,6 @@
 "src": "birdland"
 },
 {
-"id": "s5d6a06fb68",
-"date": "2027-01-17",
-"time": "18:00",
-"title": "Camille Thurman & Jean-Michel Pilc Duo",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34954-camille-thurman-jean-michel-pilc-duo/",
-"src": "mezzrow"
-},
-{
 "id": "s19f418f997",
 "date": "2027-01-17",
 "time": "18:00",
@@ -4140,6 +3990,16 @@
 "venue": "Mezzrow",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/34879-tamuz-nissim-quartet/",
+"src": "mezzrow"
+},
+{
+"id": "s5d6a06fb68",
+"date": "2027-01-17",
+"time": "18:00",
+"title": "Camille Thurman & Jean-Michel Pilc Duo",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34954-camille-thurman-jean-michel-pilc-duo/",
 "src": "mezzrow"
 },
 {
@@ -5393,13 +5253,13 @@
 "src": "carnegie"
 },
 {
-"id": "sa0f3632173",
+"id": "scc43adabee",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
+"title": "Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
+"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
 "src": "bluenote"
 },
 {
@@ -6933,6 +6793,16 @@
 "src": "birdland"
 },
 {
+"id": "sd984bb8198",
+"date": "2027-02-02",
+"time": "18:00",
+"title": "Yaala Ballin",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35051-yaala-ballin/",
+"src": "mezzrow"
+},
+{
 "id": "s9c321c6e1f",
 "date": "2027-02-02",
 "time": "18:00",
@@ -6991,6 +6861,36 @@
 "cat": "talks",
 "url": "https://stannswarehouse.org/show/lsd-just-the-high-points-renovation-16/",
 "src": "stanns"
+},
+{
+"id": "s4ce433e2f4",
+"date": "2027-02-02",
+"time": "21:00",
+"title": "Deanna Kirk Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35052-deanna-kirk-trio/",
+"src": "mezzrow"
+},
+{
+"id": "se4b47aeb39",
+"date": "2027-02-02",
+"time": "21:00",
+"title": "James Robbins Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35012-james-robbins-quartet/",
+"src": "smalls"
+},
+{
+"id": "s2fd655388a",
+"date": "2027-02-03",
+"time": "18:00",
+"title": "Evan Arntzen Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35053-evan-arntzen-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s32638b3cd7",
@@ -7103,6 +7003,16 @@
 "src": "japansociety"
 },
 {
+"id": "s2901196a63",
+"date": "2027-02-04",
+"time": "18:00",
+"title": "Martha Kato Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35054-martha-kato-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s50b6afb609",
 "date": "2027-02-04",
 "time": "18:00",
@@ -7193,6 +7103,16 @@
 "src": "carnegie"
 },
 {
+"id": "s9ca22b3240",
+"date": "2027-02-04",
+"time": "21:00",
+"title": "Dan Nicholas Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35121-dan-nicholas-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sea5984fdc0",
 "date": "2027-02-04",
 "time": "21:00",
@@ -7251,6 +7171,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/birdland-big-band-birdland-jazz-club-tickets/14380144",
 "src": "birdland"
+},
+{
+"id": "s0be5f0ca62",
+"date": "2027-02-05",
+"time": "18:00",
+"title": "Richard Johnson Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35124-richard-johnson-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s080b4d75a0",
@@ -7373,6 +7303,16 @@
 "src": "birdland"
 },
 {
+"id": "seed466b4e1",
+"date": "2027-02-05",
+"time": "21:00",
+"title": "Cameron Campbell Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35122-cameron-campbell-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s0b267e8bda",
 "date": "2027-02-05",
 "time": "21:00",
@@ -7441,6 +7381,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/gabrielle-stravelli-trio-birdland-jazz-club-tickets/14400304",
 "src": "birdland"
+},
+{
+"id": "s517bc61b68",
+"date": "2027-02-06",
+"time": "18:00",
+"title": "Richard Johnson Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35125-richard-johnson-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s04e28d133d",
@@ -7531,6 +7481,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/mike-stern-band-with-dennis-birdland-jazz-club-tickets/14321184",
 "src": "birdland"
+},
+{
+"id": "s9dafa7c77e",
+"date": "2027-02-06",
+"time": "21:00",
+"title": "Cameron Campbell Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35123-cameron-campbell-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s0cfad09f46",
@@ -7663,6 +7623,16 @@
 "src": "birdland"
 },
 {
+"id": "sc9f4451ab3",
+"date": "2027-02-07",
+"time": "18:00",
+"title": "Alma Micic",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35126-alma-micic/",
+"src": "mezzrow"
+},
+{
 "id": "sa269a499a8",
 "date": "2027-02-07",
 "time": "18:00",
@@ -7793,6 +7763,16 @@
 "src": "nyas"
 },
 {
+"id": "sf6bbb5013c",
+"date": "2027-02-09",
+"time": "18:00",
+"title": "Daryl Sherman Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35193-daryl-sherman-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sce9c140cc4",
 "date": "2027-02-09",
 "time": "18:00",
@@ -7883,6 +7863,16 @@
 "src": "bluenote"
 },
 {
+"id": "s58a352c199",
+"date": "2027-02-09",
+"time": "21:00",
+"title": "Ray Gallon Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35128-ray-gallon-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sb1ad475c2b",
 "date": "2027-02-09",
 "time": "",
@@ -7911,6 +7901,16 @@
 "cat": "access",
 "url": "https://www.green-wood.com/event/birding-in-peace-41/",
 "src": "greenwood"
+},
+{
+"id": "sbd21d39762",
+"date": "2027-02-10",
+"time": "18:00",
+"title": "Pete Zimmer",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35129-pete-zimmer/",
+"src": "mezzrow"
 },
 {
 "id": "s4d7ce69997",
@@ -8013,6 +8013,16 @@
 "src": "carnegie"
 },
 {
+"id": "s0104855ab6",
+"date": "2027-02-10",
+"time": "21:00",
+"title": "Fima Chupakhin Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35130-fima-chupakhin-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s51d72a7bcf",
 "date": "2027-02-10",
 "time": "21:00",
@@ -8041,6 +8051,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/02/11/open-working-rehearsal-orchestra-of-st-lukes-0200pm",
 "src": "carnegie"
+},
+{
+"id": "se572cda845",
+"date": "2027-02-11",
+"time": "18:00",
+"title": "Sara Serpa",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35178-sara-serpa/",
+"src": "mezzrow"
 },
 {
 "id": "s47529b0081",
@@ -8193,6 +8213,16 @@
 "src": "birdland"
 },
 {
+"id": "s0752519980",
+"date": "2027-02-12",
+"time": "18:00",
+"title": "Bill O'Connell Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35185-bill-oconnell-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sb7213f31b8",
 "date": "2027-02-12",
 "time": "18:00",
@@ -8303,6 +8333,16 @@
 "src": "birdland"
 },
 {
+"id": "s8fded75fe2",
+"date": "2027-02-12",
+"time": "21:00",
+"title": "Lafayette Harris Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35187-lafayette-harris-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sdfa3486381",
 "date": "2027-02-12",
 "time": "21:00",
@@ -8311,6 +8351,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35024-dave-scott-quintet/",
 "src": "smalls"
+},
+{
+"id": "s6ead2199af",
+"date": "2027-02-12",
+"time": "23:55",
+"title": "Round Midnight Solo Piano With Joe Block",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35204-round-midnight-solo-piano-with-joe-block/",
+"src": "mezzrow"
 },
 {
 "id": "s254a2c7f54",
@@ -8351,6 +8401,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/gabrielle-stravelli-trio-birdland-jazz-club-tickets/14400324",
 "src": "birdland"
+},
+{
+"id": "s782d0608f8",
+"date": "2027-02-13",
+"time": "18:00",
+"title": "Bill O'Connell Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35186-bill-oconnell-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s2fc373b5e4",
@@ -8453,6 +8513,16 @@
 "src": "birdland"
 },
 {
+"id": "s51d885313c",
+"date": "2027-02-13",
+"time": "21:00",
+"title": "Lafayette Harris Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35188-lafayette-harris-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s29ddfb974d",
 "date": "2027-02-13",
 "time": "21:00",
@@ -8461,6 +8531,16 @@
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35025-dave-scott-quintet/",
 "src": "smalls"
+},
+{
+"id": "s3c9ac6e8d2",
+"date": "2027-02-13",
+"time": "23:55",
+"title": "Round Midnight Solo Piano With Joe Block",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35205-round-midnight-solo-piano-with-joe-block/",
+"src": "mezzrow"
 },
 {
 "id": "scc0a167527",
@@ -8573,6 +8653,16 @@
 "src": "birdland"
 },
 {
+"id": "sc4b489c6ba",
+"date": "2027-02-14",
+"time": "21:00",
+"title": "June Cavlan Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35189-june-cavlan-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s95200485ca",
 "date": "2027-02-14",
 "time": "21:00",
@@ -8580,6 +8670,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35026-dave-scott-quartet/",
+"src": "smalls"
+},
+{
+"id": "s5daa15421b",
+"date": "2027-02-15",
+"time": "18:00",
+"title": "Ari Hoenig Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35308-ari-hoenig-quartet/",
 "src": "smalls"
 },
 {
@@ -8621,6 +8721,16 @@
 "cat": "classical",
 "url": "https://www.carnegiehall.org/calendar/2027/02/15/national-youth-chorus-and-national-masterwork-chorus-0800pm",
 "src": "carnegie"
+},
+{
+"id": "s102e9935c7",
+"date": "2027-02-15",
+"time": "21:00",
+"title": "Mike LeDonne Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35298-mike-ledonne-quartet/",
+"src": "smalls"
 },
 {
 "id": "s20d699f18a",
@@ -8713,6 +8823,16 @@
 "src": "carnegie"
 },
 {
+"id": "s3d7a91d469",
+"date": "2027-02-16",
+"time": "21:00",
+"title": "Tom Pietrycha Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35191-tom-pietrycha-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s969bcf317d",
 "date": "2027-02-16",
 "time": "21:00",
@@ -8741,6 +8861,16 @@
 "cat": "houses",
 "url": "https://mvhm.org/event/winter-drawing-workshop-at-the-mount-vernon-hotel-museum/",
 "src": "mvhm"
+},
+{
+"id": "sa05443588f",
+"date": "2027-02-17",
+"time": "18:00",
+"title": "Christian Finger Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35192-christian-finger-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s04e5a8e71e",
@@ -8823,6 +8953,16 @@
 "src": "bluenote"
 },
 {
+"id": "s38fbdbb8d7",
+"date": "2027-02-17",
+"time": "21:00",
+"title": "Jeff Siegel Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35201-jeff-siegel-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sd6b4702650",
 "date": "2027-02-17",
 "time": "21:00",
@@ -8851,6 +8991,16 @@
 "cat": "talks",
 "url": "https://www.nyas.org/shaping-science/events/building-your-biotech-network/",
 "src": "nyas"
+},
+{
+"id": "sa4d517ba88",
+"date": "2027-02-18",
+"time": "18:00",
+"title": "Matthew Fries Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35197-matthew-fries-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s08bdd2f4f8",
@@ -8963,6 +9113,16 @@
 "src": "carnegie"
 },
 {
+"id": "se7880c7076",
+"date": "2027-02-18",
+"time": "21:00",
+"title": "William Schwartzman Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35305-william-schwartzman-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sc4c5bf79be",
 "date": "2027-02-18",
 "time": "21:00",
@@ -9061,6 +9221,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/richard-bona-quartet-birdland-jazz-club-tickets/14379924",
 "src": "birdland"
+},
+{
+"id": "sbaccf41ba1",
+"date": "2027-02-19",
+"time": "21:00",
+"title": "Brandon Goldberg Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35199-brandon-goldberg-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s19a530ec14",
@@ -9213,6 +9383,16 @@
 "src": "birdland"
 },
 {
+"id": "s60b6b7daa8",
+"date": "2027-02-20",
+"time": "21:00",
+"title": "Brandon Goldberg Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35207-brandon-goldberg-trio/",
+"src": "mezzrow"
+},
+{
 "id": "s9aaa614878",
 "date": "2027-02-20",
 "time": "21:00",
@@ -9293,6 +9473,16 @@
 "src": "birdland"
 },
 {
+"id": "sd3ca98527c",
+"date": "2027-02-21",
+"time": "18:00",
+"title": "Chiara Izzi Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35302-chiara-izzi-trio/",
+"src": "mezzrow"
+},
+{
 "id": "sd79bea5ba7",
 "date": "2027-02-21",
 "time": "18:00",
@@ -9341,6 +9531,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/the-birdland-latin-jazz-orchestra-birdland-jazz-club-tickets/14400174",
 "src": "birdland"
+},
+{
+"id": "s810b9b49bf",
+"date": "2027-02-21",
+"time": "21:00",
+"title": "Milton Suggs Quartet",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35301-milton-suggs-quartet/",
+"src": "mezzrow"
 },
 {
 "id": "s4ce5d867fc",
@@ -9483,6 +9683,26 @@
 "src": "bluenote"
 },
 {
+"id": "s8a46512c81",
+"date": "2027-02-23",
+"time": "21:00",
+"title": "Michael Kanan Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35300-michael-kanan-trio/",
+"src": "mezzrow"
+},
+{
+"id": "sb2a9909d43",
+"date": "2027-02-23",
+"time": "21:00",
+"title": "Moses Patrou Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35299-moses-patrou-quartet/",
+"src": "smalls"
+},
+{
 "id": "s5ced350168",
 "date": "2027-02-23",
 "time": "",
@@ -9511,6 +9731,16 @@
 "cat": "talks",
 "url": "https://japansociety.org/events/manga-for-teens-critters-creatures/",
 "src": "japansociety"
+},
+{
+"id": "s6aff60ecb8",
+"date": "2027-02-24",
+"time": "18:00",
+"title": "Stefan Vasnier Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35303-stefan-vasnier-trio/",
+"src": "mezzrow"
 },
 {
 "id": "sa39dfa8fb6",
@@ -9593,6 +9823,16 @@
 "src": "bluenote"
 },
 {
+"id": "s5eb9a5e42b",
+"date": "2027-02-24",
+"time": "21:00",
+"title": "Rudy Linka",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35307-rudy-linka/",
+"src": "mezzrow"
+},
+{
 "id": "s9965a84513",
 "date": "2027-02-24",
 "time": "21:00",
@@ -9621,6 +9861,16 @@
 "cat": "classical",
 "url": "https://www.nyphil.org/concerts-tickets/2627/donor-rehearsal-emanuel-ax-performs-beethoven",
 "src": "nyphil"
+},
+{
+"id": "sfafd2bedc4",
+"date": "2027-02-25",
+"time": "18:00",
+"title": "Larry Ham Quartet",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35304-larry-ham-quartet/",
+"src": "mezzrow"
 },
 {
 "id": "s1fb9e6efd6",
@@ -9883,16 +10133,6 @@
 "src": "mezzrow"
 },
 {
-"id": "se56b019e8d",
-"date": "2027-02-27",
-"time": "18:00",
-"title": "Orrin Evans Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35033-orrin-evans-quartet/",
-"src": "smalls"
-},
-{
 "id": "sfcc4f59029",
 "date": "2027-02-27",
 "time": "18:00",
@@ -9900,6 +10140,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35235-jon-thomas-quartet/",
+"src": "smalls"
+},
+{
+"id": "se56b019e8d",
+"date": "2027-02-27",
+"time": "18:00",
+"title": "Orrin Evans Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35033-orrin-evans-quartet/",
 "src": "smalls"
 },
 {
@@ -10071,6 +10321,16 @@
 "cat": "jazz",
 "url": "https://www.ticketweb.com/event/anais-reno-quartet-birdland-jazz-club-tickets/14400234",
 "src": "birdland"
+},
+{
+"id": "s58e6c1f392",
+"date": "2027-02-28",
+"time": "18:00",
+"title": "Anna Kolchina Trio",
+"venue": "Mezzrow",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/35306-anna-kolchina-trio/",
+"src": "mezzrow"
 },
 {
 "id": "s8b1ab76a23",
