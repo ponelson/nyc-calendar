@@ -1,37 +1,7 @@
 {
-"generated": "2026-12-26T15:25:10+00:00",
-"count": 1806,
+"generated": "2026-12-27T15:47:41+00:00",
+"count": 1789,
 "events": [
-{
-"id": "s37636944dc",
-"date": "2026-12-25",
-"time": "00:01",
-"title": "SAKS ROPE AND STANCHIONS (Street Event) \u00b7 5 AVENUE between EAST 49 STREET and EAST 50 STREET \u2014 Partial Sidewalk Closure ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "sfe9bf2b100",
-"date": "2026-12-25",
-"time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
-{
-"id": "s507aaacdbb",
-"date": "2026-12-25",
-"time": "11:00",
-"title": "Holidays on Madison Street Displays (Street Event) \u00b7 MADISON AVENUE between EAST 63 STREET and EAST 64 STREET \u2014 Partial ",
-"venue": "NYC Permitted Events",
-"cat": "streets",
-"url": "https://www.nyc.gov/site/cecm/index.page",
-"src": "nycpermits"
-},
 {
 "id": "s5f0364695f",
 "date": "2026-12-26",
@@ -63,26 +33,6 @@
 "src": "nycpermits"
 },
 {
-"id": "s656b1b2734",
-"date": "2026-12-26",
-"time": "13:00",
-"title": "American Prot\u00e9g\u00e9 Winners Recital",
-"venue": "Carnegie Hall \u00b7 Weill Recital Hall",
-"cat": "classical",
-"url": "https://www.carnegiehall.org/calendar/2026/12/26/american-protege-winners-recital-0100pm",
-"src": "carnegie"
-},
-{
-"id": "s16bc8fb60b",
-"date": "2026-12-26",
-"time": "13:30",
-"title": "The World Famous Harlem Gospel Choir",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/15030313",
-"src": "bluenote"
-},
-{
 "id": "s0344767583",
 "date": "2026-12-26",
 "time": "14:00",
@@ -91,86 +41,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "s04e34e86e4",
-"date": "2026-12-26",
-"time": "14:00",
-"title": "Smalls Afternoon Jam Session Hosted by Marc Devine",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/35003-smalls-afternoon-jam-session-hosted-by-marc-devine/",
-"src": "smalls"
-},
-{
-"id": "sa9090ad456",
-"date": "2026-12-26",
-"time": "17:30",
-"title": "Champian Fulton Quartet",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/champian-fulton-quartet-birdland-jazz-club-tickets/15005983",
-"src": "birdland"
-},
-{
-"id": "s7e14dd4814",
-"date": "2026-12-26",
-"time": "18:00",
-"title": "Imani Rousselle Trio",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34589-imani-rousselle-trio/",
-"src": "mezzrow"
-},
-{
-"id": "sfbc0f1bdb4",
-"date": "2026-12-26",
-"time": "18:00",
-"title": "Waldron Mahdi Ricks Quintet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34628-waldron-mahdi-ricks-quintet/",
-"src": "smalls"
-},
-{
-"id": "s8cd2215221",
-"date": "2026-12-26",
-"time": "18:00",
-"title": "Countdown 2027 Coltrane Festival VII: Tia Fuller with the Countdown Festival Quartet featuring Vincent Herring & Eric Sc",
-"venue": "Smoke Jazz Club",
-"cat": "jazz",
-"url": "https://tickets.smokejazz.com/shows/13843/?date=2026-12-26",
-"src": "smoke"
-},
-{
-"id": "sc7daa8d0aa",
-"date": "2026-12-26",
-"time": "19:00",
-"title": "Emma Smith Quartet",
-"venue": "Birdland",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/emma-smith-quartet-birdland-theater-tickets/15006883",
-"src": "birdland"
-},
-{
-"id": "sdcccf7118a",
-"date": "2026-12-26",
-"time": "19:00",
-"title": "Chris Botti",
-"venue": "Blue Note",
-"cat": "jazz",
-"url": "https://www.ticketweb.com/event/chris-botti-blue-note-jazz-club-tickets/14237674",
-"src": "bluenote"
-},
-{
-"id": "sf8a3deb4f4",
-"date": "2026-12-26",
-"time": "19:00",
-"title": "Carlos Henriquez Nonet",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/21967/21968",
-"src": "dizzys"
 },
 {
 "id": "s85462c77dd",
@@ -183,56 +53,6 @@
 "src": "nycballet"
 },
 {
-"id": "sd8b46a3bb3",
-"date": "2026-12-26",
-"time": "20:00",
-"title": "Kenny Barron Quartet",
-"venue": "Village Vanguard",
-"cat": "jazz",
-"url": "https://squadup.com/events/saturday-800-pm---kenny-barron-quartet",
-"src": "vanguard"
-},
-{
-"id": "sbea6514531",
-"date": "2026-12-26",
-"time": "21:00",
-"title": "David Kikoski Solo Piano",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34591-david-kikoski-solo-piano/",
-"src": "mezzrow"
-},
-{
-"id": "sea7c3902a2",
-"date": "2026-12-26",
-"time": "21:00",
-"title": "Asante Santi DeBriano Sextet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34629-asante-santi-debriano-sextet/",
-"src": "smalls"
-},
-{
-"id": "sa9cc804702",
-"date": "2026-12-26",
-"time": "23:55",
-"title": "Round Midnight Solo Piano with Jihee Heo",
-"venue": "Mezzrow",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34732-round-midnight-solo-piano-with-jihee-heo/",
-"src": "mezzrow"
-},
-{
-"id": "s96b13408e9",
-"date": "2026-12-26",
-"time": "23:55",
-"title": "Saul Rubin Zebtet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34722-saul-rubin-zebtet/",
-"src": "smalls"
-},
-{
 "id": "s6ced2f3b5c",
 "date": "2026-12-27",
 "time": "00:01",
@@ -241,16 +61,6 @@
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
 "src": "nycpermits"
-},
-{
-"id": "se29dcca828",
-"date": "2026-12-27",
-"time": "07:15",
-"title": "Birding in Peace",
-"venue": "Green-Wood Cemetery",
-"cat": "access",
-"url": "https://www.green-wood.com/event/birding-in-peace-38/",
-"src": "greenwood"
 },
 {
 "id": "sfd05391c67",
@@ -391,6 +201,26 @@
 "cat": "jazz",
 "url": "https://tickets.smokejazz.com/shows/13824/?date=2026-12-27",
 "src": "smoke"
+},
+{
+"id": "sef8fc8cfd9",
+"date": "2026-12-27",
+"time": "19:00",
+"title": "Emma Smith Quartet",
+"venue": "Birdland",
+"cat": "jazz",
+"url": "https://www.ticketweb.com/event/emma-smith-quartet-birdland-theater-tickets/15006943",
+"src": "birdland"
+},
+{
+"id": "sb74858201d",
+"date": "2026-12-27",
+"time": "19:30",
+"title": "Valtinho Anast\u00c3\u00a1cio",
+"venue": "Zinc Bar",
+"cat": "jazz",
+"url": "https://www.zincbar.com/event/valtinho-anastacio-86/",
+"src": "zincbar"
 },
 {
 "id": "s377f80cef4",
@@ -853,10 +683,10 @@
 "src": "smalls"
 },
 {
-"id": "s672891ff34",
+"id": "s9de9e143d8",
 "date": "2026-12-30",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -1023,10 +853,10 @@
 "src": "smalls"
 },
 {
-"id": "s85142a9d75",
+"id": "s217e42f817",
 "date": "2026-12-31",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -1953,10 +1783,10 @@
 "src": "smalls"
 },
 {
-"id": "s5ff1f63907",
+"id": "s8df4250d7b",
 "date": "2027-01-06",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -2103,10 +1933,10 @@
 "src": "nycpermits"
 },
 {
-"id": "saf6d9e70f5",
+"id": "s601a167119",
 "date": "2027-01-07",
 "time": "07:30",
-"title": "Street Health Outreach and Wellness (Street Event) \u00b7 MOUNT MORRIS PARK WEST between WEST 123 STREET and WEST 12 \u2014 Sidewa",
+"title": "Street Health Outreach and Wellness (Street Event) \u00b7 WEST 28 STREET between 9 AVENUE and 10 AVENUE \u2014 Sidewalk and Curb L",
 "venue": "NYC Permitted Events",
 "cat": "streets",
 "url": "https://www.nyc.gov/site/cecm/index.page",
@@ -5253,13 +5083,13 @@
 "src": "carnegie"
 },
 {
-"id": "scc43adabee",
+"id": "sa0f3632173",
 "date": "2027-01-24",
 "time": "13:30",
-"title": "Harlem Gospel Choir",
+"title": "The World Famous Harlem Gospel Choir",
 "venue": "Blue Note",
 "cat": "jazz",
-"url": "https://www.ticketmaster.com/event/Z7r9jZ1AA7pr7",
+"url": "https://www.ticketweb.com/event/the-world-famous-harlem-gospel-blue-note-jazz-club-tickets/14376244",
 "src": "bluenote"
 },
 {
@@ -5343,16 +5173,6 @@
 "src": "mezzrow"
 },
 {
-"id": "s412615c599",
-"date": "2027-01-24",
-"time": "18:00",
-"title": "Bernd Reiter Quartet",
-"venue": "Smalls",
-"cat": "jazz",
-"url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
-"src": "smalls"
-},
-{
 "id": "sf2adc7bd59",
 "date": "2027-01-24",
 "time": "18:00",
@@ -5360,6 +5180,16 @@
 "venue": "Smalls",
 "cat": "jazz",
 "url": "https://www.smallslive.com/events/35267-john-sneider-quintet/",
+"src": "smalls"
+},
+{
+"id": "s412615c599",
+"date": "2027-01-24",
+"time": "18:00",
+"title": "Bernd Reiter Quartet",
+"venue": "Smalls",
+"cat": "jazz",
+"url": "https://www.smallslive.com/events/34947-bernd-reiter-quartet/",
 "src": "smalls"
 },
 {
@@ -6133,16 +5963,6 @@
 "src": "smoke"
 },
 {
-"id": "s9e924e46a6",
-"date": "2027-01-29",
-"time": "19:00",
-"title": "James Carter, Cyrus Chestnut, Reginald Veal, Ali Jackson",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22088/22091",
-"src": "dizzys"
-},
-{
 "id": "s3f71c92875",
 "date": "2027-01-29",
 "time": "19:00",
@@ -6150,6 +5970,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20703/20704",
+"src": "dizzys"
+},
+{
+"id": "s9e924e46a6",
+"date": "2027-01-29",
+"time": "19:00",
+"title": "James Carter, Cyrus Chestnut, Reginald Veal, Ali Jackson",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22088/22091",
 "src": "dizzys"
 },
 {
@@ -12623,16 +12453,6 @@
 "src": "carnegie"
 },
 {
-"id": "sfa49f08368",
-"date": "2027-04-02",
-"time": "19:00",
-"title": "Duduka Da Fonseca, Maucha Adnet & Helio Alves: Jobim & Getz 100 Years",
-"venue": "Dizzy's Club",
-"cat": "jazz",
-"url": "https://ticketing.jazz.org/22327/22336",
-"src": "dizzys"
-},
-{
 "id": "s9df65c7e38",
 "date": "2027-04-02",
 "time": "19:00",
@@ -12640,6 +12460,16 @@
 "venue": "Dizzy's Club",
 "cat": "jazz",
 "url": "https://ticketing.jazz.org/20738/20739",
+"src": "dizzys"
+},
+{
+"id": "sfa49f08368",
+"date": "2027-04-02",
+"time": "19:00",
+"title": "Duduka Da Fonseca, Maucha Adnet & Helio Alves: Jobim & Getz 100 Years",
+"venue": "Dizzy's Club",
+"cat": "jazz",
+"url": "https://ticketing.jazz.org/22327/22336",
 "src": "dizzys"
 },
 {
